@@ -1,0 +1,11 @@
+{
+ "fails": [
+  {
+   "id": "hidden-content",
+   "where": "div.evening-intro, div.evening-note, div.evening-note, div.evening-note",
+   "fix": "a reveal never fired: content must be visible without the animation",
+   "width": "390x844"
+  }
+ ],
+ "warns": []
+}

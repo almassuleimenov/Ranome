@@ -1,0 +1,755 @@
+{
+ "tokens": {
+  "url": "https://latentelight.com/",
+  "title": "Latente. Light objects. Porto.",
+  "viewport": "1440x900",
+  "pageHeight": 15510,
+  "generator": null,
+  "previewImage": "https://latentelight.com/og/latente-og-v1.jpg",
+  "libs": [
+   "Lenis smooth scroll",
+   "three.js",
+   "canvas x1",
+   "scroll/motion attributes"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#1b1009",
+     8556655
+    ],
+    [
+     "#1b1510",
+     6466500
+    ],
+    [
+     "#f6dbb5",
+     2597771
+    ],
+    [
+     "#513a2f",
+     1396355
+    ],
+    [
+     "#b99d8a",
+     1369425
+    ],
+    [
+     "#604f43",
+     922908
+    ],
+    [
+     "#75675e",
+     584766
+    ],
+    [
+     "#f3d8b4",
+     223020
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#feeac6",
+     32610
+    ],
+    [
+     "#f6dbb5",
+     22756
+    ],
+    [
+     "#1b1009",
+     11202
+    ],
+    [
+     "#000000",
+     16
+    ]
+   ],
+   "borders": [
+    [
+     "#feeac6",
+     1
+    ]
+   ]
+  },
+  "customProperties": {
+   "--blur-plate": "calc(12 * var(--ut))",
+   "--duration-roll-in": ".5s",
+   "--duration-roll-out": ".3s",
+   "--duration-develop": ".6s",
+   "--duration-open": ".8s",
+   "--duration-close": ".4s",
+   "--duration-follow": ".2s",
+   "--z-raise": "1",
+   "--z-menu": "40",
+   "--z-header": "50",
+   "--z-loader": "55",
+   "--z-grain": "60",
+   "--z-modal": "60",
+   "--z-dev": "70",
+   "--z-notice": "100",
+   "--u": "calc(100vw / 390)",
+   "--ut": "min(var(--u), calc(17px / 14))",
+   "--vp-s": "100svh",
+   "--vp-b": "calc(100lvh - 100svh)",
+   "--vp-h": "calc(100lvh - 100dvh)",
+   "--color-text-on-light": "var(--color-umber)",
+   "--color-text-on-dark": "var(--color-cream)",
+   "--color-icon-on-light": "var(--color-text-on-light)",
+   "--color-text-error": "var(--color-amber)",
+   "--color-border-error": "var(--color-amber)",
+   "--color-bg-placeholder": "var(--color-umber)",
+   "--color-focus-ring": "var(--color-clay)"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Your Space",
+     "family": "Aeonik, Inter, ui-sans-serif, system-ui, sans-serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "20.8px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#f6dbb5",
+     "maxWidth": "1px"
+    },
+    "h2": {
+     "sample": "Take the long way aroundTake the longwayaround",
+     "family": "\"Editor's Note\", \"Instrument Serif\", \"Cormorant Garamond\", Georgia, serif",
+     "weight": "300",
+     "size": "56px",
+     "lineHeight": "50.4px",
+     "letterSpacing": "-1.12px",
+     "transform": "none",
+     "color": "#f6dbb5",
+     "maxWidth": "262px"
+    },
+    "h3": {
+     "sample": "Sculpted shell",
+     "family": "\"Editor's Note\", \"Instrument Serif\", \"Cormorant Garamond\", Georgia, serif",
+     "weight": "300",
+     "size": "36px",
+     "lineHeight": "36px",
+     "letterSpacing": "-0.72px",
+     "transform": "none",
+     "color": "#1b1009",
+     "maxWidth": "127px"
+    },
+    "body": {
+     "sample": "Contact: Write to the studio",
+     "family": "Aeonik, Inter, ui-sans-serif, system-ui, sans-serif",
+     "weight": "400",
+     "size": "14px",
+     "lineHeight": "18.2px",
+     "letterSpacing": "0.14px",
+     "transform": "none",
+     "color": "#feeac6",
+     "maxWidth": "181px"
+    },
+    "link": {
+     "sample": "CollectionNew",
+     "family": "Aeonik, Inter, ui-sans-serif, system-ui, sans-serif",
+     "weight": "500",
+     "size": "14px",
+     "lineHeight": "18.2px",
+     "letterSpacing": "0.14px",
+     "transform": "none",
+     "color": "#f6dbb5",
+     "maxWidth": "108px"
+    },
+    "button": {
+     "sample": "MenuMenu",
+     "family": "Aeonik, Inter, ui-sans-serif, system-ui, sans-serif",
+     "weight": "500",
+     "size": "14px",
+     "lineHeight": "18.2px",
+     "letterSpacing": "0.14px",
+     "transform": "none",
+     "color": "#f6dbb5",
+     "maxWidth": "57px"
+    },
+    "small": {
+     "sample": "Contact:",
+     "family": "Aeonik, Inter, ui-sans-serif, system-ui, sans-serif",
+     "weight": "400",
+     "size": "14px",
+     "lineHeight": "18.2px",
+     "letterSpacing": "0.14px",
+     "transform": "none",
+     "color": "#feeac6",
+     "maxWidth": "55px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "Aeonik 400",
+     4033
+    ],
+    [
+     "Aeonik 500",
+     291
+    ],
+    [
+     "Editors Note 300 italic",
+     272
+    ],
+    [
+     "Aeonik 700",
+     6
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "14px",
+     4094
+    ],
+    [
+     "56px",
+     228
+    ],
+    [
+     "12px",
+     173
+    ],
+    [
+     "16px",
+     57
+    ],
+    [
+     "124px",
+     44
+    ],
+    [
+     "10px",
+     6
+    ]
+   ],
+   "loadedFaces": [
+    "Aeonik 400 normal",
+    "Aeonik 500 normal",
+    "Aeonik 700 normal",
+    "Editors Note 300 italic",
+    "Desirable Script 400 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "DesirableBrustTextureScriptRegular",
+     "weight": "",
+     "src": "webFonts/DesirableBrustTextureScriptRegular/font.woff2",
+     "sheet": "https://latentelight.com/fonts/myfonts/Latente.css"
+    },
+    {
+     "family": "Aeonik",
+     "weight": "400",
+     "src": "/fonts/cotype/aeonik-regular.ttf",
+     "sheet": "https://latentelight.com/assets/index-D1BCwr6u.css"
+    },
+    {
+     "family": "Aeonik",
+     "weight": "500",
+     "src": "/fonts/cotype/aeonik-medium.ttf",
+     "sheet": "https://latentelight.com/assets/index-D1BCwr6u.css"
+    },
+    {
+     "family": "Aeonik",
+     "weight": "700",
+     "src": "/fonts/cotype/aeonik-bold.ttf",
+     "sheet": "https://latentelight.com/assets/index-D1BCwr6u.css"
+    },
+    {
+     "family": "Editors Note",
+     "weight": "300",
+     "src": "/fonts/jen-wagner/editors-note-light-italic.woff",
+     "sheet": "https://latentelight.com/assets/index-D1BCwr6u.css"
+    },
+    {
+     "family": "Desirable Script",
+     "weight": "400",
+     "src": "/fonts/myfonts/webFonts/DesirableBrustTextureScriptRegular/font.woff2",
+     "sheet": "https://latentelight.com/assets/index-D1BCwr6u.css"
+    }
+   ],
+   "fontHosts": [
+    "https://latentelight.com/fonts/myfonts/Latente.css"
+   ]
+  },
+  "shape": {
+   "radii": [
+    [
+     "3.35544e+07px",
+     19
+    ],
+    [
+     "8px",
+     12
+    ],
+    [
+     "2px",
+     2
+    ]
+   ],
+   "shadows": [
+    [
+     "rgb(246, 219, 181) 0px 0px 0px 1px inset",
+     2
+    ]
+   ],
+   "spacing_scale": [
+    [
+     "3px",
+     10
+    ],
+    [
+     "6px",
+     6
+    ],
+    [
+     "32px",
+     5
+    ],
+    [
+     "11px",
+     5
+    ],
+    [
+     "72px",
+     4
+    ],
+    [
+     "8px",
+     4
+    ],
+    [
+     "24px",
+     3
+    ],
+    [
+     "185px",
+     3
+    ],
+    [
+     "78px",
+     3
+    ],
+    [
+     "2px",
+     2
+    ],
+    [
+     "7px",
+     2
+    ],
+    [
+     "4px",
+     2
+    ],
+    [
+     "156px",
+     1
+    ],
+    [
+     "208px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1121px",
+     5
+    ],
+    [
+     "1024px",
+     4
+    ],
+    [
+     "869px",
+     4
+    ],
+    [
+     "616px",
+     3
+    ],
+    [
+     "815px",
+     3
+    ]
+   ],
+   "grids": [
+    "1 cols, gap normal"
+   ],
+   "sections": [
+    {
+     "tag": "section.relative",
+     "h": 6651,
+     "padY": "0px 0px",
+     "bg": "#1b1510"
+    },
+    {
+     "tag": "div.relative",
+     "h": 2062,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.catalog-section",
+     "h": 5224,
+     "padY": "0px 0px",
+     "bg": "#1b1009"
+    },
+    {
+     "tag": "section.projects-section",
+     "h": 1012,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.prova",
+     "h": 1739,
+     "padY": "0px 0px",
+     "bg": "#1b1009"
+    },
+    {
+     "tag": "footer.relative",
+     "h": 578,
+     "padY": "0px 0px",
+     "bg": "#1b1009"
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.3s",
+     271
+    ],
+    [
+     "0.1s",
+     251
+    ],
+    [
+     "0.6s",
+     27
+    ],
+    [
+     "0.5s",
+     14
+    ],
+    [
+     "0.4s",
+     10
+    ],
+    [
+     "0.2s",
+     9
+    ],
+    [
+     "0.48s",
+     3
+    ],
+    [
+     "0.25s",
+     3
+    ],
+    [
+     "0.7s",
+     1
+    ],
+    [
+     "0s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "cubic-bezier(0.625, 0.05, 0, 1)",
+     277
+    ],
+    [
+     "ease",
+     255
+    ],
+    [
+     "cubic-bezier(0.22, 0.61, 0.36, 1)",
+     39
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     7
+    ],
+    [
+     "cubic-bezier(0.23, 1, 0.32, 1)",
+     4
+    ],
+    [
+     "cubic-bezier(0.25, 1, 0.5, 1)",
+     3
+    ],
+    [
+     "cubic-bezier(0.22, 1, 0.36, 1)",
+     2
+    ],
+    [
+     "cubic-bezier(0.4, 0, 1, 1)",
+     1
+    ],
+    [
+     "cubic-bezier(0, 0, 0.2, 1)",
+     1
+    ],
+    [
+     "linear",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "translate",
+     280
+    ],
+    [
+     "text-shadow",
+     251
+    ],
+    [
+     "scale",
+     11
+    ],
+    [
+     "opacity",
+     10
+    ],
+    [
+     "width",
+     5
+    ],
+    [
+     "height",
+     5
+    ],
+    [
+     "background-color",
+     5
+    ],
+    [
+     "--vp-h-eased",
+     4
+    ],
+    [
+     "left",
+     3
+    ],
+    [
+     "top",
+     3
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "makers-mark-spin 48s linear",
+     1
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "cart-row-in",
+     "steps": "0%{opacity: 0; translate: 0 calc(8 * var(--ut));}"
+    },
+    {
+     "name": "makers-mark-spin",
+     "steps": "100%{transform: rotate(1turn);}"
+    },
+    {
+     "name": "download-row-drop",
+     "steps": "100%{transform: translateY(130%);}"
+    },
+    {
+     "name": "download-row-sink",
+     "steps": "100%{transform: translateY(6.25%);}"
+    },
+    {
+     "name": "download-row-rise",
+     "steps": "0%{transform: translateY(6.25%);} 100%{transform: translateY(0px);}"
+    },
+    {
+     "name": "hotspot-pulse",
+     "steps": "0%{opacity: 1; animation-timing-function: cubic-bezier(0.5, 0, 0.75, 0); scale: 1;} 85.714%, 100%{opacity: 0; scale: 1.6;}"
+    },
+    {
+     "name": "hotspot-pulse-late",
+     "steps": "0%, 14.286%{opacity: 1; animation-timing-function: cubic-bezier(0.5, 0, 0.75, 0); scale: 1;} 100%{opacity: 0; scale: 1.6;}"
+    }
+   ],
+   "hoverRules": [
+    ".close-button:hover::before { opacity: 1; }",
+    ".close-button:is(:hover, :focus-visible) .close-cross--out .close-cross-line { stroke-dashoffset: -13px; transition: stroke-dashoffset var(--duration-roll-in) var(--ease-roll); }",
+    ".close-button:is(:hover, :focus-visible) .close-cross--out .close-cross-line--la { transition-delay: 60ms; }",
+    ".close-button:is(:hover, :focus-visible) .close-cross--in .close-cross-line { stroke-dashoffset: 0; transition: stroke-dashoffset var(--duration-roll-in) var(--ease-roll) .12s; }",
+    ".close-button:is(:hover, :focus-visible) .close-cross--in .close-cross-line--lat { transition-delay: 0.18s; }",
+    ".close-button:is(:hover, :focus-visible) .close-cross { opacity: 0.7; }",
+    ".quantity-stepper-button:not([aria-disabled=\"true\"]):hover::before { opacity: 1; }",
+    ".cart-thumb:hover::after { opacity: 0.7; }",
+    ".cart-remove:hover { color: var(--color-text-primary); }",
+    ".cart-dot:not([aria-current=\"true\"]):hover > span { opacity: 0.6; }",
+    ".text-link:hover { color: var(--color-text-primary); }",
+    ".footer-send:is(:hover, :focus-visible) .footer-send-glyph { transition: translate .4s var(--ease-roll); translate: 130%; }",
+    ".footer-send:is(:hover, :focus-visible) .footer-send-glyph + .footer-send-glyph { translate: 0px; }",
+    ".footer-send:is(:hover, :focus-visible) .footer-send-arrow { opacity: 0.7; }",
+    ".footer-social:is(:hover, :focus-visible) .footer-social-glyph { transition: translate .4s var(--ease-roll); translate: 0px -130%; }",
+    ".footer-social:is(:hover, :focus-visible) .footer-social-glyph + .footer-social- { translate: 0px; }",
+    ".footer-social:is(:hover, :focus-visible) { opacity: 0.7; }",
+    ".newsletter input:-webkit-autofill:hover { caret-color: var(--color-text-primary); transition: background-color 100000s; -webkit-text-fill-color: var(--color-text-primary) !important; }",
+    ":root .site-header-v2[data-menu-swap=\"open\"] .roll-trigger:is(:hover, :focus-vis { transition: translate var(--duration-roll-in) calc(var(--ri) * var(--roll-step)) var(--ease-roll), text-shadow 0s linear 50ms; }",
+    ":root .site-header-v2[data-menu-swap=\"close\"] .roll-trigger:is(:hover, :focus-vi { transition: translate var(--duration-roll-in) calc(var(--ri) * var(--roll-step)) var(--ease-roll), text-shadow 0s linear .24s; }",
+    ".lang-menu:hover .lang-menu-chevron { transform: rotate(180deg); }",
+    ".lang-menu-link:hover { background: color-mix(in oklab, var(--color-cream) 10%, transparent); color: var(--color-cream); }",
+    ".sort-menu-item:hover { background: var(--color-bg-pressed); }",
+    ".arrow-link:is(:hover, :focus-visible) .arrow-link-glyph { transition: translate var(--duration-roll-in) var(--ease-roll) .12s; translate: 130% -130%; }",
+    ".arrow-link:is(:hover, :focus-visible) .arrow-link-glyph + .arrow-link-glyph { translate: 0px; }",
+    ".arrow-link:is(:hover, :focus-visible) :is(.arrow-link-arrow, .arrow-link-line) { opacity: 0.7; }",
+    ".prova-cta a:is(:hover, :focus-visible) .prova-cta-glyph { transition: translate var(--duration-roll-in) var(--ease-roll) .12s; translate: 130% -130%; }",
+    ".prova-cta a:is(:hover, :focus-visible) .prova-cta-glyph + .prova-cta-glyph { translate: 0px; }",
+    ".prova-cta a:is(:hover, :focus-visible) .prova-cta-arrow { opacity: 0.7; }",
+    ".projects-thumb:not([data-active=\"true\"]):hover { opacity: 0.7; }",
+    ".materia-cta-link:is(:hover, :focus-visible) .materia-cta-glyph { transition: translate var(--duration-roll-in) var(--ease-roll) .12s; translate: 130% -130%; }",
+    ".materia-cta-link:is(:hover, :focus-visible) .materia-cta-glyph + .materia-cta-g { translate: 0px; }",
+    ".materia-cta-link:is(:hover, :focus-visible) .materia-cta-arrow { opacity: 0.7; }",
+    ".option-select-head:hover + .option-select-tint { opacity: 1; }",
+    ".option-select-head:hover .option-select-chevron { rotate: 180deg; }",
+    ".option-select-option:not([aria-selected=\"true\"]):hover { background-color: var(--color-bg-pressed); }",
+    ".light-toggle-button[aria-checked=\"false\"]:hover::before { opacity: 0.16; }",
+    ".download-row:is(:hover, :focus-visible) .download-row-icon { opacity: 0.7; }",
+    ".stories-slider-thumb:not([data-active=\"true\"]):hover { opacity: 0.7; }",
+    ".accordion-button:hover .accordion-chevron::before { opacity: 1; }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://latentelight.com/",
+  "page": {
+   "screens": 17.2,
+   "sections": 5,
+   "avgSectionScreens": 3.71
+  },
+  "hero": {
+   "kind": "heading + grid of 6 equal items",
+   "screens": 7.39,
+   "headingPx": 56,
+   "heading": "Take the long way around Take the long w",
+   "imageShare": 0.14,
+   "align": "start"
+  },
+  "nav": {
+   "position": "fixed",
+   "links": 3,
+   "burgerOnDesktop": true,
+   "height": 69
+  },
+  "fixedOrSticky": [
+   "header.site-header-v2 1425x69 @top",
+   "div.sticky 1425x900 @top",
+   "div.fixed 1425x900 @top",
+   "div.catalog-frame 1425x810 @bottom",
+   "div.grain 1425x900 @top",
+   "div.grain 1425x900 @top"
+  ],
+  "outline": [
+   "0. heading + grid of 6 equal items · 7.39 screens · \"Take the long way around Take the long w\"",
+   "1. stacked list of 5 · 2.29 screens · \"It started as we were about to leave\"",
+   "2. heading + grid of 7 equal items · 5.8 screens · \"The same idea in five forms The same ide\"",
+   "3. stacked list of 3 · 1.12 screens · \"A house in the pines of Comporta A house\"",
+   "4. heading + grid of 10 equal items · 1.93 screens · \"Found a place for it? Found a place for \""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "section.relative",
+    "kind": "heading + grid of 6 equal items",
+    "repeat": 6,
+    "screens": 7.39,
+    "fullBleed": false,
+    "bg": "rgb(27, 21, 16)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 2,
+    "imageShare": 0.14,
+    "textChars": 2784,
+    "align": "start",
+    "headingPx": 56,
+    "heading": "Take the long way around Take the long w"
+   },
+   {
+    "i": 1,
+    "el": "div.relative",
+    "kind": "stacked list of 5",
+    "repeat": 5,
+    "screens": 2.29,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 4,
+    "items": 5,
+    "mediaCount": 6,
+    "imageShare": 0.9,
+    "textChars": 1283,
+    "align": "start",
+    "headingPx": 16,
+    "heading": "It started as we were about to leave"
+   },
+   {
+    "i": 2,
+    "el": "section.catalog-section",
+    "kind": "heading + grid of 7 equal items",
+    "repeat": 7,
+    "screens": 5.8,
+    "fullBleed": false,
+    "bg": "rgb(27, 16, 9)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 6,
+    "imageShare": 0.21,
+    "textChars": 615,
+    "align": "start",
+    "headingPx": 56,
+    "heading": "The same idea in five forms The same ide"
+   },
+   {
+    "i": 3,
+    "el": "section.projects-section",
+    "kind": "stacked list of 3",
+    "repeat": 5,
+    "screens": 1.12,
+    "fullBleed": false,
+    "bg": "image/gradient",
+    "cols": 3,
+    "items": 3,
+    "mediaCount": 5,
+    "imageShare": 0.35,
+    "textChars": 2134,
+    "align": "start",
+    "headingPx": 56,
+    "heading": "A house in the pines of Comporta A house"
+   },
+   {
+    "i": 4,
+    "el": "section.prova",
+    "kind": "heading + grid of 10 equal items",
+    "repeat": 10,
+    "screens": 1.93,
+    "fullBleed": false,
+    "bg": "rgb(27, 16, 9)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 3,
+    "imageShare": 1.14,
+    "textChars": 258,
+    "align": "start",
+    "headingPx": 124,
+    "heading": "Found a place for it? Found a place for "
+   }
+  ]
+ }
+}

@@ -1,0 +1,818 @@
+{
+ "tokens": {
+  "url": "https://www.casamomo.at/",
+  "title": "Casa Momo • Boutique Apartments in Graz",
+  "viewport": "1440x900",
+  "pageHeight": 19327,
+  "generator": "Framer d96cbe8",
+  "previewImage": "https://framerusercontent.com/images/AEFPssLOe6HfesxbgQodF60IhIg.png",
+  "libs": [
+   "Lenis smooth scroll",
+   "Framer site",
+   "scroll/motion attributes"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#0e1201",
+     7792177
+    ],
+    [
+     "#fff0ca",
+     1970186
+    ],
+    [
+     "#964317",
+     1340190
+    ],
+    [
+     "#bc6f45",
+     1340190
+    ],
+    [
+     "#bd83461a",
+     1159296
+    ],
+    [
+     "#fff0ca12",
+     51756
+    ],
+    [
+     "#fff0ca1a",
+     8908
+    ],
+    [
+     "#bd834626",
+     841
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#0e1201",
+     79215
+    ],
+    [
+     "#fff0ca",
+     49653
+    ],
+    [
+     "#bc6f45",
+     2505
+    ],
+    [
+     "#0e120199",
+     869
+    ],
+    [
+     "#000000",
+     816
+    ],
+    [
+     "#fff0cacc",
+     165
+    ]
+   ],
+   "borders": []
+  },
+  "customProperties": {
+   "--overflow-clip-fallback": "hidden",
+   "--one-if-corner-shape-supported": "1",
+   "--casa-p1-size": "24px",
+   "--casa-p1-lh": "1.2em",
+   "--casa-p1-ls": "-0.2px",
+   "--casa-phone": "1"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Casa Momo – Designer Apartments in Graz",
+     "family": "Inter, \"Inter Placeholder\", sans-serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "19.2px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#000000",
+     "maxWidth": "1px"
+    },
+    "h2": {
+     "sample": "Apartments",
+     "family": "\"Lay Grotesk Regular\", \"Lay Grotesk Regular Placeholder\", sans-serif",
+     "weight": "400",
+     "size": "72px",
+     "lineHeight": "72px",
+     "letterSpacing": "-0.9px",
+     "transform": "none",
+     "color": "#fff0ca",
+     "maxWidth": "354px"
+    },
+    "h3": {
+     "sample": "Design",
+     "family": "\"Lay Grotesk Regular\", \"Lay Grotesk Regular Placeholder\", sans-serif",
+     "weight": "400",
+     "size": "28.8px",
+     "lineHeight": "34.56px",
+     "letterSpacing": "-0.2px",
+     "transform": "none",
+     "color": "#bc6f45",
+     "maxWidth": "376px"
+    },
+    "body": {
+     "sample": "CASA",
+     "family": "\"EL PACRE Regular\", \"EL PACRE Regular Placeholder\", sans-serif",
+     "weight": "400",
+     "size": "180px",
+     "lineHeight": "216px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#fff0ca",
+     "maxWidth": "464px"
+    },
+    "link": {
+     "sample": "ApartmentsAAApppaaarrrtttmmmeeennntttsss",
+     "family": "sans-serif",
+     "weight": "400",
+     "size": "12px",
+     "lineHeight": "normal",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#0000ee",
+     "maxWidth": "102px"
+    },
+    "button": null,
+    "small": null
+   },
+   "weights_in_use": [
+    [
+     "Lay Grotesk Regular 400",
+     4844
+    ],
+    [
+     "Inter 400",
+     39
+    ],
+    [
+     "sans-serif 400",
+     16
+    ],
+    [
+     "EL PACRE Regular 400",
+     8
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "22px",
+     2425
+    ],
+    [
+     "29px",
+     1169
+    ],
+    [
+     "18px",
+     400
+    ],
+    [
+     "15px",
+     282
+    ],
+    [
+     "17px",
+     196
+    ],
+    [
+     "113px",
+     142
+    ],
+    [
+     "72px",
+     129
+    ],
+    [
+     "16px",
+     54
+    ],
+    [
+     "14px",
+     35
+    ],
+    [
+     "135px",
+     25
+    ],
+    [
+     "43px",
+     17
+    ],
+    [
+     "12px",
+     16
+    ]
+   ],
+   "loadedFaces": [
+    "Lay Grotesk Regular 400 normal",
+    "EL PACRE Regular 400 normal",
+    "Inter 400 normal",
+    "Lay Grotesk Regular Placeholder normal normal",
+    "Inter Placeholder normal normal",
+    "EL PACRE Regular Placeholder normal normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "Lay Grotesk Regular",
+     "weight": "400",
+     "src": "https://framerusercontent.com/assets/eegZ1ZoVjnHyJtxDMTEhJ2Bhf4.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/DpPBYI0sL4fYLgAkX8KXOPVt7c.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/4RAEQdEOrcnDkhHiiCbJOw92Lk.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/1K3W8DizY3v4emK8Mb08YHxTbs.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/tUSCtfYVM1I1IchuyCwz9gDdQ.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/VgYFWiwsAC5OYxAycRXXvhze58.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/syRNPWzAMIrcJ3wIlPIP43KjQs.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/GIryZETIX4IFypco5pYZONKhJIo.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/H89BbHkbHDzlxZzxi8uPzTsp90.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/u6gJwDuwB143kpNK1T1MDKDWkMc.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/43sJ6MfOPh1LCJt46OvyDuSbA6o.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/wccHG0r4gBDAIRhfHiOlq6oEkqw.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/WZ367JPwf9bRW6LdTHN8rXgSjw.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "Inter",
+     "weight": "700",
+     "src": "https://framerusercontent.com/assets/ia3uin3hQWqDrVloC1zEtYHWw.woff2",
+     "sheet": "inline"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "2px",
+     31
+    ],
+    [
+     "4px",
+     24
+    ],
+    [
+     "64px",
+     14
+    ]
+   ],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "1px",
+     357
+    ],
+    [
+     "2px",
+     145
+    ],
+    [
+     "10px",
+     123
+    ],
+    [
+     "6px",
+     93
+    ],
+    [
+     "12px",
+     56
+    ],
+    [
+     "4px",
+     30
+    ],
+    [
+     "8px",
+     30
+    ],
+    [
+     "3px",
+     28
+    ],
+    [
+     "5px",
+     27
+    ],
+    [
+     "24px",
+     22
+    ],
+    [
+     "32px",
+     20
+    ],
+    [
+     "16px",
+     17
+    ],
+    [
+     "48px",
+     17
+    ],
+    [
+     "7px",
+     15
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "666px",
+     107
+    ],
+    [
+     "1344px",
+     14
+    ],
+    [
+     "720px",
+     10
+    ],
+    [
+     "714px",
+     4
+    ],
+    [
+     "724px",
+     2
+    ]
+   ],
+   "grids": [
+    "2 cols, gap 12px"
+   ],
+   "sections": [
+    {
+     "tag": "div.framer-1w6hwv7",
+     "h": 1,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.framer-1xtxml1",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.framer-11gnna6",
+     "h": 1,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.framer-1ao0xob",
+     "h": 854,
+     "padY": "256px 64px",
+     "bg": null
+    },
+    {
+     "tag": "div.framer-1c97q5r",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.framer-chahzh",
+     "h": 328,
+     "padY": "256px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.framer-mefgjz",
+     "h": 4340,
+     "padY": "32px 256px",
+     "bg": null
+    },
+    {
+     "tag": "section.framer-1cs5c92",
+     "h": 1358,
+     "padY": "256px 64px",
+     "bg": null
+    },
+    {
+     "tag": "div.framer-14rt0li-container",
+     "h": 4500,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.framer-kb830o",
+     "h": 1,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.framer-1kqde9i",
+     "h": 748,
+     "padY": "256px 64px",
+     "bg": null
+    },
+    {
+     "tag": "div.framer-lanjrj",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.framer-wdibp9",
+     "h": 328,
+     "padY": "256px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.framer-12fvlh6",
+     "h": 731,
+     "padY": "64px 256px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [],
+   "easings": [],
+   "transitionedProperties": [],
+   "runningAnimations": [],
+   "keyframes": [
+    {
+     "name": "casa-pulse",
+     "steps": "0%{box-shadow: 0 0 0 -1px var(--casa-pulse);} 100%{box-shadow: 0 0 0 15px var(--casa-pulse-0);}"
+    },
+    {
+     "name": "casa-scroll-hint",
+     "steps": "0%, 100%{translate: 0px -1.5px;} 50%{translate: 0px 3px;}"
+    },
+    {
+     "name": "__framer-editorbar-spinner-spin",
+     "steps": "100%{transform: rotate(360deg);}"
+    }
+   ],
+   "hoverRules": [
+    "[data-framer-component-type=\"Text\"] a:hover, [data-framer-component-type=\"Text\"] { --font-family: var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family))); --font-style: var(--framer-link-hover-font-style,v }",
+    "a.framer-text:where(:not(.framer-image)):hover, a.framer-text:hover span.framer- { font-family: var(--framer-font-family-preview,var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-blockquote-font-family,var(--framer }",
+    "a.framer-text:hover, span.framer-text[data-nested-link]:hover { color: var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-blockquote-text-color,var(--framer-text-color,#000)))); text-decoration-line }",
+    "a.framer-text:hover, span.framer-text[data-nested-link]:hover { color: var(--framer-link-hover-text-color-rgb,var(--framer-link-hover-text-color,var(--framer-link-text-color-rgb,var(--framer-link-text-color,var(--framer-bloc }",
+    "code.framer-text a.framer-text:hover, code.framer-text span.framer-text[data-nes { color: var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-blockquote-text-color,var(--framer-code-text-color,var(--framer-text-color,# }",
+    "code.framer-text a.framer-text:hover, code.framer-text span.framer-text[data-nes { color: var(--framer-link-hover-text-color-rgb,var(--framer-link-hover-text-color,var(--framer-link-text-color-rgb,var(--framer-link-text-color,var(--framer-bloc }",
+    "a.framer-text:where(:not(.framer-image))[data-framer-page-link-current]:hover, a { color: inherit; font-family: var(--framer-font-family-preview,var(--framer-link-hover-font-family,var(--framer-link-current-font-family,var(--framer-link-font-f }",
+    "a.framer-text[data-framer-page-link-current]:hover, span.framer-text[data-framer { color: var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-text-color,#000)))); text-decoration-li }",
+    "a.framer-text[data-framer-page-link-current]:hover, span.framer-text[data-framer { color: var(--framer-link-hover-text-color-rgb,var(--framer-link-hover-text-color,var(--framer-link-current-text-color-rgb,var(--framer-link-current-text-color,v }",
+    "code.framer-text a.framer-text[data-framer-page-link-current]:hover, code.framer { color: var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-code-text-color,var(--framer-text-color }",
+    "code.framer-text a.framer-text[data-framer-page-link-current]:hover, code.framer { color: var(--framer-link-hover-text-color-rgb,var(--framer-link-hover-text-color,var(--framer-link-current-text-color-rgb,var(--framer-link-current-text-color,v }",
+    "[data-framer-component-type=\"DeprecatedRichText\"] a:hover, [data-framer-componen { font-family: var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family,Inter, Inter Placeholder, sans-serif))); font-style: var }",
+    "[data-framer-component-type=\"DeprecatedRichText\"] a[data-framer-page-link-curren { font-family: var(--framer-link-hover-font-family,var(--framer-link-current-font-family,var(--framer-link-font-family,var(--framer-font-family,Inter, Inter Place }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://www.casamomo.at/",
+  "page": {
+   "screens": 21.5,
+   "sections": 14,
+   "avgSectionScreens": 1.53
+  },
+  "hero": {
+   "kind": "full-bleed media",
+   "screens": 1,
+   "headingPx": 0,
+   "heading": "",
+   "imageShare": 2,
+   "align": "start"
+  },
+  "nav": {
+   "position": "fixed",
+   "links": 5,
+   "burgerOnDesktop": false,
+   "height": 110
+  },
+  "fixedOrSticky": [
+   "a.casa-skip 134x43 @top",
+   "header.framer-bg7hsc 1440x110 @top",
+   "div.framer-1a8ghlr-container 20x20 @top"
+  ],
+  "outline": [
+   "0. full-bleed media · 1 screens · full-bleed",
+   "1. text block · 0.95 screens · full-bleed",
+   "2. split text + media · 1 screens · full-bleed",
+   "3. statement · 0.36 screens · full-bleed · \"Apartments\"",
+   "4. full-bleed media · 4.82 screens · full-bleed · \"Boutique N°1\"",
+   "5. heading + grid of 14 equal items · 1.51 screens · full-bleed · \"Hi, I'm Moritz\"",
+   "6. text block · 5 screens · full-bleed",
+   "7. text block · 0.83 screens · full-bleed",
+   "8. split text + media · 1 screens · full-bleed",
+   "9. statement · 0.36 screens · full-bleed · \"My Philosophy\"",
+   "10. text block · 0.81 screens · full-bleed · \"Design\"",
+   "11. stacked list of 3 · 1.5 screens · full-bleed · \"Recent Reviews\"",
+   "12. heading + grid of 8 equal items · 1.28 screens · full-bleed · \"Locations\"",
+   "13. footer · 1.03 screens · full-bleed"
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "section.framer-1xtxml1",
+    "kind": "full-bleed media",
+    "repeat": 14,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 2,
+    "imageShare": 2,
+    "textChars": 101,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 1,
+    "el": "div#bigtext",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.95,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 84,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 2,
+    "el": "div.framer-1c97q5r",
+    "kind": "split text + media",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.33,
+    "textChars": 23,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 3,
+    "el": "section#apartments",
+    "kind": "statement",
+    "repeat": 0,
+    "screens": 0.36,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 21,
+    "align": "start",
+    "headingPx": 72,
+    "heading": "Apartments"
+   },
+   {
+    "i": 4,
+    "el": "section#mefgjz",
+    "kind": "full-bleed media",
+    "repeat": 9,
+    "screens": 4.82,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 9,
+    "mediaCount": 9,
+    "imageShare": 0.63,
+    "textChars": 188,
+    "align": "left",
+    "headingPx": 22,
+    "heading": "Boutique N°1"
+   },
+   {
+    "i": 5,
+    "el": "section#locations",
+    "kind": "heading + grid of 14 equal items",
+    "repeat": 14,
+    "screens": 1.51,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.34,
+    "textChars": 502,
+    "align": "left",
+    "headingPx": 135,
+    "heading": "Hi, I'm Moritz"
+   },
+   {
+    "i": 6,
+    "el": "div#tunnetext",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 5,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 0,
+    "items": 0,
+    "mediaCount": 1,
+    "imageShare": 0.2,
+    "textChars": 23,
+    "align": "center",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 7,
+    "el": "div.framer-1kqde9i",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.83,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 58,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 8,
+    "el": "div.framer-lanjrj",
+    "kind": "split text + media",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.33,
+    "textChars": 23,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 9,
+    "el": "section#apartments-1",
+    "kind": "statement",
+    "repeat": 0,
+    "screens": 0.36,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 12,
+    "align": "left",
+    "headingPx": 72,
+    "heading": "My Philosophy"
+   },
+   {
+    "i": 10,
+    "el": "section#philosophy",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.81,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 1,
+    "imageShare": 0.01,
+    "textChars": 357,
+    "align": "start",
+    "headingPx": 29,
+    "heading": "Design"
+   },
+   {
+    "i": 11,
+    "el": "div.framer-c0inle",
+    "kind": "stacked list of 3",
+    "repeat": 7,
+    "screens": 1.5,
+    "fullBleed": true,
+    "bg": "rgb(255, 240, 202)",
+    "cols": 2,
+    "items": 3,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 1908,
+    "align": "left",
+    "headingPx": 72,
+    "heading": "Recent Reviews"
+   },
+   {
+    "i": 12,
+    "el": "section#locations-1",
+    "kind": "heading + grid of 8 equal items",
+    "repeat": 8,
+    "screens": 1.28,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.31,
+    "textChars": 217,
+    "align": "left",
+    "headingPx": 135,
+    "heading": "Locations"
+   },
+   {
+    "i": 13,
+    "el": "footer.framer-18na9ah",
+    "kind": "footer",
+    "repeat": 18,
+    "screens": 1.03,
+    "fullBleed": true,
+    "bg": "rgb(150, 67, 23)",
+    "cols": 0,
+    "items": 0,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 435,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   }
+  ]
+ }
+}

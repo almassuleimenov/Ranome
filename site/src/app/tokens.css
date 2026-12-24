@@ -1,0 +1,36 @@
+:root {
+  --color-night: #1b1510; /* background dark · https://latentelight.com/ */
+  --color-glow: #feeac6; /* text on dark · https://latentelight.com/ */
+  --color-gold: #e1be9d; /* accent · https://classica-beta.vercel.app/ */
+  --color-stone: #b99d8a; /* muted · https://latentelight.com/ */
+  --color-paper: #f8f4ef; /* background light · https://casa-tori.com/ */
+  --color-ink: #2e2d2b; /* text on light · https://tyshahello.win/ */
+  --color-umber: #61594e; /* muted on light · https://tyshahello.win/ */
+  --font-display: 'Oranienbaum', serif; /* Google Fonts (OFL, free); substitute for Instrument Serif, which has no Cyrillic · https://tyshahello.win/ */
+  --size-display: 72px;
+  --tracking-display: -0.02em;
+  --leading-display: 0.96;
+  --weight-display: 400;
+  --font-title: 'Oranienbaum', serif; /* Google Fonts (OFL, free) · https://classica-beta.vercel.app/ */
+  --size-title: 116px;
+  --tracking-title: -0.025em;
+  --leading-title: 0.9;
+  --weight-title: 400;
+  --font-body: 'Golos Text', sans-serif; /* Google Fonts (OFL, free); substitute for Aeonik (commercial) · https://latentelight.com/ */
+  --size-body: 17px;
+  --tracking-body: 0em;
+  --leading-body: 1.45;
+  --weight-body: 400;
+  --ease-reveal: cubic-bezier(0.19, 1, 0.22, 1); /* заголовки · https://dwell.au/ */
+  --dur-reveal: 800ms;
+  --ease-move: cubic-bezier(0.625, 0.05, 0, 1); /* смена кадра, планировки · https://latentelight.com/ */
+  --dur-move: 600ms;
+  --ease-press: cubic-bezier(0.16, 1, 0.3, 1); /* кнопки, ссылки · https://casa-tori.com/ */
+  --dur-press: 300ms;
+  --ease-curtain: cubic-bezier(0.7, 0, 0.4, 1); /* заливка кнопок, раскрытие окна · https://classica-beta.vercel.app/ */
+  --dur-curtain: 800ms;
+  --content-width: 1360px;
+  --section-padding: 160px;
+  --radius: 2px;
+  /* layout · https://tyshahello.win/ */
+}

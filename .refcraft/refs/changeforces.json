@@ -1,0 +1,559 @@
+{
+ "tokens": {
+  "url": "https://changeforcescap.com/",
+  "title": "Change Forces Capital",
+  "viewport": "1440x900",
+  "pageHeight": 9045,
+  "generator": null,
+  "previewImage": "https://changeforcescap.com/og.png",
+  "libs": [
+   "canvas x2"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#0f3a1b",
+     6303356
+    ],
+    [
+     "#ff8120",
+     180977
+    ],
+    [
+     "#e2eabf",
+     4928
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#e2eabf",
+     36558
+    ],
+    [
+     "#0f3a1b",
+     3911
+    ],
+    [
+     "#dee9b9",
+     2042
+    ],
+    [
+     "#ff8120",
+     542
+    ]
+   ],
+   "borders": [
+    [
+     "#ff8120",
+     3
+    ],
+    [
+     "#e2eabf73",
+     2
+    ]
+   ]
+  },
+  "customProperties": {},
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "ReturnsThLRMKLFXr",
+     "family": "\"Roboto Mono\", monospace",
+     "weight": "400",
+     "size": "100px",
+     "lineHeight": "90px",
+     "letterSpacing": "normal",
+     "transform": "uppercase",
+     "color": "#e2eabf",
+     "maxWidth": "420px"
+    },
+    "h2": {
+     "sample": "Critical Resources",
+     "family": "\"Roboto Mono\", monospace",
+     "weight": "400",
+     "size": "30px",
+     "lineHeight": "30px",
+     "letterSpacing": "normal",
+     "transform": "uppercase",
+     "color": "#0f3a1b",
+     "maxWidth": "438px"
+    },
+    "h3": null,
+    "body": {
+     "sample": "The global economy sits on top of a foundation of nature – e",
+     "family": "\"Roboto Mono\", monospace",
+     "weight": "400",
+     "size": "30px",
+     "lineHeight": "36px",
+     "letterSpacing": "normal",
+     "transform": "uppercase",
+     "color": "#e2eabf",
+     "maxWidth": "492px"
+    },
+    "link": {
+     "sample": "Overview",
+     "family": "Inter, sans-serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "25.6px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#e2eabf",
+     "maxWidth": "82px"
+    },
+    "button": null,
+    "small": {
+     "sample": "Thesis",
+     "family": "\"Roboto Mono\", monospace",
+     "weight": "400",
+     "size": "30px",
+     "lineHeight": "48px",
+     "letterSpacing": "normal",
+     "transform": "uppercase",
+     "color": "#e2eabf",
+     "maxWidth": "492px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "Inter 400",
+     1388
+    ],
+    [
+     "Roboto Mono 400",
+     631
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "18px",
+     828
+    ],
+    [
+     "30px",
+     508
+    ],
+    [
+     "17px",
+     495
+    ],
+    [
+     "13px",
+     100
+    ],
+    [
+     "16px",
+     65
+    ],
+    [
+     "100px",
+     19
+    ],
+    [
+     "29px",
+     4
+    ]
+   ],
+   "loadedFaces": [
+    "Inter 400 normal",
+    "Roboto Mono 400 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "Inter",
+     "weight": "400",
+     "src": "/fonts/inter-400.woff2",
+     "sheet": "https://changeforcescap.com/_astro/index.BovOLIVr.css"
+    },
+    {
+     "family": "Roboto Mono",
+     "weight": "400",
+     "src": "/fonts/roboto-mono-400.woff2",
+     "sheet": "https://changeforcescap.com/_astro/index.BovOLIVr.css"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "40px",
+     12
+    ],
+    [
+     "32px",
+     10
+    ],
+    [
+     "10px",
+     6
+    ],
+    [
+     "16px",
+     4
+    ],
+    [
+     "24px",
+     3
+    ],
+    [
+     "3px",
+     2
+    ],
+    [
+     "38px",
+     1
+    ],
+    [
+     "90px",
+     1
+    ],
+    [
+     "270px",
+     1
+    ],
+    [
+     "180px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1037px",
+     1
+    ]
+   ],
+   "grids": [
+    "2 cols, gap 0px"
+   ],
+   "sections": [
+    {
+     "tag": "section.hero",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.transition-spacer",
+     "h": 180,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.thesis",
+     "h": 1564,
+     "padY": "90px 90px",
+     "bg": null
+    },
+    {
+     "tag": "div.transition-spacer",
+     "h": 90,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.pin-spacer",
+     "h": 3700,
+     "padY": "0px 2800px",
+     "bg": null
+    },
+    {
+     "tag": "section.origin",
+     "h": 808,
+     "padY": "180px 128px",
+     "bg": null
+    },
+    {
+     "tag": "div.transition-spacer",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.site-footer",
+     "h": 904,
+     "padY": "576px 128px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.3s",
+     13
+    ],
+    [
+     "0.4s",
+     4
+    ],
+    [
+     "0.6s",
+     1
+    ],
+    [
+     "0.8s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     15
+    ],
+    [
+     "cubic-bezier(0.16, 1, 0.3, 1)",
+     4
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "color",
+     8
+    ],
+    [
+     "transform",
+     4
+    ],
+    [
+     "opacity",
+     4
+    ],
+    [
+     "background",
+     3
+    ]
+   ],
+   "runningAnimations": [],
+   "keyframes": [
+    {
+     "name": "astroFadeInOut",
+     "steps": "0%{opacity: 1;} 100%{opacity: 0;}"
+    },
+    {
+     "name": "astroFadeIn",
+     "steps": "0%{opacity: 0; mix-blend-mode: plus-lighter;} 100%{opacity: 1; mix-blend-mode: plus-lighter;}"
+    },
+    {
+     "name": "astroFadeOut",
+     "steps": "0%{opacity: 1; mix-blend-mode: plus-lighter;} 100%{opacity: 0; mix-blend-mode: plus-lighter;}"
+    },
+    {
+     "name": "astroSlideFromRight",
+     "steps": "0%{transform: translate(100%);}"
+    },
+    {
+     "name": "astroSlideFromLeft",
+     "steps": "0%{transform: translate(-100%);}"
+    },
+    {
+     "name": "astroSlideToRight",
+     "steps": "100%{transform: translate(100%);}"
+    },
+    {
+     "name": "astroSlideToLeft",
+     "steps": "100%{transform: translate(-100%);}"
+    },
+    {
+     "name": "fade-in",
+     "steps": "0%{opacity: 0;} 100%{opacity: 1;}"
+    },
+    {
+     "name": "fade-out",
+     "steps": "0%{opacity: 1;} 100%{opacity: 0;}"
+    }
+   ],
+   "hoverRules": [
+    ".site-footer__bar[data-astro-cid-gcn2mc3v] a[data-astro-cid-gcn2mc3v]:hover { color: rgb(255, 129, 32); opacity: 1; }",
+    ".site-footer__bar[data-astro-cid-gcn2mc3v] a[data-astro-cid-gcn2mc3v].ext-link:h { opacity: 1; transform: translate(0px); }",
+    ".bottom-nav__item[data-astro-cid-ltxpr5xc]:not(.is-active):hover { color: rgb(255, 129, 32); }",
+    ".bottom-nav__item[data-astro-cid-ltxpr5xc]:not(.is-active):hover .bottom-nav__in { background: rgb(255, 129, 32); }",
+    ".bottom-nav__item[data-astro-cid-ltxpr5xc]:not(.is-active):hover .bottom-nav__la { color: rgb(255, 129, 32); }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://changeforcescap.com/",
+  "page": {
+   "screens": 10.1,
+   "sections": 8,
+   "avgSectionScreens": 1.26
+  },
+  "hero": {
+   "kind": "statement",
+   "screens": 1,
+   "headingPx": 100,
+   "heading": "RETURNS THLT MLLFOR",
+   "imageShare": 0,
+   "align": "center"
+  },
+  "nav": {
+   "position": "relative",
+   "links": 1,
+   "burgerOnDesktop": false,
+   "height": 52
+  },
+  "fixedOrSticky": [
+   "canvas#globe-canvas 1440x900 @top",
+   "canvas#photo-layer 1440x900 @top",
+   "div.hero__corner 26x26 @top",
+   "div.hero__corner 26x26 @top-right",
+   "div.hero__corner 26x26 @bottom",
+   "div.hero__corner 26x26 @bottom-right"
+  ],
+  "outline": [
+   "0. statement · 1 screens · full-bleed · \"RETURNS THLT MLLFOR\"",
+   "1. text block · 0.2 screens · full-bleed",
+   "2. text block · 1.74 screens · full-bleed · \"THESIS The natural world – its resources\"",
+   "3. text block · 0.1 screens · full-bleed",
+   "4. text block · 4.11 screens · full-bleed · \"CRITICAL RESOURCES\"",
+   "5. heading + grid of 3 equal items · 0.9 screens · full-bleed",
+   "6. text block · 1 screens · full-bleed",
+   "7. footer · 1 screens · full-bleed"
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "section#hero",
+    "kind": "statement",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 6,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 17,
+    "align": "center",
+    "headingPx": 100,
+    "heading": "RETURNS THLT MLLFOR"
+   },
+   {
+    "i": 1,
+    "el": "div#transition-ab",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.2,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 0,
+    "items": 0,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 0,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 2,
+    "el": "section#thesis",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 1.74,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 811,
+    "align": "start",
+    "headingPx": 16,
+    "heading": "THESIS The natural world – its resources"
+   },
+   {
+    "i": 3,
+    "el": "div#transition-bc",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.1,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 0,
+    "items": 0,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 0,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 4,
+    "el": "div.pin-spacer",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 4.11,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 532,
+    "align": "start",
+    "headingPx": 30,
+    "heading": "CRITICAL RESOURCES"
+   },
+   {
+    "i": 5,
+    "el": "section#origin",
+    "kind": "heading + grid of 3 equal items",
+    "repeat": 3,
+    "screens": 0.9,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 441,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 6,
+    "el": "div#transition-ef",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 0,
+    "items": 0,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 0,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 7,
+    "el": "footer#site-footer",
+    "kind": "footer",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 89,
+    "align": "center",
+    "headingPx": 0,
+    "heading": ""
+   }
+  ]
+ }
+}

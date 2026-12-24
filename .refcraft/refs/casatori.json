@@ -1,0 +1,944 @@
+{
+ "tokens": {
+  "url": "https://casa-tori.com/en/",
+  "title": "Casa Tori Retreat | Boutique Hotel in Cali, Colombia",
+  "viewport": "1440x900",
+  "pageHeight": 12933,
+  "generator": "WordPress 7.2",
+  "previewImage": "https://casa-tori.com/wp-content/uploads/2026/02/Casa-Tori.jpg",
+  "libs": [
+   "gsap 3.12.5",
+   "gsap ScrollTrigger",
+   "canvas x6",
+   "Swiper"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#f8f4ef",
+     6341351
+    ],
+    [
+     "#f4f1ea",
+     2592000
+    ],
+    [
+     "#14120e8c",
+     301320
+    ],
+    [
+     "#000000",
+     119577
+    ],
+    [
+     "#ffffff0a",
+     2765
+    ],
+    [
+     "#bdc8c4",
+     1188
+    ],
+    [
+     "#00000020",
+     720
+    ],
+    [
+     "#303c39",
+     178
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#303c39",
+     60402
+    ],
+    [
+     "#121212",
+     7064
+    ],
+    [
+     "#2c3b2d",
+     3520
+    ],
+    [
+     "#000000",
+     756
+    ],
+    [
+     "#f4ebda",
+     559
+    ],
+    [
+     "#0a0a0a",
+     546
+    ],
+    [
+     "#f8f4ef",
+     322
+    ],
+    [
+     "#ffffff",
+     294
+    ]
+   ],
+   "borders": [
+    [
+     "#303c39",
+     16
+    ],
+    [
+     "#bdc8c4",
+     13
+    ],
+    [
+     "#303c3966",
+     1
+    ],
+    [
+     "#f8f4ef",
+     1
+    ]
+   ]
+  },
+  "customProperties": {
+   "--wp-internal-comment": "\"Placeholder for wp_hoist_late_printed_styles() to replace with the global-style",
+   "--woocommerce": "#720eec",
+   "--wc-green": "#007518",
+   "--wc-red": "#a00",
+   "--wc-orange": "#ffba00",
+   "--wc-blue": "#2ea2cc",
+   "--wc-primary": "#720eec",
+   "--wc-primary-text": "#fcfbfe",
+   "--wc-secondary": "#e9e6ed",
+   "--wc-secondary-text": "#515151",
+   "--wc-highlight": "#958e09",
+   "--wc-highligh-text": "white",
+   "--wc-content-bg": "#fff",
+   "--wc-subtext": "#767676",
+   "--wc-form-border-color": "rgba(32, 7, 7, 0.8)",
+   "--wc-form-border-radius": "4px",
+   "--wc-form-border-width": "1px",
+   "--wc-destructive": "#cc1818",
+   "--wc-card-border-radius": "8px",
+   "--direction-multiplier": "1",
+   "--page-title-display": "block",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Casa Tori Retreat",
+     "family": "Forum, sans-serif",
+     "weight": "400",
+     "size": "80px",
+     "lineHeight": "88px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#303c39",
+     "maxWidth": "645px"
+    },
+    "h2": {
+     "sample": "Suites at Casa Tori, Cali",
+     "family": "Forum, sans-serif",
+     "weight": "400",
+     "size": "45px",
+     "lineHeight": "49.5px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#303c39",
+     "maxWidth": "1310px"
+    },
+    "h3": {
+     "sample": "Crafted Stillness",
+     "family": "Forum, serif",
+     "weight": "400",
+     "size": "144px",
+     "lineHeight": "155.52px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#f3e8da",
+     "maxWidth": "941px"
+    },
+    "body": {
+     "sample": "A place in Cali where architecture meets tranquility.",
+     "family": "\"Circular STD\", sans-serif",
+     "weight": "300",
+     "size": "17px",
+     "lineHeight": "22.1px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#121212",
+     "maxWidth": "645px"
+    },
+    "link": {
+     "sample": "ES",
+     "family": "\"Circular STD\", sans-serif",
+     "weight": "300",
+     "size": "14px",
+     "lineHeight": "18.2px",
+     "letterSpacing": "2.8px",
+     "transform": "uppercase",
+     "color": "#303c39",
+     "maxWidth": "36px"
+    },
+    "button": {
+     "sample": "Book",
+     "family": "\"Circular STD\", sans-serif",
+     "weight": "300",
+     "size": "14px",
+     "lineHeight": "18.2px",
+     "letterSpacing": "2.1px",
+     "transform": "uppercase",
+     "color": "#303c39",
+     "maxWidth": "79px"
+    },
+    "small": {
+     "sample": "SOUND",
+     "family": "\"Circular STD\", sans-serif",
+     "weight": "300",
+     "size": "10px",
+     "lineHeight": "25px",
+     "letterSpacing": "2px",
+     "transform": "uppercase",
+     "color": "#303c39",
+     "maxWidth": "45px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "Circular STD 300",
+     3319
+    ],
+    [
+     "Circular STD 400",
+     960
+    ],
+    [
+     "Forum 300",
+     250
+    ],
+    [
+     "BeausiteG 300",
+     60
+    ],
+    [
+     "Forum 400",
+     46
+    ],
+    [
+     "Circular Std 300",
+     3
+    ],
+    [
+     "Circular Std 400",
+     2
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "14px",
+     2326
+    ],
+    [
+     "11px",
+     939
+    ],
+    [
+     "17px",
+     894
+    ],
+    [
+     "28px",
+     247
+    ],
+    [
+     "45px",
+     78
+    ],
+    [
+     "13px",
+     48
+    ],
+    [
+     "6px",
+     34
+    ],
+    [
+     "110px",
+     32
+    ],
+    [
+     "12px",
+     26
+    ],
+    [
+     "10px",
+     9
+    ],
+    [
+     "84px",
+     3
+    ],
+    [
+     "16px",
+     2
+    ]
+   ],
+   "loadedFaces": [
+    "Forum normal normal",
+    "Circular STD normal normal",
+    "Circular STD 300 normal",
+    "Font Awesome 6 Free 900 normal",
+    "BeausiteG 300 normal",
+    "Forum 400 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "star",
+     "weight": "400",
+     "src": "../fonts/WooCommerce.woff2",
+     "sheet": "https://casa-tori.com/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=11.4.1"
+    },
+    {
+     "family": "WooCommerce",
+     "weight": "400",
+     "src": "../fonts/WooCommerce.woff2",
+     "sheet": "https://casa-tori.com/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=11.4.1"
+    },
+    {
+     "family": "Forum",
+     "weight": "normal",
+     "src": "https://casa-tori.com/wp-content/uploads/2026/07/Forum-Regular.woff2",
+     "sheet": "https://casa-tori.com/wp-content/uploads/elementor/css/post-6.css?ver=1798028992"
+    },
+    {
+     "family": "Circular STD",
+     "weight": "bold",
+     "src": "https://casa-tori.com/wp-content/uploads/2026/06/CircularStd-Bold.woff2",
+     "sheet": "https://casa-tori.com/wp-content/uploads/elementor/css/post-6.css?ver=1798028992"
+    },
+    {
+     "family": "Circular STD",
+     "weight": "normal",
+     "src": "https://casa-tori.com/wp-content/uploads/2026/06/CircularStd-Book.woff2",
+     "sheet": "https://casa-tori.com/wp-content/uploads/elementor/css/post-6.css?ver=1798028992"
+    },
+    {
+     "family": "Circular STD",
+     "weight": "300",
+     "src": "https://casa-tori.com/wp-content/uploads/2026/06/CircularStd-Light.woff2",
+     "sheet": "https://casa-tori.com/wp-content/uploads/elementor/css/post-6.css?ver=1798028992"
+    },
+    {
+     "family": "Circular STD",
+     "weight": "500",
+     "src": "https://casa-tori.com/wp-content/uploads/2026/06/CircularStd-Medium.woff2",
+     "sheet": "https://casa-tori.com/wp-content/uploads/elementor/css/post-6.css?ver=1798028992"
+    },
+    {
+     "family": "Font Awesome 6 Brands",
+     "weight": "400",
+     "src": "fa-brands-400.woff2",
+     "sheet": "https://casa-tori.com/wp-content/plugins/unlimited-elements-for-elementor-premium/assets_libraries/font-awesome6/fontawesome-all.min.css"
+    },
+    {
+     "family": "Font Awesome 6 Free",
+     "weight": "400",
+     "src": "fa-regular-400.woff2",
+     "sheet": "https://casa-tori.com/wp-content/plugins/unlimited-elements-for-elementor-premium/assets_libraries/font-awesome6/fontawesome-all.min.css"
+    },
+    {
+     "family": "Font Awesome 6 Free",
+     "weight": "900",
+     "src": "fa-solid-900.woff2",
+     "sheet": "https://casa-tori.com/wp-content/plugins/unlimited-elements-for-elementor-premium/assets_libraries/font-awesome6/fontawesome-all.min.css"
+    },
+    {
+     "family": "Font Awesome 5 Brands",
+     "weight": "400",
+     "src": "fa-brands-400.woff2",
+     "sheet": "https://casa-tori.com/wp-content/plugins/unlimited-elements-for-elementor-premium/assets_libraries/font-awesome6/fontawesome-all.min.css"
+    },
+    {
+     "family": "Font Awesome 5 Free",
+     "weight": "900",
+     "src": "fa-solid-900.woff2",
+     "sheet": "https://casa-tori.com/wp-content/plugins/unlimited-elements-for-elementor-premium/assets_libraries/font-awesome6/fontawesome-all.min.css"
+    },
+    {
+     "family": "Font Awesome 5 Free",
+     "weight": "400",
+     "src": "fa-regular-400.woff2",
+     "sheet": "https://casa-tori.com/wp-content/plugins/unlimited-elements-for-elementor-premium/assets_libraries/font-awesome6/fontawesome-all.min.css"
+    },
+    {
+     "family": "FontAwesome",
+     "weight": "",
+     "src": "fa-solid-900.woff2",
+     "sheet": "https://casa-tori.com/wp-content/plugins/unlimited-elements-for-elementor-premium/assets_libraries/font-awesome6/fontawesome-all.min.css"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "50%",
+     7
+    ],
+    [
+     "3px",
+     1
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(255, 255, 255, 0.25) 0px 1px 0px 0px inset",
+     1
+    ]
+   ],
+   "spacing_scale": [
+    [
+     "20px",
+     308
+    ],
+    [
+     "10px",
+     114
+    ],
+    [
+     "5px",
+     86
+    ],
+    [
+     "30px",
+     20
+    ],
+    [
+     "6px",
+     16
+    ],
+    [
+     "11px",
+     10
+    ],
+    [
+     "3px",
+     8
+    ],
+    [
+     "4px",
+     7
+    ],
+    [
+     "43px",
+     7
+    ],
+    [
+     "7px",
+     6
+    ],
+    [
+     "8px",
+     4
+    ],
+    [
+     "24px",
+     4
+    ],
+    [
+     "40px",
+     4
+    ],
+    [
+     "15px",
+     3
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "644px",
+     120
+    ],
+    [
+     "647px",
+     15
+    ],
+    [
+     "645px",
+     13
+    ],
+    [
+     "1310px",
+     13
+    ],
+    [
+     "1354px",
+     12
+    ]
+   ],
+   "grids": [
+    "1 cols, gap normal",
+    "1 cols, gap 0px"
+   ],
+   "sections": [
+    {
+     "tag": "div.page-content",
+     "h": 11974,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section",
+     "h": 2160,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div",
+     "h": 5175,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.bctr__meta",
+     "h": 76,
+     "padY": "20px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.bctr__meta",
+     "h": 76,
+     "padY": "20px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.bctr__meta",
+     "h": 76,
+     "padY": "20px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.elementor",
+     "h": 959,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer.elementor-element",
+     "h": 959,
+     "padY": "72px 72px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.3s",
+     798
+    ],
+    [
+     "0.4s",
+     215
+    ],
+    [
+     "1s",
+     26
+    ],
+    [
+     "0.7s",
+     6
+    ],
+    [
+     "0.5s",
+     3
+    ],
+    [
+     "0.9s",
+     2
+    ],
+    [
+     "0s",
+     1
+    ],
+    [
+     "0.6s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     1030
+    ],
+    [
+     "cubic-bezier(0.16, 1, 0.3, 1)",
+     15
+    ],
+    [
+     "ease-in-out",
+     7
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "transform",
+     209
+    ],
+    [
+     "background",
+     207
+    ],
+    [
+     "border",
+     204
+    ],
+    [
+     "box-shadow",
+     204
+    ],
+    [
+     "border-radius",
+     122
+    ],
+    [
+     "all",
+     66
+    ],
+    [
+     "opacity",
+     14
+    ],
+    [
+     "color",
+     10
+    ],
+    [
+     "fill",
+     5
+    ],
+    [
+     "height",
+     4
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "bcl-spin 16s linear",
+     1
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "jet-engine-spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(359deg);}"
+    },
+    {
+     "name": "jet-engine-map-spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(359deg);}"
+    },
+    {
+     "name": "spin",
+     "steps": "100%{transform: rotate(360deg);}"
+    },
+    {
+     "name": "eicon-spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(359deg);}"
+    },
+    {
+     "name": "fa-beat",
+     "steps": "0%, 90%{transform: scale(1);} 45%{transform: scale(var(--fa-beat-scale,1.25));}"
+    },
+    {
+     "name": "fa-beat",
+     "steps": "0%, 90%{transform: scale(1);} 45%{transform: scale(var(--fa-beat-scale,1.25));}"
+    },
+    {
+     "name": "fa-bounce",
+     "steps": "0%, 100%, 64%{transform: scale(1, 1) translateY(0px);} 10%{transform: scale(var(--fa-bounce-start-scale-x,1.1),var(--fa-bounce-start-scale-y,.9)) translateY(0);} 30%{transform: scale(var(--fa-bounce-jump-scale-x,.9),var(--fa-bounce-jump-sca"
+    },
+    {
+     "name": "fa-bounce",
+     "steps": "0%, 100%, 64%{transform: scale(1, 1) translateY(0px);} 10%{transform: scale(var(--fa-bounce-start-scale-x,1.1),var(--fa-bounce-start-scale-y,.9)) translateY(0);} 30%{transform: scale(var(--fa-bounce-jump-scale-x,.9),var(--fa-bounce-jump-sca"
+    },
+    {
+     "name": "fa-fade",
+     "steps": "50%{opacity: var(--fa-fade-opacity, .4);}"
+    },
+    {
+     "name": "fa-fade",
+     "steps": "50%{opacity: var(--fa-fade-opacity, .4);}"
+    },
+    {
+     "name": "fa-beat-fade",
+     "steps": "0%, 100%{opacity: var(--fa-beat-fade-opacity, .4); transform: scale(1);} 50%{opacity: 1; transform: scale(var(--fa-beat-fade-scale,1.125));}"
+    },
+    {
+     "name": "fa-beat-fade",
+     "steps": "0%, 100%{opacity: var(--fa-beat-fade-opacity, .4); transform: scale(1);} 50%{opacity: 1; transform: scale(var(--fa-beat-fade-scale,1.125));}"
+    }
+   ],
+   "hoverRules": [
+    ".jet-listing-grid .jet-engine-swiper-pagination-wrapper .swiper-pagination-bulle { background-color: var(--swiper-pagination-color-hover, var(--swiper-pagination-color, rgba(0, 0, 0, 0.1254901961))); }",
+    ".jet-engine-gallery-grid__item-wrap.is-lightbox:hover::before { opacity: 1; transform: translateY(0px); }",
+    ".jet-engine-gallery-slider__item-wrap.is-lightbox:hover::before { opacity: 1; transform: translateY(0px); }",
+    ".jet-listing-grid__slider .jet-slick-dots li:hover, .jet-listing-grid__slider .j { background: rgb(17, 17, 17); }",
+    ".jet-engine-file-upload__file:hover .jet-engine-file-upload__file-remove { opacity: 1; }",
+    "a:hover .jet-engine-lightbox-icon { opacity: 1; transform: translate(-50%, -50%); }",
+    ".woocommerce a.remove:hover { background: var(--wc-red); color: rgb(255, 255, 255) !important; }",
+    ".woocommerce div.product div.images .flex-control-thumbs li .woocommerce-product { opacity: 1; }",
+    ".woocommerce div.product div.images .flex-control-thumbs li.woocommerce-product- { opacity: 0; }",
+    ".woocommerce div.product div.images .flex-control-thumbs li.woocommerce-product- { opacity: 1; }",
+    ".woocommerce div.product .woocommerce-tabs ul.tabs li a:hover { text-decoration: none; color: rgb(107, 107, 107); }",
+    ".woocommerce nav.woocommerce-pagination ul li a:focus, .woocommerce nav.woocomme { background: rgb(233, 230, 237); color: rgb(129, 111, 152); }",
+    ".woocommerce p.stars a:hover ~ a::before { content: \"\"; }",
+    ".woocommerce p.stars:hover a::before { content: \"\"; }",
+    ".woocommerce:where(body:not(.woocommerce-block-theme-has-button-styles)) #respon { background-color: rgb(220, 215, 226); text-decoration: none; background-image: none; color: rgb(81, 81, 81); }",
+    ".woocommerce:where(body:not(.woocommerce-block-theme-has-button-styles)) #respon { background-color: rgb(114, 73, 164); color: rgb(255, 255, 255); }",
+    ".woocommerce:where(body:not(.woocommerce-block-theme-has-button-styles)) #respon { background-color: rgb(127, 84, 179); color: rgb(255, 255, 255); }",
+    ".woocommerce:where(body:not(.woocommerce-block-theme-has-button-styles)) #respon { color: inherit; background-color: rgb(233, 230, 237); }",
+    ".woocommerce-order-withdrawal-content__button--secondary.button:focus, .woocomme { background: 0px 0px; color: inherit; }",
+    "a:active, a:hover { color: rgb(51, 51, 102); }",
+    "a:not([href]):not([tabindex]), a:not([href]):not([tabindex]):focus, a:not([href] { color: inherit; text-decoration: none; }",
+    "[type=\"button\"]:focus, [type=\"button\"]:hover, [type=\"submit\"]:focus, [type=\"subm { background-color: rgb(204, 51, 102); color: rgb(255, 255, 255); text-decoration: none; }",
+    "table tbody tr:hover > td, table tbody tr:hover > th { background-color: rgba(128, 128, 128, 0.1); }",
+    ".elementor-button:focus, .elementor-button:hover, .elementor-button:visited { color: rgb(255, 255, 255); }",
+    ".elementor-icon:hover { color: rgb(105, 114, 125); }",
+    ".cpel-switcher--drop-on-hover .cpel-switcher__nav:hover .cpel-switcher__toggle:: { width: min(33%, 2.5em); }",
+    ".cpel-switcher--drop-on-hover .cpel-switcher__nav:hover .cpel-switcher__toggle a { transform: rotateX(calc(var(--rotate) + 180deg)); transition-delay: 0s; }",
+    ".cpel-switcher--drop-on-hover .cpel-switcher__nav:hover .cpel-switcher__list { max-height: calc(100% * var(--langs)); transition: max-height 0.4s ease-in; }",
+    ".she-totop-btn:hover { background-color: var(--she-totop-hover); }",
+    ".elementor-3028 .elementor-element.elementor-element-206dc43 .uc_button:hover { border-style: solid; border-width: 1px; border-color: var( --e-global-color-primary ); color: var( --e-global-color-secondary ); }",
+    ".elementor-3028 .elementor-element.elementor-element-206dc43 .uc_button:hover sp { color: var( --e-global-color-secondary ); }",
+    ".elementor-3028 .elementor-element.elementor-element-4757dc3 .uc_button:hover { border-style: solid; border-width: 1px; border-color: var( --e-global-color-primary ); color: var( --e-global-color-secondary ); }",
+    ".elementor-3028 .elementor-element.elementor-element-4757dc3 .uc_button:hover sp { color: var( --e-global-color-secondary ); }",
+    ".elementor-3028 .elementor-element.elementor-element-bd67470 .uc_button:hover { border-style: solid; border-width: 1px; border-color: var( --e-global-color-primary ); color: var( --e-global-color-primary ); }",
+    ".elementor-3028 .elementor-element.elementor-element-bd67470 .uc_button:hover sp { color: var( --e-global-color-primary ); }",
+    ".elementor-3335 .elementor-element.elementor-element-5dae811 .uc_button:hover { border-style: solid; border-width: 1px; border-color: var( --e-global-color-primary ); color: var( --e-global-color-secondary ); }",
+    ".elementor-3335 .elementor-element.elementor-element-5dae811 .uc_button:hover sp { color: var( --e-global-color-secondary ); }",
+    ".elementor-3335 .elementor-element.elementor-element-46affdd a:hover .ue-link-ho { width: 30px; }",
+    ".elementor-3335 .elementor-element.elementor-element-46affdd a:hover .ue-link-ho { transform: rotate(0deg); }",
+    ".elementor-3323 .elementor-element.elementor-element-6efb7ab a:hover .ue-link-ho { width: 30px; }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://casa-tori.com/en/",
+  "page": {
+   "screens": 14.4,
+   "sections": 9,
+   "avgSectionScreens": 1.61
+  },
+  "hero": {
+   "kind": "full-bleed media",
+   "screens": 0.97,
+   "headingPx": 0,
+   "heading": "",
+   "imageShare": 0.92,
+   "align": "n/a"
+  },
+  "nav": {
+   "position": "relative",
+   "links": 4,
+   "burgerOnDesktop": true,
+   "height": 30
+  },
+  "fixedOrSticky": [
+   "div#ct-fixed-footer 1440x55 @bottom",
+   "div.ct-works-button 1440x900 @bottom",
+   "div#ct-vision-bg 1440x900 @bottom",
+   "div#ct-vision-wrapper 1440x900 @bottom",
+   "div.cgl-container 1440x900 @top",
+   "canvas.cgl-grain-canvas 1440x900 @top"
+  ],
+  "outline": [
+   "0. full-bleed media · 0.97 screens · full-bleed",
+   "1. heading + grid of 14 equal items · 0.54 screens · full-bleed · \"Casa Tori Retreat\"",
+   "2. full-bleed media · 0.99 screens · full-bleed · \"Suites at Casa Tori, Cali\"",
+   "3. heading + grid of 5 equal items · 8.15 screens · full-bleed · \"A residence shaped by stillness.\"",
+   "4. text block · 0.64 screens · full-bleed",
+   "5. heading + grid of 12 equal items · 1.31 screens · full-bleed · \"A new hotel concept: A space wrapped in \"",
+   "6. full-bleed media · 0.7 screens · full-bleed · \"Explore Our Amenities\"",
+   "7. nav bar · 0.08 screens · full-bleed · \"Accommodation Accommodation Accommodatio\"",
+   "8. footer · 1.07 screens · full-bleed · \"Cra. 27 #2-39 Oeste, Cali, Valle del Cau\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "div.elementor-element",
+    "kind": "full-bleed media",
+    "repeat": 3,
+    "screens": 0.97,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.92,
+    "textChars": 3018,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 1,
+    "el": "div.elementor-element",
+    "kind": "heading + grid of 14 equal items",
+    "repeat": 14,
+    "screens": 0.54,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 5997,
+    "align": "left",
+    "headingPx": 80,
+    "heading": "Casa Tori Retreat"
+   },
+   {
+    "i": 2,
+    "el": "div.elementor-element",
+    "kind": "full-bleed media",
+    "repeat": 18,
+    "screens": 0.99,
+    "fullBleed": true,
+    "bg": "rgb(248, 244, 239)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 1,
+    "imageShare": 0.98,
+    "textChars": 49128,
+    "align": "left",
+    "headingPx": 45,
+    "heading": "Suites at Casa Tori, Cali"
+   },
+   {
+    "i": 3,
+    "el": "div.elementor-element",
+    "kind": "heading + grid of 5 equal items",
+    "repeat": 5,
+    "screens": 8.15,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 12,
+    "imageShare": 0.14,
+    "textChars": 27494,
+    "align": "start",
+    "headingPx": 110,
+    "heading": "A residence shaped by stillness."
+   },
+   {
+    "i": 4,
+    "el": "div.elementor-element",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.64,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 1,
+    "imageShare": 0.5,
+    "textChars": 546,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 5,
+    "el": "div.elementor-element",
+    "kind": "heading + grid of 12 equal items",
+    "repeat": 12,
+    "screens": 1.31,
+    "fullBleed": true,
+    "bg": "rgb(248, 244, 239)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 10967,
+    "align": "center",
+    "headingPx": 45,
+    "heading": "A new hotel concept: A space wrapped in "
+   },
+   {
+    "i": 6,
+    "el": "div.elementor-element",
+    "kind": "full-bleed media",
+    "repeat": 7,
+    "screens": 0.7,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 3,
+    "mediaCount": 1,
+    "imageShare": 0.94,
+    "textChars": 23542,
+    "align": "center",
+    "headingPx": 80,
+    "heading": "Explore Our Amenities"
+   },
+   {
+    "i": 7,
+    "el": "header.elementor",
+    "kind": "nav bar",
+    "repeat": 13,
+    "screens": 0.08,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 3,
+    "items": 3,
+    "mediaCount": 1,
+    "imageShare": 0.07,
+    "textChars": 20415,
+    "align": "n/a",
+    "headingPx": 14,
+    "heading": "Accommodation Accommodation Accommodatio"
+   },
+   {
+    "i": 8,
+    "el": "footer.elementor",
+    "kind": "footer",
+    "repeat": 8,
+    "screens": 1.07,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 4,
+    "mediaCount": 5,
+    "imageShare": 0.98,
+    "textChars": 16662,
+    "align": "center",
+    "headingPx": 28,
+    "heading": "Cra. 27 #2-39 Oeste, Cali, Valle del Cau"
+   }
+  ]
+ }
+}

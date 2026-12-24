@@ -1,0 +1,129 @@
+[
+ {
+  "name": "Latente",
+  "url": "https://latentelight.com/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Тёплый свет в темноте: то же, что подсветка фасада Реномэ",
+  "take": [
+   "палитра",
+   "движение",
+   "идея"
+  ],
+  "genre": "свет, предметный дизайн",
+  "outside_industry": true,
+  "observed_motion": "Скролл ведёт время от 18:00 к 22:00, лампа поворачивается и загорается; интерфейс почти неподвижен",
+  "idea": "Время суток как ось прокрутки",
+  "tokens_file": ".refcraft/refs/latente.json"
+ },
+ {
+  "name": "Tysha",
+  "url": "https://tyshahello.win/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Архитектура в сумерках, крупная сжатая антиква",
+  "take": [
+   "типографика",
+   "ритм"
+  ],
+  "genre": "архитектурное бюро",
+  "outside_industry": false,
+  "observed_motion": "Полноэкранные кадры сменяются со скроллом, заголовки стоят спокойно",
+  "idea": "День дома по часам",
+  "tokens_file": ".refcraft/refs/tysha.json"
+ },
+ {
+  "name": "Casa Tori",
+  "url": "https://casa-tori.com/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Светлые паузы между тёмными сценами",
+  "take": [
+   "светлая пара",
+   "сетка"
+  ],
+  "genre": "отель",
+  "outside_industry": true,
+  "observed_motion": "Кадры разной величины плывут с разной скоростью вокруг фразы",
+  "idea": "Фраза в центре, вокруг неё плывут кадры",
+  "tokens_file": ".refcraft/refs/casatori.json"
+ },
+ {
+  "name": "Vensa One",
+  "url": "https://www.vensaone.com/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Одна башня, нарисованная линиями света",
+  "take": [
+   "3D-сцена"
+  ],
+  "genre": "девелопмент",
+  "outside_industry": false,
+  "observed_motion": "Модель башни собирается из световых линий и вращается от скролла",
+  "idea": "Здание сначала линия, потом объём",
+  "tokens_file": ".refcraft/refs/vensa.json"
+ },
+ {
+  "name": "Dwell",
+  "url": "https://dwell.au/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Сайт дня: одна фраза на экран",
+  "take": [
+   "темп",
+   "кривые"
+  ],
+  "genre": "жильё",
+  "outside_industry": false,
+  "observed_motion": "Слова выезжают по буквам, 0.8s expo-out",
+  "idea": "Одна мысль на экран",
+  "tokens_file": ".refcraft/refs/dwell.json"
+ },
+ {
+  "name": "Классика",
+  "url": "https://classica-beta.vercel.app/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Прошлый проект для того же застройщика, заказчик и автор его любят",
+  "take": [
+   "кнопки",
+   "контакты",
+   "подвал"
+  ],
+  "genre": "девелопмент",
+  "outside_industry": false,
+  "observed_motion": "Кнопка: заливка поднимается шторкой, знак справа поворачивается; заставка с логотипом открывается занавесом",
+  "idea": "Один знак проекта живёт в кнопках, списках и заставке",
+  "tokens_file": ".refcraft/refs/classica.json"
+ },
+ {
+  "name": "Ankra",
+  "url": "https://ankrahebergement.ca/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Загрузка становится первой сценой",
+  "take": [
+   "заставка"
+  ],
+  "genre": "отдых на природе",
+  "outside_industry": true,
+  "observed_motion": "Фото видно внутри буквы, форма растёт и раскрывается на весь экран",
+  "idea": "Смотрим на дом через форму из логотипа",
+  "tokens_file": ".refcraft/refs/ankra.json"
+ },
+ {
+  "name": "Casa Momo",
+  "url": "https://www.casamomo.at/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Крупное имя поверх кадра, фото поднимается за буквами",
+  "take": [
+   "обложка"
+  ],
+  "genre": "апартаменты",
+  "outside_industry": true,
+  "observed_motion": "Имя огромными буквами, шапка с одной кнопкой",
+  "idea": "Имя и снимок в одной плоскости",
+  "tokens_file": ".refcraft/refs/casamomo.json"
+ }
+]

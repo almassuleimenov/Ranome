@@ -1,0 +1,654 @@
+{
+ "tokens": {
+  "url": "https://dwell.au/",
+  "title": "Dwell | A new way home",
+  "viewport": "1440x900",
+  "pageHeight": 900,
+  "generator": null,
+  "previewImage": "https://cdn.sanity.io/images/0z69tkak/production/13707176b30c0ee0c530e85cbd3eb9b847aef380-600x314.gif",
+  "libs": [
+   "canvas x1",
+   "scroll/motion attributes"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#f5f4ed",
+     3431710
+    ],
+    [
+     "#161605",
+     2597731
+    ],
+    [
+     "#1d1f11",
+     1296000
+    ],
+    [
+     "#aad1ee",
+     1203048
+    ],
+    [
+     "#373710",
+     953596
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#373710",
+     5564
+    ],
+    [
+     "#aad1ee",
+     2228
+    ],
+    [
+     "#f5f4ed",
+     1881
+    ],
+    [
+     "#161605",
+     12
+    ]
+   ],
+   "borders": []
+  },
+  "customProperties": {
+   "--font-serif": "\"bo\",Georgia,serif",
+   "--font-mono": "\"fr\",monospace",
+   "--font-weight-body": "360",
+   "--font-width-body": "90%",
+   "--icon-unit": "calc(1*max(1px,min(.0661376vw,.124069svh)))",
+   "--field-unit": "calc(1*max(1px,min(.0661376vw,.124069svh)))",
+   "--fab-unit": "calc(1*max(1px,min(.0661376vw,.124069svh)))",
+   "--o3": "cubic-bezier(.33,1,.68,1)",
+   "--o4": "cubic-bezier(.25,1,.5,1)",
+   "--o6": "cubic-bezier(.19,1,.22,1)",
+   "--io2": "cubic-bezier(.45,0,.55,1)",
+   "--color-sky": "#aad1ee",
+   "--color-dawn": "#badcf7",
+   "--color-mist": "#c4dcee",
+   "--color-cloud": "#d1e5f4",
+   "--color-stone": "#dad9d2",
+   "--color-chalk": "#f5f4ed",
+   "--color-moss": "#5d5d49",
+   "--color-slate": "#30301a",
+   "--color-bark": "#373710",
+   "--color-shade": "#1d1f11",
+   "--color-night": "#161605",
+   "--color-fern": "#37a46d",
+   "--color-ember": "#c32e2e",
+   "--color-text": "var(--color-chalk)",
+   "--color-background": "var(--color-night)",
+   "--space-xs": "calc(8*max(1px,min(.0661376vw,.124069svh)))",
+   "--space-sm": "calc(12*max(1px,min(.0661376vw,.124069svh)))",
+   "--space-md": "calc(20*max(1px,min(.0661376vw,.124069svh)))",
+   "--space-lg": "calc(24*max(1px,min(.0661376vw,.124069svh)))",
+   "--radius-xs": "calc(4*max(1px,min(.0661376vw,.124069svh)))",
+   "--radius-sm": "calc(8*max(1px,min(.0661376vw,.124069svh)))",
+   "--radius-md": "calc(12*max(1px,min(.0661376vw,.124069svh)))",
+   "--radius-lg": "calc(16*max(1px,min(.0661376vw,.124069svh)))",
+   "--z-scrollbar": "1",
+   "--z-cover": "10",
+   "--z-menu": "3",
+   "--z-glass": "4",
+   "--z-gl": "5",
+   "--z-header": "6"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "A new Anewway wayhomehome",
+     "family": "bo, Georgia, serif",
+     "weight": "360",
+     "size": "160px",
+     "lineHeight": "147.2px",
+     "letterSpacing": "-4.80001px",
+     "transform": "lowercase",
+     "color": "#aad1ee",
+     "maxWidth": "1416px"
+    },
+    "h2": {
+     "sample": "meetmeet DwellDwell",
+     "family": "bo, Georgia, serif",
+     "weight": "359",
+     "size": "140.849px",
+     "lineHeight": "108.454px",
+     "letterSpacing": "-8.45094px",
+     "transform": "none",
+     "color": "#aad1ee",
+     "maxWidth": "1408px"
+    },
+    "h3": null,
+    "body": {
+     "sample": "Follow us",
+     "family": "fr, monospace",
+     "weight": "400",
+     "size": "14px",
+     "lineHeight": "14.7px",
+     "letterSpacing": "-0.42px",
+     "transform": "uppercase",
+     "color": "#373710",
+     "maxWidth": "95px"
+    },
+    "link": {
+     "sample": "Build your homeBuild your homeBuild your homeBuild your home",
+     "family": "fr, monospace",
+     "weight": "400",
+     "size": "12px",
+     "lineHeight": "12px",
+     "letterSpacing": "-0.36px",
+     "transform": "uppercase",
+     "color": "#aad1ee",
+     "maxWidth": "106px"
+    },
+    "button": {
+     "sample": "Register",
+     "family": "bo, Georgia, serif",
+     "weight": "360",
+     "size": "48px",
+     "lineHeight": "45.6px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#373710",
+     "maxWidth": "164px"
+    },
+    "small": {
+     "sample": "How it works",
+     "family": "fr, monospace",
+     "weight": "400",
+     "size": "12px",
+     "lineHeight": "12px",
+     "letterSpacing": "-0.36px",
+     "transform": "uppercase",
+     "color": "#aad1ee",
+     "maxWidth": "55px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "bo 359",
+     418
+    ],
+    [
+     "bo 360",
+     399
+    ],
+    [
+     "fr 400",
+     309
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "24px",
+     490
+    ],
+    [
+     "12px",
+     300
+    ],
+    [
+     "48px",
+     174
+    ],
+    [
+     "64px",
+     30
+    ],
+    [
+     "16px",
+     26
+    ],
+    [
+     "41px",
+     22
+    ],
+    [
+     "83px",
+     18
+    ],
+    [
+     "141px",
+     17
+    ],
+    [
+     "40px",
+     13
+    ],
+    [
+     "160px",
+     12
+    ],
+    [
+     "81px",
+     12
+    ],
+    [
+     "14px",
+     9
+    ]
+   ],
+   "loadedFaces": [
+    "bo 100 900 normal",
+    "fr 400 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "bo",
+     "weight": "100 900",
+     "src": "/assets/bogart-alt-variable-352828295aca9ad7.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "bo",
+     "weight": "100 900",
+     "src": "/assets/bogart-alt-latin-08548c5b52877c5a.woff2",
+     "sheet": "inline"
+    },
+    {
+     "family": "fr",
+     "weight": "400",
+     "src": "/assets/fragment-mono-regular-03840eb52c613576.woff2",
+     "sheet": "inline"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "16px",
+     9
+    ],
+    [
+     "50%",
+     6
+    ],
+    [
+     "12px",
+     3
+    ],
+    [
+     "1000px",
+     3
+    ],
+    [
+     "16px 16px 0px 0px",
+     1
+    ]
+   ],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "16px",
+     12
+    ],
+    [
+     "32px",
+     11
+    ],
+    [
+     "12px",
+     9
+    ],
+    [
+     "8px",
+     8
+    ],
+    [
+     "80px",
+     6
+    ],
+    [
+     "64px",
+     4
+    ],
+    [
+     "19px",
+     4
+    ],
+    [
+     "83px",
+     3
+    ],
+    [
+     "48px",
+     3
+    ],
+    [
+     "20px",
+     2
+    ],
+    [
+     "24px",
+     2
+    ],
+    [
+     "11px",
+     2
+    ],
+    [
+     "3px",
+     2
+    ],
+    [
+     "13px",
+     2
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1416px",
+     17
+    ],
+    [
+     "616px",
+     3
+    ],
+    [
+     "1408px",
+     2
+    ],
+    [
+     "1120px",
+     1
+    ],
+    [
+     "1280px",
+     1
+    ]
+   ],
+   "grids": [
+    "2 cols, gap 48px",
+    "2 cols, gap 12px",
+    "1 cols, gap normal",
+    "2 cols, gap 4.006px",
+    "1 cols, gap 13.333px",
+    "1 cols, gap 19px"
+   ],
+   "sections": [
+    {
+     "tag": "div.page_",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "footer",
+     "h": 1514,
+     "padY": "0px 0px",
+     "bg": "#f5f4ed"
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.8s",
+     18
+    ],
+    [
+     "0.18s",
+     6
+    ],
+    [
+     "0.25s",
+     3
+    ],
+    [
+     "1.2s",
+     1
+    ],
+    [
+     "0.3s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "cubic-bezier(0.19, 1, 0.22, 1)",
+     19
+    ],
+    [
+     "ease-out",
+     9
+    ],
+    [
+     "linear",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "transform",
+     21
+    ],
+    [
+     "color",
+     4
+    ],
+    [
+     "background-color",
+     3
+    ],
+    [
+     "scale",
+     1
+    ]
+   ],
+   "runningAnimations": [],
+   "keyframes": [
+    {
+     "name": "menu-underline-reveal",
+     "steps": "0%{clip-path: inset(0px 100% 0px 0px);} 100%{clip-path: inset(0px);}"
+    },
+    {
+     "name": "form-picker-open",
+     "steps": "0%{opacity: 0;} 100%{opacity: 1;}"
+    },
+    {
+     "name": "fab-form-edge",
+     "steps": "0%{mask-size: 100% 0px;} 100%{mask-size: 100% 100%;}"
+    },
+    {
+     "name": "home-scroll",
+     "steps": "0%{transform: translateY(-100%);} 100%{transform: translateY(100%);}"
+    },
+    {
+     "name": "hero-parallax",
+     "steps": "0%{translate: 0px;} 100%{translate: 0 var(--hero-parallax-distance);}"
+    },
+    {
+     "name": "builder-preview-collapse",
+     "steps": "0%{transform: translateY(0px) scale(1);} 100%{transform: translateY(calc((var(--builder-preview-height) - var(--builder-preview-collapsed-height))/2))scale(.6);}"
+    }
+   ],
+   "hoverRules": [
+    ".menu-card-link:hover .menu-card-underline { --u-a: 102%; --u-b: 0%; --u-d: 0s; }",
+    "#nav-builder:hover { --b-s: 1.04; }",
+    "#sb:hover #sb-thumb { opacity: 1; }",
+    "#sb:hover #sb-thumb::before { left: 9px; right: 9px; }",
+    "#sb:hover #sb-thumb .scrollbar-ink-bar { x: 9px; rx: 3px; width: calc(100% - 18px); }",
+    ".legal-contact a:hover { text-decoration: underline; }",
+    ":where(a, button):where(:not(:-webkit-any(:disabled, [aria-disabled=\"true\"]))):h { --t-y: -100%; }",
+    ":where(a, button):where():hover .button-text { --t-y: -100%; }",
+    ":where(a, button):where(:not(:is(:disabled, [aria-disabled=\"true\"]))):hover .but { --t-y: -100%; }",
+    ".glass:not(.glass-open):hover::before { background: radial-gradient(circle at 75% 75%, rgba(170, 209, 238, 0.22), rgba(0, 0, 0, 0) 75%), rgba(62, 62, 56, 0.2); }",
+    ".glass, .glass.glass-open, .glass:not(.glass-open):hover { color: buttontext; }",
+    ".glass::before, .glass.glass-open::before, .glass:not(.glass-open):hover::before { box-shadow: none; mask-image: none; backdrop-filter: none; background: buttonface; border: 1px solid buttontext; }",
+    ".glass-pill:not(.glass-open)::before, .glass-pill:not(.glass-open):hover::before { background: radial-gradient(circle var(--g-radius)at 85% calc(75% + calc(18*max(1px,min(.0661376vw,.124069svh)))),rgb(170,209,238,calc(var(--g-hover,0)*.22)),rg }",
+    ".glass-pill:hover { --g-hover: 1; }",
+    ".glass:not(:-webkit-any(.glass-pill, .glass-open, .glass-gpu)):hover::before { background: radial-gradient(circle at 75% 75%,rgb(170,209,238,calc(var(--g-rest)*.22)),transparent 75%),color-mix(in srgb,var(--g-native-base),var(--color-cloud }",
+    ".glass:not(:is(.glass-pill, .glass-open, .glass-gpu)):hover::before { background: radial-gradient(circle at 75% 75%,rgb(170,209,238,calc(var(--g-rest)*.22)),transparent 75%),color-mix(in srgb,var(--g-native-base),var(--color-cloud }",
+    ".glass-gpu:not(.glass-open)::before, .glass-gpu:not(.glass-open):hover::before { opacity: var(--g-shadow,1); backdrop-filter: none; background: 0px 0px; }",
+    "#foo-links a:hover, #foo-social a:hover, #foo-bottom a:hover { --u-s: 1; --u-o: left; }",
+    "#fab:hover { --g-hover: 1; }",
+    "#fab:has(> #fab-links > .fab-ask:hover) { --a-y: -100%; }",
+    "#fab:has(> #fab-links > .fab-primary:hover) { --r-y: -100%; }",
+    ".form-picker summary:hover, .form-radio:hover, .form-checkbox-row:hover { border-color: var(--field-hover-border); background-color: var(--field-hover-fill); }",
+    ".form-field:hover:where() { border-color: var(--field-hover-border); background-color: var(--field-hover-fill); }",
+    ".form-field:hover:where() { border-color: var(--field-hover-border); background-color: var(--field-hover-fill); }",
+    ".form-field:hover:where(:not(:is(:focus-within, :has(:disabled)))) { border-color: var(--field-hover-border); background-color: var(--field-hover-fill); }",
+    ".form-picker :where(details[open]) summary:hover { border-color: var(--field-active); background: var(--field-menu); }",
+    ".form-selector:enabled:hover { background: var(--field-selector-hover); }",
+    ".fab-submit:enabled:hover { --t-y: -100%; }",
+    "#home-comparison-chart:not(.glass-open):hover::before { background: rgba(62, 62, 56, 0.2); }",
+    "#home-comparison-toggle label:hover .home-comparison-year { transform: scale(1.08); }",
+    "#home-comparison-toggle label:hover :where(input:not(:checked)) + .home-comparis { background: rgba(255, 255, 255, 0.12); }",
+    "#home-story:hover { --s-s: 1.04; --u-a: 102%; --u-b: 0%; --u-d: 0s; }",
+    "[data-hero-story]:hover { --u-a: 102%; --u-b: 0%; --u-d: 0s; }",
+    ".faq-player-controls :where(button):hover { --video-icon-scale: 1.15; color: var(--color-stone); }",
+    ".faq-player-timeline:hover { --video-track-scale: 1.5; --video-control-ink: var(--color-stone); color: var(--color-stone); }",
+    ".faq-chip:hover { background-color: rgba(170, 209, 238, 0.24); }",
+    ".faq-chip:hover { color: highlighttext; background-color: highlight; }",
+    ".faq-rail-arrows :where(button):not(:disabled):hover { color: var(--color-sky); }",
+    ".faq-tab:hover { background: rgb(29, 31, 17); }",
+    ".faq-item:hover { background-color: rgba(170, 209, 238, 0.24); }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://dwell.au/",
+  "page": {
+   "screens": 1,
+   "sections": 6,
+   "avgSectionScreens": 1.95
+  },
+  "hero": {
+   "kind": "full-bleed media",
+   "screens": 1.03,
+   "headingPx": 160,
+   "heading": "a new a n e w way w a y home h o m e",
+   "imageShare": 2.31,
+   "align": "start"
+  },
+  "nav": {
+   "position": "absolute",
+   "links": 12,
+   "burgerOnDesktop": false,
+   "height": 108
+  },
+  "fixedOrSticky": [
+   "a.skip-link 125x46 @top",
+   "nav#fab 200x50 @bottom",
+   "div#load 1440x900 @top"
+  ],
+  "outline": [
+   "0. full-bleed media · 1.03 screens · full-bleed · \"a new a n e w way w a y home h o m e\"",
+   "1. heading + grid of 4 equal items · 5 screens · full-bleed · \"meet m e e t Dwell D w e l l\"",
+   "2. stacked list of 4 · 3 screens · full-bleed · \"build b u i l d for the f o r t h e futu\"",
+   "3. form · 0.87 screens · full-bleed · \"compared c o m p a r e d with traditiona\"",
+   "4. footer · 1.68 screens · full-bleed · \"a new a n e w way w a y home h o m e\"",
+   "5. nav bar · 0.12 screens · full-bleed"
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "section#home-hero",
+    "kind": "full-bleed media",
+    "repeat": 0,
+    "screens": 1.03,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 4,
+    "imageShare": 2.31,
+    "textChars": 230,
+    "align": "start",
+    "headingPx": 160,
+    "heading": "a new a n e w way w a y home h o m e"
+   },
+   {
+    "i": 1,
+    "el": "section#home-overview",
+    "kind": "heading + grid of 4 equal items",
+    "repeat": 4,
+    "screens": 5,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 5,
+    "items": 6,
+    "mediaCount": 1,
+    "imageShare": 0.02,
+    "textChars": 219,
+    "align": "center",
+    "headingPx": 141,
+    "heading": "meet m e e t Dwell D w e l l"
+   },
+   {
+    "i": 2,
+    "el": "section#home-steps",
+    "kind": "stacked list of 4",
+    "repeat": 3,
+    "screens": 3,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 3,
+    "items": 4,
+    "mediaCount": 2,
+    "imageShare": 0.16,
+    "textChars": 743,
+    "align": "end",
+    "headingPx": 48,
+    "heading": "build b u i l d for the f o r t h e futu"
+   },
+   {
+    "i": 3,
+    "el": "section#home-comparison",
+    "kind": "form",
+    "repeat": 3,
+    "screens": 0.87,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 4,
+    "imageShare": 2.03,
+    "textChars": 1306,
+    "align": "start",
+    "headingPx": 64,
+    "heading": "compared c o m p a r e d with traditiona"
+   },
+   {
+    "i": 4,
+    "el": "footer#foo",
+    "kind": "footer",
+    "repeat": 0,
+    "screens": 1.68,
+    "fullBleed": true,
+    "bg": "rgb(245, 244, 237)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 2,
+    "imageShare": 0.16,
+    "textChars": 228,
+    "align": "start",
+    "headingPx": 81,
+    "heading": "a new a n e w way w a y home h o m e"
+   },
+   {
+    "i": 5,
+    "el": "header#h",
+    "kind": "nav bar",
+    "repeat": 5,
+    "screens": 0.12,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.03,
+    "textChars": 211,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   }
+  ]
+ }
+}

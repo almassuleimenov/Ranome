@@ -1,0 +1,859 @@
+{
+ "tokens": {
+  "url": "https://classica-beta.vercel.app/",
+  "title": "ЖК «Классика» в Тольятти — квартиры от застройщика «Единение»",
+  "viewport": "1440x900",
+  "pageHeight": 23773,
+  "generator": null,
+  "previewImage": null,
+  "libs": [
+   "Lenis smooth scroll",
+   "canvas x1"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#39251b",
+     7999569
+    ],
+    [
+     "#fefaf7",
+     5825326
+    ],
+    [
+     "#e1be9d",
+     66665
+    ],
+    [
+     "#d9c6b9",
+     28577
+    ],
+    [
+     "#55392b",
+     19667
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#55392b",
+     46147
+    ],
+    [
+     "#fefaf7",
+     14751
+    ],
+    [
+     "#7d6757",
+     9511
+    ],
+    [
+     "#e1be9d",
+     1804
+    ],
+    [
+     "#39251b",
+     840
+    ]
+   ],
+   "borders": [
+    [
+     "#55392b",
+     46
+    ],
+    [
+     "#e1be9d",
+     5
+    ],
+    [
+     "#fefaf7",
+     3
+    ]
+   ]
+  },
+  "customProperties": {
+   "--color-paper": "#fefaf7",
+   "--color-sand": "#d9c6b9",
+   "--color-ink": "#55392b",
+   "--color-night": "#39251b",
+   "--color-gold": "#e1be9d",
+   "--color-taupe": "#7d6757",
+   "--font-display": "var(--f-display), serif",
+   "--size-display": "clamp(44px, 7.4vw, 120px)",
+   "--tracking-display": "-.02em",
+   "--leading-display": ".94",
+   "--weight-display": "400",
+   "--font-script": "var(--f-script), cursive",
+   "--size-script": "1.1em",
+   "--tracking-script": "0",
+   "--leading-script": "1",
+   "--weight-script": "400",
+   "--font-body": "var(--f-body), sans-serif",
+   "--size-body": "17px",
+   "--tracking-body": "0",
+   "--leading-body": "1.55",
+   "--weight-body": "400",
+   "--ease-reveal": "cubic-bezier(.22, 1, .36, 1)",
+   "--dur-reveal": ".9s",
+   "--ease-curtain": "cubic-bezier(.7, 0, .4, 1)",
+   "--dur-curtain": ".8s",
+   "--ease-soft": "cubic-bezier(.25, .74, .22, .99)",
+   "--dur-soft": ".4s",
+   "--content-width": "1680px",
+   "--section-padding": "clamp(96px, 14vw, 220px)",
+   "--radius": "0px",
+   "--gutter": "clamp(20px, 3.4vw, 56px)",
+   "--line": "color-mix(in srgb, var(--color-ink) 22%, transparent)",
+   "--line-light": "color-mix(in srgb, var(--color-gold) 32%, transparent)",
+   "--head-h": "68px"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Жилой комплекс",
+     "family": "Onest, \"Onest Fallback\", sans-serif",
+     "weight": "700",
+     "size": "34px",
+     "lineHeight": "52.7px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#fefaf7",
+     "maxWidth": "922px"
+    },
+    "h2": {
+     "sample": "Выразительный карниз",
+     "family": "Forum, \"Forum Fallback\", serif",
+     "weight": "400",
+     "size": "50.4px",
+     "lineHeight": "49.392px",
+     "letterSpacing": "-1.008px",
+     "transform": "none",
+     "color": "#55392b",
+     "maxWidth": "461px"
+    },
+    "h3": {
+     "sample": "Вне времени в деталях",
+     "family": "Forum, \"Forum Fallback\", serif",
+     "weight": "400",
+     "size": "28.8px",
+     "lineHeight": "31.104px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#55392b",
+     "maxWidth": "318px"
+    },
+    "body": {
+     "sample": "+7 (8482) 78-92-92г. Тольятти, ул. 40 лет Победы, 14А кварта",
+     "family": "Onest, \"Onest Fallback\", sans-serif",
+     "weight": "400",
+     "size": "17px",
+     "lineHeight": "26.35px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#fefaf7",
+     "maxWidth": "1342px"
+    },
+    "link": {
+     "sample": "О проекте",
+     "family": "Onest, \"Onest Fallback\", sans-serif",
+     "weight": "400",
+     "size": "15px",
+     "lineHeight": "23.25px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#fefaf7",
+     "maxWidth": "74px"
+    },
+    "button": {
+     "sample": "Связаться",
+     "family": "Onest, \"Onest Fallback\", sans-serif",
+     "weight": "500",
+     "size": "15px",
+     "lineHeight": "23.25px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#39251b",
+     "maxWidth": "142px"
+    },
+    "small": {
+     "sample": "Связаться",
+     "family": "Onest, \"Onest Fallback\", sans-serif",
+     "weight": "500",
+     "size": "15px",
+     "lineHeight": "23.25px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#39251b",
+     "maxWidth": "75px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "Onest 400",
+     2350
+    ],
+    [
+     "Forum 400",
+     831
+    ],
+    [
+     "Onest 500",
+     76
+    ],
+    [
+     "Great Vibes 400",
+     23
+    ],
+    [
+     "Onest 700",
+     14
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "17px",
+     1096
+    ],
+    [
+     "14px",
+     995
+    ],
+    [
+     "15px",
+     335
+    ],
+    [
+     "24px",
+     258
+    ],
+    [
+     "49px",
+     136
+    ],
+    [
+     "29px",
+     126
+    ],
+    [
+     "107px",
+     68
+    ],
+    [
+     "40px",
+     54
+    ],
+    [
+     "164px",
+     38
+    ],
+    [
+     "52px",
+     32
+    ],
+    [
+     "13px",
+     27
+    ],
+    [
+     "86px",
+     23
+    ]
+   ],
+   "loadedFaces": [
+    "Forum 400 normal",
+    "Great Vibes 400 normal",
+    "Onest 100 900 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "Forum",
+     "weight": "400",
+     "src": "../media/1d67a580c22e75f2-s.1edvo8fbn31sh.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Forum",
+     "weight": "400",
+     "src": "../media/677ef49739fc7bcf-s.p.253ilpenh7efe.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Forum",
+     "weight": "400",
+     "src": "../media/10264beeb53a245d-s.1gkl6lcmjon_n.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Forum",
+     "weight": "400",
+     "src": "../media/89dd8faa142ca875-s.p.2m32o028wh030.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Forum Fallback",
+     "weight": "",
+     "src": null,
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Great Vibes",
+     "weight": "400",
+     "src": "../media/6623f3172dbd1797-s.3pa-xep11snzp.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Great Vibes",
+     "weight": "400",
+     "src": "../media/c0c07288b7cd4cba-s.p.3392eipp7sc2y.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Great Vibes",
+     "weight": "400",
+     "src": "../media/1ef6d5f3dadd1779-s.1abvn15b18zwh.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Great Vibes",
+     "weight": "400",
+     "src": "../media/3ec40d2c33f28f3a-s.0uz2jod5i5o--.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Great Vibes",
+     "weight": "400",
+     "src": "../media/0dd5b9de0494c9e9-s.0_u-iv5ddry8l.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Great Vibes",
+     "weight": "400",
+     "src": "../media/42b34334b62e1e5a-s.p.0_9p4dezmmbbg.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Great Vibes Fallback",
+     "weight": "",
+     "src": null,
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Onest",
+     "weight": "100 900",
+     "src": "../media/2609726546c44021-s.24j78amfme-4i.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    },
+    {
+     "family": "Onest",
+     "weight": "100 900",
+     "src": "../media/01d917b2efda642a-s.p.2-a1crq_j_v8o.woff2",
+     "sheet": "https://classica-beta.vercel.app/_next/static/immutable/chunks/0quotl-49rxai.css"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "14px",
+     37
+    ],
+    [
+     "4px",
+     33
+    ],
+    [
+     "18px",
+     23
+    ],
+    [
+     "28px",
+     8
+    ],
+    [
+     "49px",
+     7
+    ],
+    [
+     "20px",
+     7
+    ],
+    [
+     "32px",
+     7
+    ],
+    [
+     "6px",
+     7
+    ],
+    [
+     "12px",
+     6
+    ],
+    [
+     "37px",
+     4
+    ],
+    [
+     "58px",
+     4
+    ],
+    [
+     "202px",
+     4
+    ],
+    [
+     "24px",
+     4
+    ],
+    [
+     "93px",
+     4
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1342px",
+     21
+    ],
+    [
+     "662px",
+     8
+    ],
+    [
+     "773px",
+     6
+    ],
+    [
+     "979px",
+     6
+    ],
+    [
+     "818px",
+     6
+    ]
+   ],
+   "grids": [
+    "1 cols, gap normal",
+    "3 cols, gap 12px",
+    "1 cols, gap 8px",
+    "1 cols, gap 22px",
+    "12 cols, gap 24px",
+    "1 cols, gap 18px"
+   ],
+   "sections": [
+    {
+     "tag": "section.house",
+     "h": 9720,
+     "padY": "0px 0px",
+     "bg": "#39251b"
+    },
+    {
+     "tag": "section.phil",
+     "h": 1969,
+     "padY": "201.6px 201.6px",
+     "bg": "#fefaf7"
+    },
+    {
+     "tag": "section.terr",
+     "h": 4218,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.entr",
+     "h": 1106,
+     "padY": "201.6px 201.6px",
+     "bg": null
+    },
+    {
+     "tag": "section.inter",
+     "h": 2340,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.plans",
+     "h": 1403,
+     "padY": "201.6px 201.6px",
+     "bg": null
+    },
+    {
+     "tag": "section.inst",
+     "h": 900,
+     "padY": "99px 54px",
+     "bg": "#39251b"
+    },
+    {
+     "tag": "section.loc",
+     "h": 1062,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.cont",
+     "h": 850,
+     "padY": "201.6px 115.2px",
+     "bg": "#39251b"
+    },
+    {
+     "tag": "footer.foot",
+     "h": 205,
+     "padY": "40px 48px",
+     "bg": "#39251b"
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.4s",
+     83
+    ],
+    [
+     "0.8s",
+     18
+    ],
+    [
+     "1.4s",
+     5
+    ]
+   ],
+   "easings": [
+    [
+     "cubic-bezier(0.25, 0.74, 0.22, 0.99)",
+     83
+    ],
+    [
+     "cubic-bezier(0.7, 0, 0.4, 1)",
+     18
+    ],
+    [
+     "cubic-bezier(0.22, 1, 0.36, 1)",
+     5
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "background",
+     34
+    ],
+    [
+     "padding",
+     27
+    ],
+    [
+     "color",
+     18
+    ],
+    [
+     "transform",
+     16
+    ],
+    [
+     "clip-path",
+     7
+    ],
+    [
+     "border-color",
+     2
+    ],
+    [
+     "margin",
+     1
+    ],
+    [
+     "opacity",
+     1
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "wipe 0.8s cubic-bezier(0.7, 0, 0.4, 1)",
+     1
+    ],
+    [
+     "open 0.8s cubic-bezier(0.7, 0, 0.4, 1)",
+     1
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "maplibregl-spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(1turn);}"
+    },
+    {
+     "name": "maplibregl-user-location-dot-pulse",
+     "steps": "0%{opacity: 1; transform: scale(1);} 70%{opacity: 0; transform: scale(3);} 100%{opacity: 0; transform: scale(1);}"
+    },
+    {
+     "name": "roll",
+     "steps": "0%{transform: none;} 49%{opacity: 0; transform: translateY(-0.5em);} 50%{opacity: 0; transform: translateY(0.5em);} 100%{transform: none;}"
+    },
+    {
+     "name": "wipe",
+     "steps": "0%{clip-path: inset(100% 0px 0px);} 100%{clip-path: inset(0px);}"
+    },
+    {
+     "name": "open",
+     "steps": "0%{clip-path: circle(0%);} 100%{clip-path: circle(100%);}"
+    },
+    {
+     "name": "drop",
+     "steps": "0%{opacity: 0; transform: translateY(-8px);}"
+    }
+   ],
+   "hoverRules": [
+    ".maplibregl-ctrl button:not(:disabled):hover { background-color: rgba(0, 0, 0, 0.05); }",
+    ".maplibregl-ctrl-attrib a:hover { color: inherit; text-decoration: underline; }",
+    ".maplibregl-popup-close-button:hover { background-color: rgba(0, 0, 0, 0.05); }",
+    ".maplibregl-map:hover .maplibregl-popup-track-pointer { display: flex; }",
+    ".btn:hover { color: var(--over); }",
+    ".btn:hover .btn__fill { clip-path: ellipse(120% 220% at 50% 100%); }",
+    ".btn:hover .btn__dia { transform: translate(6px) rotate(225deg); }",
+    ".head__nav a:hover span { animation: roll var(--dur-soft) var(--ease-soft); }",
+    ".head__tel:hover { text-decoration: underline; }",
+    ".plans__list li > button:hover { background: color-mix(in srgb, var(--color-sand) 45%, transparent); }",
+    ".plans__list li > button[aria-pressed=\"true\"]:hover, .chips button:not([aria-pre { background: var(--color-sand); }",
+    ".loc__card li > button:hover .dia { transform: rotate(225deg) scale(1.3); }",
+    ".loc__sub button:hover { color: var(--color-ink); text-decoration: underline; }",
+    ".cont__tel:hover { text-decoration: underline; }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://classica-beta.vercel.app/",
+  "page": {
+   "screens": 26.4,
+   "sections": 11,
+   "avgSectionScreens": 2.41
+  },
+  "hero": {
+   "kind": "full-bleed media",
+   "screens": 10.8,
+   "headingPx": 34,
+   "heading": "Жилой комплекс",
+   "imageShare": 1.35,
+   "align": "start"
+  },
+  "nav": {
+   "position": "fixed",
+   "links": 15,
+   "burgerOnDesktop": true,
+   "height": 84
+  },
+  "fixedOrSticky": [
+   "header.head 1440x84 @top",
+   "div.house__stage 1440x900 @top",
+   "div.terr__pin 1440x900 @bottom",
+   "div.inter__pin 1440x900 @bottom"
+  ],
+  "outline": [
+   "0. full-bleed media · 10.8 screens · full-bleed · \"Жилой комплекс\"",
+   "1. full-bleed media · 2.19 screens · full-bleed · \"ЖИТЬ В ГАРМОНИИ\"",
+   "2. gallery / collage · 4.69 screens · full-bleed · \"КОМФОРТ НА КАЖДОМ ШАГЕ\"",
+   "3. full-bleed media · 1.23 screens · full-bleed · \"ПЕРВОЕ ВПЕЧАТЛЕНИЕ ВАЖНО\"",
+   "4. full-bleed media · 2.6 screens · full-bleed · \"СОВРЕМЕННЫЙ ИНТЕРЬЕР\"",
+   "5. heading + grid of 27 equal items · 1.56 screens · full-bleed · \"ПЛАНИРОВКИ КВАРТИР\"",
+   "6. full-bleed media · 1 screens · full-bleed · \"Рассрочка без процентов от застройщика\"",
+   "7. heading + grid of 4 equal items · 1.18 screens · full-bleed · \"УДОБНАЯ ЛОКАЦИЯ\"",
+   "8. form · 0.94 screens · full-bleed · \"СВЯЖИТЕСЬ С НАМИ\"",
+   "9. nav bar · 0.09 screens · full-bleed",
+   "10. footer · 0.23 screens · full-bleed"
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "section#top",
+    "kind": "full-bleed media",
+    "repeat": 4,
+    "screens": 10.8,
+    "fullBleed": true,
+    "bg": "rgb(57, 37, 27)",
+    "cols": 1,
+    "items": 6,
+    "mediaCount": 15,
+    "imageShare": 1.35,
+    "textChars": 512,
+    "align": "start",
+    "headingPx": 34,
+    "heading": "Жилой комплекс"
+   },
+   {
+    "i": 1,
+    "el": "section#philosophy",
+    "kind": "full-bleed media",
+    "repeat": 0,
+    "screens": 2.19,
+    "fullBleed": true,
+    "bg": "rgb(254, 250, 247)",
+    "cols": 3,
+    "items": 4,
+    "mediaCount": 3,
+    "imageShare": 1.12,
+    "textChars": 276,
+    "align": "start",
+    "headingPx": 107,
+    "heading": "ЖИТЬ В ГАРМОНИИ"
+   },
+   {
+    "i": 2,
+    "el": "section#territory",
+    "kind": "gallery / collage",
+    "repeat": 0,
+    "screens": 4.69,
+    "fullBleed": true,
+    "bg": "image/gradient",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 6,
+    "imageShare": 0.34,
+    "textChars": 533,
+    "align": "start",
+    "headingPx": 107,
+    "heading": "КОМФОРТ НА КАЖДОМ ШАГЕ"
+   },
+   {
+    "i": 3,
+    "el": "section#entrance",
+    "kind": "full-bleed media",
+    "repeat": 5,
+    "screens": 1.23,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 5,
+    "imageShare": 2.33,
+    "textChars": 252,
+    "align": "start",
+    "headingPx": 68,
+    "heading": "ПЕРВОЕ ВПЕЧАТЛЕНИЕ ВАЖНО"
+   },
+   {
+    "i": 4,
+    "el": "section#interior",
+    "kind": "full-bleed media",
+    "repeat": 0,
+    "screens": 2.6,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.7,
+    "textChars": 252,
+    "align": "start",
+    "headingPx": 164,
+    "heading": "СОВРЕМЕННЫЙ ИНТЕРЬЕР"
+   },
+   {
+    "i": 5,
+    "el": "section#plans",
+    "kind": "heading + grid of 27 equal items",
+    "repeat": 27,
+    "screens": 1.56,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.18,
+    "textChars": 995,
+    "align": "start",
+    "headingPx": 107,
+    "heading": "ПЛАНИРОВКИ КВАРТИР"
+   },
+   {
+    "i": 6,
+    "el": "section#installment",
+    "kind": "full-bleed media",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgb(57, 37, 27)",
+    "cols": 3,
+    "items": 3,
+    "mediaCount": 1,
+    "imageShare": 1,
+    "textChars": 119,
+    "align": "start",
+    "headingPx": 86,
+    "heading": "Рассрочка без процентов от застройщика"
+   },
+   {
+    "i": 7,
+    "el": "section#location",
+    "kind": "heading + grid of 4 equal items",
+    "repeat": 4,
+    "screens": 1.18,
+    "fullBleed": true,
+    "bg": "color(srgb 0.952549 0.919216 0.895686)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 184,
+    "align": "start",
+    "headingPx": 52,
+    "heading": "УДОБНАЯ ЛОКАЦИЯ"
+   },
+   {
+    "i": 8,
+    "el": "section#contact",
+    "kind": "form",
+    "repeat": 4,
+    "screens": 0.94,
+    "fullBleed": true,
+    "bg": "rgb(57, 37, 27)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 257,
+    "align": "start",
+    "headingPx": 107,
+    "heading": "СВЯЖИТЕСЬ С НАМИ"
+   },
+   {
+    "i": 9,
+    "el": "header.head",
+    "kind": "nav bar",
+    "repeat": 7,
+    "screens": 0.09,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 4,
+    "items": 4,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 194,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 10,
+    "el": "footer.foot",
+    "kind": "footer",
+    "repeat": 0,
+    "screens": 0.23,
+    "fullBleed": true,
+    "bg": "rgb(57, 37, 27)",
+    "cols": 4,
+    "items": 4,
+    "mediaCount": 1,
+    "imageShare": 0.03,
+    "textChars": 351,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   }
+  ]
+ }
+}

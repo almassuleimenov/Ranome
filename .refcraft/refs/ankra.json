@@ -1,0 +1,784 @@
+{
+ "tokens": {
+  "url": "https://ankrahebergement.ca/",
+  "title": "Ankra – Hébergement en nature | Chaudière-Appalaches",
+  "viewport": "1440x900",
+  "pageHeight": 7591,
+  "generator": null,
+  "previewImage": "https://ankrahebergement.ca/wp-content/uploads/2026/05/Ankra_OG_Facebook_Twitter-scaled.webp",
+  "libs": [
+   "Lenis smooth scroll",
+   "Locomotive Scroll",
+   "scroll/motion attributes"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#f7f2ec",
+     3828153
+    ],
+    [
+     "#5c6e56",
+     2572585
+    ],
+    [
+     "#dde0ba",
+     2253453
+    ],
+    [
+     "#3e5038",
+     2000138
+    ],
+    [
+     "#00000033",
+     1752192
+    ],
+    [
+     "#ffffff",
+     171058
+    ],
+    [
+     "#2d3c2c",
+     20010
+    ],
+    [
+     "#ffffffb3",
+     6400
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#3e5038",
+     52358
+    ],
+    [
+     "#2d3c2c",
+     38387
+    ],
+    [
+     "#ffffff",
+     6326
+    ],
+    [
+     "#caceab",
+     4166
+    ],
+    [
+     "#5c6e56",
+     970
+    ],
+    [
+     "#18181b",
+     72
+    ]
+   ],
+   "borders": [
+    [
+     "#caceab",
+     13
+    ]
+   ]
+  },
+  "customProperties": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#007cba",
+   "--wp-admin-theme-color--rgb": "0,124,186",
+   "--wp-admin-theme-color-darker-10": "#006ba1",
+   "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+   "--wp-admin-theme-color-darker-20": "#005a87",
+   "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+   "--wp-admin-border-width-focus": "1.5px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 4",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Là où le calmeprend racine.",
+     "family": "moderat, Helvetica, Arial, sans-serif",
+     "weight": "500",
+     "size": "70px",
+     "lineHeight": "87.5px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#ffffff",
+     "maxWidth": "960px"
+    },
+    "h2": {
+     "sample": "Un refuge en forêt,entre confort et simplicité",
+     "family": "moderat, Helvetica, Arial, sans-serif",
+     "weight": "500",
+     "size": "36px",
+     "lineHeight": "45px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#2d3c2c",
+     "maxWidth": "640px"
+    },
+    "h3": {
+     "sample": "Le besoin de ralentir",
+     "family": "moderat, Helvetica, Arial, sans-serif",
+     "weight": "500",
+     "size": "28px",
+     "lineHeight": "35px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#2d3c2c",
+     "maxWidth": "260px"
+    },
+    "body": {
+     "sample": "Des espaces apaisants, pensés pour se déposer et profiter pl",
+     "family": "moderat, Helvetica, Arial, sans-serif",
+     "weight": "400",
+     "size": "18px",
+     "lineHeight": "normal",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#2d3c2c",
+     "maxWidth": "364px"
+    },
+    "link": {
+     "sample": "Réserver Réserver",
+     "family": "moderat, Helvetica, Arial, sans-serif",
+     "weight": "500",
+     "size": "16px",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#ffffff",
+     "maxWidth": "144px"
+    },
+    "button": {
+     "sample": "Réserver Réserver",
+     "family": "moderat, Helvetica, Arial, sans-serif",
+     "weight": "500",
+     "size": "16px",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#ffffff",
+     "maxWidth": "144px"
+    },
+    "small": {
+     "sample": "Réserver",
+     "family": "moderat, Helvetica, Arial, sans-serif",
+     "weight": "500",
+     "size": "16px",
+     "lineHeight": "20px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#ffffff",
+     "maxWidth": "64px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "moderat 500",
+     4522
+    ],
+    [
+     "moderat 400",
+     1649
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "14px",
+     2897
+    ],
+    [
+     "18px",
+     1433
+    ],
+    [
+     "16px",
+     847
+    ],
+    [
+     "13px",
+     481
+    ],
+    [
+     "24px",
+     274
+    ],
+    [
+     "28px",
+     81
+    ],
+    [
+     "36px",
+     66
+    ],
+    [
+     "60px",
+     35
+    ],
+    [
+     "40px",
+     28
+    ],
+    [
+     "70px",
+     23
+    ],
+    [
+     "12px",
+     6
+    ]
+   ],
+   "loadedFaces": [
+    "moderat 500 normal",
+    "Axeptio Source Sans 3 400 normal",
+    "Axeptio Source Sans 3 500 normal",
+    "Axeptio Source Sans 3 600 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "moderat",
+     "weight": "500",
+     "src": "../fonts/moderat/Moderat-Medium.woff2",
+     "sheet": "https://ankrahebergement.ca/wp-content/themes/ankra/assets/dist/css/main.css?ver=1779716998"
+    },
+    {
+     "family": "nativerecordsans",
+     "weight": "500",
+     "src": "../fonts/nativerecordsans/NativeRecord-Sans.woff2",
+     "sheet": "https://ankrahebergement.ca/wp-content/themes/ankra/assets/dist/css/main.css?ver=1779716998"
+    },
+    {
+     "family": "Axeptio CJK Fallback",
+     "weight": "100 900",
+     "src": null,
+     "sheet": "inline"
+    }
+   ],
+   "fontHosts": [
+    "https://fonts.axept.io/fonts.googleapis.com/css?family=Source%20Sans%203:regular,500,600,700&display=swap&ax-prefix=Axeptio%20"
+   ]
+  },
+  "shape": {
+   "radii": [
+    [
+     "16px",
+     43
+    ],
+    [
+     "9999px",
+     22
+    ],
+    [
+     "12px",
+     16
+    ],
+    [
+     "8px",
+     5
+    ],
+    [
+     "999px",
+     3
+    ],
+    [
+     "18px",
+     1
+    ]
+   ],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "12px",
+     48
+    ],
+    [
+     "8px",
+     47
+    ],
+    [
+     "16px",
+     35
+    ],
+    [
+     "20px",
+     32
+    ],
+    [
+     "40px",
+     19
+    ],
+    [
+     "35px",
+     8
+    ],
+    [
+     "15px",
+     6
+    ],
+    [
+     "80px",
+     5
+    ],
+    [
+     "24px",
+     5
+    ],
+    [
+     "4px",
+     4
+    ],
+    [
+     "32px",
+     3
+    ],
+    [
+     "128px",
+     2
+    ],
+    [
+     "55px",
+     2
+    ],
+    [
+     "176px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1248px",
+     43
+    ],
+    [
+     "1280px",
+     23
+    ],
+    [
+     "640px",
+     23
+    ],
+    [
+     "792px",
+     7
+    ],
+    [
+     "960px",
+     2
+    ]
+   ],
+   "grids": [
+    "2 cols, gap normal",
+    "2 cols, gap 40px",
+    "3 cols, gap 40px"
+   ],
+   "sections": [
+    {
+     "tag": "section.home",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": "#5c6e56"
+    },
+    {
+     "tag": "section.experiences",
+     "h": 739,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.fade",
+     "h": 1439,
+     "padY": "48px 48px",
+     "bg": null
+    },
+    {
+     "tag": "section.fade",
+     "h": 1172,
+     "padY": "48px 48px",
+     "bg": null
+    },
+    {
+     "tag": "section.fade",
+     "h": 1920,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.attraits",
+     "h": 949,
+     "padY": "128px 80px",
+     "bg": "#3e5038"
+    },
+    {
+     "tag": "footer.footer",
+     "h": 440,
+     "padY": "128px 0px",
+     "bg": "#3e5038"
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.15s",
+     55
+    ],
+    [
+     "0.25s",
+     37
+    ],
+    [
+     "0.3s",
+     18
+    ],
+    [
+     "0.35s",
+     8
+    ],
+    [
+     "0.7s",
+     1
+    ],
+    [
+     "0.5s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     54
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     20
+    ],
+    [
+     "ease-in-out",
+     20
+    ],
+    [
+     "ease-out",
+     13
+    ],
+    [
+     "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+     12
+    ],
+    [
+     "cubic-bezier(0, 0, 0, 1)",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "transform",
+     40
+    ],
+    [
+     "opacity",
+     34
+    ],
+    [
+     "color",
+     30
+    ],
+    [
+     "background-color",
+     26
+    ],
+    [
+     "box-shadow",
+     25
+    ],
+    [
+     "border-color",
+     20
+    ],
+    [
+     "text-decoration-color",
+     20
+    ],
+    [
+     "fill",
+     20
+    ],
+    [
+     "stroke",
+     20
+    ],
+    [
+     "filter",
+     20
+    ]
+   ],
+   "runningAnimations": [],
+   "keyframes": [
+    {
+     "name": "show-el",
+     "steps": "0%{opacity: 0; transform: translateY(-25px);} 100%{opacity: 1; transform: translateY(0px);}"
+    },
+    {
+     "name": "show-el",
+     "steps": "0%{opacity: 0; transform: translateY(-25px);} 100%{opacity: 1; transform: translateY(0px);}"
+    },
+    {
+     "name": "animation-sequence-0",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(360deg);}"
+    },
+    {
+     "name": "animation-sequence-0",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(360deg);}"
+    },
+    {
+     "name": "splitRevealTop",
+     "steps": "0%{transform: translateY(0px);} 100%{transform: translateY(-100%);}"
+    },
+    {
+     "name": "splitRevealTop",
+     "steps": "0%{transform: translateY(0px);} 100%{transform: translateY(-100%);}"
+    },
+    {
+     "name": "splitRevealBottom",
+     "steps": "0%{transform: translateY(0px);} 100%{transform: translateY(100%);}"
+    },
+    {
+     "name": "splitRevealBottom",
+     "steps": "0%{transform: translateY(0px);} 100%{transform: translateY(100%);}"
+    },
+    {
+     "name": "marquee",
+     "steps": "0%{transform: translate3d(0%, 0px, 0px);} 100%{transform: translate3d(-100%, 0px, 0px);}"
+    },
+    {
+     "name": "marquee",
+     "steps": "0%{transform: translate3d(0%, 0px, 0px);} 100%{transform: translate3d(-100%, 0px, 0px);}"
+    }
+   ],
+   "hoverRules": [
+    ".hover\\:rotate-90:hover { --tw-rotate: 90deg; transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y))  }",
+    ".hover\\:border-transparent:hover { border-color: transparent; }",
+    ".hover\\:bg-\\[color\\:var\\(--steps-active-bg\\)\\]:hover { background-color: var(--steps-active-bg); }",
+    ".hover\\:opacity-70:hover { opacity: 0.7; }",
+    ".hover\\:opacity-75:hover { opacity: 0.75; }",
+    ".hover\\:opacity-80:hover { opacity: 0.8; }",
+    ".hover\\:opacity-90:hover { opacity: 0.9; }",
+    ".xl\\:hover\\:pr-2:hover { padding-right: 0.5rem; }",
+    ".instynct-btn--style_1:hover .instynct-btn__label:not(.instynct-btn__label--clon { transform: translateY(-100%); }",
+    ".instynct-btn--style_1:hover .instynct-btn__label--clone { transform: translateY(0px); }",
+    ".instynct-btn--style_2:hover .instynct-btn__track { transform: translateX(var(--pair-offset)); }",
+    ".instynct-btn--style_2:hover .instynct-btn__icon--left { opacity: 1; transform: translateX(0px); }",
+    ".instynct-btn--style_2:hover .instynct-btn__icon--right { opacity: 0; transform: translateX(60%); }",
+    ".instynct-btn--style_3:hover .instynct-btn__label::after { transform: scaleX(0.2); }",
+    ".newsletter__form .gform_button:hover { background-color: black; }",
+    ".gform_button:hover::before { transform: scaleX(1); }",
+    ".header-cta > .burger-menu .layout > .burger-menu.burger-menu--closed:hover .bar { width: 24px; }",
+    ".more:hover .icone { transform: rotate(45deg); }",
+    ".contact_infos a:hover { opacity: 0.5; }",
+    ".separator-el:hover::after { transform: scaleX(0); }",
+    ".columns-image-text__item:hover .columns-image-text__button { opacity: 1; transform: translateY(0px); }",
+    ".service-toggle:hover { background-color: var(--toggle-hover-bg-color); border-color: var(--toggle-hover-bg-color); }",
+    ".service-toggle:hover .service-toggle-horizontal, .service-toggle:hover .service { background-color: var(--toggle-hover-icon-color) !important; }",
+    ".slider-cell__button:hover .instynct-gallery__overlay, .instynct-gallery__btn:ho { opacity: 1; transform: scale(1); }",
+    ".slider-arrow:hover { background: rgb(17, 24, 39); border-color: rgb(17, 24, 39); color: rgb(255, 255, 255); transform: translateY(-1px); }",
+    ".team-el:hover .content::after { transform: translateY(0px); }",
+    ".team-el:hover img { transform: scale(1.05); }",
+    ".c-scrollbar:hover { transform: scaleX(1.45); }",
+    ".c-scrollbar:hover, .has-scroll-scrolling .c-scrollbar, .has-scroll-dragging .c- { opacity: 1; }",
+    "[data-scroll-direction=\"horizontal\"] .c-scrollbar:hover { transform: scaleY(1.3); }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": [
+   "https://fonts.axept.io/fonts.googleapis.com/css?family=Source%20Sans%203:regular,500,600,700&display=swap&ax-prefix=Axeptio%20"
+  ]
+ },
+ "composition": {
+  "url": "https://ankrahebergement.ca/",
+  "page": {
+   "screens": 8.4,
+   "sections": 7,
+   "avgSectionScreens": 1.15
+  },
+  "hero": {
+   "kind": "full-bleed media",
+   "screens": 1,
+   "headingPx": 70,
+   "heading": "Là où le calme prend racine.",
+   "imageShare": 1,
+   "align": "start"
+  },
+  "nav": {
+   "position": "fixed",
+   "links": 6,
+   "burgerOnDesktop": true,
+   "height": 142
+  },
+  "fixedOrSticky": [
+   "header.header 1440x142 @top",
+   "div.grid 1280x640 @bottom",
+   "div.grid 1280x640 @bottom",
+   "div.grid 1280x640 @bottom"
+  ],
+  "outline": [
+   "0. header · 0.16 screens · full-bleed",
+   "1. full-bleed media · 1 screens · full-bleed · \"Là où le calme prend racine.\"",
+   "2. text block · 0.82 screens · full-bleed · \"Un refuge en forêt, entre confort et sim\"",
+   "3. full-bleed media · 1.6 screens · full-bleed · \"Un refuge en nature\"",
+   "4. full-bleed media · 1.3 screens · full-bleed · \"Un lieu pour se déposer\"",
+   "5. full-bleed media · 2.13 screens · full-bleed · \"Le besoin de ralentir\"",
+   "6. heading + grid of 16 equal items · 1.05 screens · full-bleed · \"Une région remplie d’attraits\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "header.header",
+    "kind": "header",
+    "repeat": 0,
+    "screens": 0.16,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.03,
+    "textChars": 77,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 1,
+    "el": "section.home",
+    "kind": "full-bleed media",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgb(92, 110, 86)",
+    "cols": 2,
+    "items": 3,
+    "mediaCount": 1,
+    "imageShare": 1,
+    "textChars": 306,
+    "align": "start",
+    "headingPx": 70,
+    "heading": "Là où le calme prend racine."
+   },
+   {
+    "i": 2,
+    "el": "section.experiences",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.82,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 1,
+    "imageShare": 0.01,
+    "textChars": 230,
+    "align": "center",
+    "headingPx": 36,
+    "heading": "Un refuge en forêt, entre confort et sim"
+   },
+   {
+    "i": 3,
+    "el": "section.fade",
+    "kind": "full-bleed media",
+    "repeat": 9,
+    "screens": 1.6,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 12,
+    "imageShare": 2.71,
+    "textChars": 351,
+    "align": "start",
+    "headingPx": 60,
+    "heading": "Un refuge en nature"
+   },
+   {
+    "i": 4,
+    "el": "section.fade",
+    "kind": "full-bleed media",
+    "repeat": 4,
+    "screens": 1.3,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 6,
+    "imageShare": 1.66,
+    "textChars": 261,
+    "align": "start",
+    "headingPx": 60,
+    "heading": "Un lieu pour se déposer"
+   },
+   {
+    "i": 5,
+    "el": "section.fade",
+    "kind": "full-bleed media",
+    "repeat": 3,
+    "screens": 2.13,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 6,
+    "imageShare": 0.89,
+    "textChars": 1195,
+    "align": "start",
+    "headingPx": 28,
+    "heading": "Le besoin de ralentir"
+   },
+   {
+    "i": 6,
+    "el": "section.attraits",
+    "kind": "heading + grid of 16 equal items",
+    "repeat": 16,
+    "screens": 1.05,
+    "fullBleed": true,
+    "bg": "rgb(62, 80, 56)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 15,
+    "imageShare": 0.45,
+    "textChars": 3338,
+    "align": "center",
+    "headingPx": 36,
+    "heading": "Une région remplie d’attraits"
+   }
+  ]
+ }
+}

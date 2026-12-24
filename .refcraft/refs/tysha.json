@@ -1,0 +1,873 @@
+{
+ "tokens": {
+  "url": "https://tyshahello.win/",
+  "title": "TYSHA — Architecture of silence",
+  "viewport": "1440x900",
+  "pageHeight": 16601,
+  "generator": null,
+  "previewImage": "https://tyshahello.win/img/og.jpg",
+  "libs": [],
+  "colors": {
+   "background_by_area": [
+    [
+     "#111110",
+     13217844
+    ],
+    [
+     "#eae6de",
+     7425949
+    ],
+    [
+     "#0b0b0a",
+     3536471
+    ],
+    [
+     "#61594e",
+     3139902
+    ],
+    [
+     "#dcd5c9",
+     2592000
+    ],
+    [
+     "#21242a",
+     2324531
+    ],
+    [
+     "#675a4c",
+     1637610
+    ],
+    [
+     "#4c4745",
+     1282500
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#eae6de",
+     28546
+    ],
+    [
+     "#2e2d2b",
+     19204
+    ],
+    [
+     "#c9c3b8",
+     9220
+    ],
+    [
+     "#7f7a73",
+     8251
+    ],
+    [
+     "#5a554e",
+     2620
+    ],
+    [
+     "#8c8781",
+     1985
+    ],
+    [
+     "#eae6de99",
+     1836
+    ],
+    [
+     "#6b665f",
+     1224
+    ]
+   ],
+   "borders": [
+    [
+     "#eae6de",
+     7
+    ],
+    [
+     "#eae6de4d",
+     4
+    ],
+    [
+     "#2e2d2b",
+     3
+    ],
+    [
+     "#d8cfc1",
+     2
+    ]
+   ]
+  },
+  "customProperties": {
+   "--ez": "cubic-bezier(.16,.84,.24,1)"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Architectureof silence.",
+     "family": "\"Instrument Serif\", Georgia, serif",
+     "weight": "400",
+     "size": "56px",
+     "lineHeight": "54.88px",
+     "letterSpacing": "-1.12px",
+     "transform": "none",
+     "color": "#eae6de",
+     "maxWidth": "448px"
+    },
+    "h2": {
+     "sample": "Silence has a number.",
+     "family": "\"Instrument Serif\", Georgia, serif",
+     "weight": "400",
+     "size": "72.08px",
+     "lineHeight": "69.1968px",
+     "letterSpacing": "-1.4416px",
+     "transform": "none",
+     "color": "#2e2d2b",
+     "maxWidth": "448px"
+    },
+    "h3": {
+     "sample": "Land",
+     "family": "\"Inter Tight\", sans-serif",
+     "weight": "500",
+     "size": "32px",
+     "lineHeight": "normal",
+     "letterSpacing": "-0.96px",
+     "transform": "none",
+     "color": "#eae6de",
+     "maxWidth": "331px"
+    },
+    "body": {
+     "sample": "We design homes where the loudest thing is the rain. In quie",
+     "family": "\"Inter Tight\", sans-serif",
+     "weight": "400",
+     "size": "20.048px",
+     "lineHeight": "29.0696px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#eae6de",
+     "maxWidth": "630px"
+    },
+    "link": {
+     "sample": "TyshaArchitecture",
+     "family": "\"Geist Mono\", monospace",
+     "weight": "400",
+     "size": "12px",
+     "lineHeight": "17.4px",
+     "letterSpacing": "0.48px",
+     "transform": "uppercase",
+     "color": "#eae6de",
+     "maxWidth": "331px"
+    },
+    "button": {
+     "sample": "Sound off",
+     "family": "\"Geist Mono\", monospace",
+     "weight": "400",
+     "size": "12px",
+     "lineHeight": "12px",
+     "letterSpacing": "0.48px",
+     "transform": "uppercase",
+     "color": "#eae6de",
+     "maxWidth": "101px"
+    },
+    "small": {
+     "sample": "TyshaArchitecture Lviv — WarsawEst. 2014 ProjectsMethodStudi",
+     "family": "\"Geist Mono\", monospace",
+     "weight": "400",
+     "size": "12px",
+     "lineHeight": "17.4px",
+     "letterSpacing": "0.48px",
+     "transform": "uppercase",
+     "color": "#eae6de",
+     "maxWidth": "1385px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "Geist Mono 400",
+     1862
+    ],
+    [
+     "Inter Tight 400",
+     1360
+    ],
+    [
+     "Instrument Serif 400",
+     136
+    ],
+    [
+     "Inter Tight 500",
+     111
+    ],
+    [
+     "Inter Tight 300",
+     34
+    ],
+    [
+     "Geist Mono 500",
+     31
+    ],
+    [
+     "Inter Tight 700",
+     23
+    ],
+    [
+     "Geist Mono 300",
+     14
+    ],
+    [
+     "Times New Roman 400",
+     8
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "12px",
+     1891
+    ],
+    [
+     "20px",
+     724
+    ],
+    [
+     "16px",
+     619
+    ],
+    [
+     "160px",
+     93
+    ],
+    [
+     "32px",
+     71
+    ],
+    [
+     "26px",
+     65
+    ],
+    [
+     "95px",
+     43
+    ],
+    [
+     "24px",
+     23
+    ],
+    [
+     "88px",
+     18
+    ],
+    [
+     "13px",
+     16
+    ],
+    [
+     "56px",
+     8
+    ],
+    [
+     "72px",
+     8
+    ]
+   ],
+   "loadedFaces": [
+    "Inter Tight 100 900 normal",
+    "Geist Mono 400 600 normal",
+    "Instrument Serif 400 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "Inter Tight",
+     "weight": "100 900",
+     "src": "fonts/inter-tight-latin.woff2",
+     "sheet": "https://tyshahello.win/assets/site.css?v=62d0bde0"
+    },
+    {
+     "family": "Inter Tight",
+     "weight": "100 900",
+     "src": "fonts/inter-tight-latin-ext.woff2",
+     "sheet": "https://tyshahello.win/assets/site.css?v=62d0bde0"
+    },
+    {
+     "family": "Geist Mono",
+     "weight": "400 600",
+     "src": "fonts/geist-mono-500-latin.woff2",
+     "sheet": "https://tyshahello.win/assets/site.css?v=62d0bde0"
+    },
+    {
+     "family": "Geist Mono",
+     "weight": "400 600",
+     "src": "fonts/geist-mono-500-latin-ext.woff2",
+     "sheet": "https://tyshahello.win/assets/site.css?v=62d0bde0"
+    },
+    {
+     "family": "Instrument Serif",
+     "weight": "400",
+     "src": "fonts/instrument-serif-latin.woff2",
+     "sheet": "https://tyshahello.win/assets/site.css?v=62d0bde0"
+    },
+    {
+     "family": "Instrument Serif",
+     "weight": "400",
+     "src": "fonts/instrument-serif-latin-ext.woff2",
+     "sheet": "https://tyshahello.win/assets/site.css?v=62d0bde0"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "999px",
+     6
+    ],
+    [
+     "1px",
+     5
+    ]
+   ],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "20px",
+     55
+    ],
+    [
+     "16px",
+     31
+    ],
+    [
+     "24px",
+     18
+    ],
+    [
+     "120px",
+     12
+    ],
+    [
+     "8px",
+     12
+    ],
+    [
+     "12px",
+     11
+    ],
+    [
+     "80px",
+     6
+    ],
+    [
+     "14px",
+     3
+    ],
+    [
+     "160px",
+     2
+    ],
+    [
+     "240px",
+     2
+    ],
+    [
+     "40px",
+     2
+    ],
+    [
+     "3px",
+     2
+    ],
+    [
+     "18px",
+     1
+    ],
+    [
+     "1px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1385px",
+     33
+    ],
+    [
+     "683px",
+     9
+    ],
+    [
+     "780px",
+     6
+    ],
+    [
+     "1353px",
+     3
+    ],
+    [
+     "840px",
+     3
+    ]
+   ],
+   "grids": [
+    "12 cols, gap 20px",
+    "4 cols, gap 20px"
+   ],
+   "sections": [
+    {
+     "tag": "section.stack-h-900",
+     "h": 900,
+     "padY": "54.8px 20px",
+     "bg": null
+    },
+    {
+     "tag": "section.bg-c",
+     "h": 2880,
+     "padY": "0px 0px",
+     "bg": "#eae6de"
+    },
+    {
+     "tag": "section.sec-paper-rule",
+     "h": 861,
+     "padY": "20px 120px",
+     "bg": "#eae6de"
+    },
+    {
+     "tag": "section.sec-ink",
+     "h": 1298,
+     "padY": "20px 120px",
+     "bg": "#111110"
+    },
+    {
+     "tag": "section.sec-paper-open",
+     "h": 1473,
+     "padY": "20px 0px",
+     "bg": "#eae6de"
+    },
+    {
+     "tag": "section.sec-sand",
+     "h": 2269,
+     "padY": "20px 120px",
+     "bg": "#dcd5c9"
+    },
+    {
+     "tag": "div.marquee-band",
+     "h": 241,
+     "padY": "40px 40px",
+     "bg": "#111110"
+    },
+    {
+     "tag": "section.bg-c-2",
+     "h": 3600,
+     "padY": "0px 0px",
+     "bg": "#111110"
+    },
+    {
+     "tag": "section.sec-paper",
+     "h": 594,
+     "padY": "20px 120px",
+     "bg": "#eae6de"
+    },
+    {
+     "tag": "section.sec-paper-rule",
+     "h": 452,
+     "padY": "20px 120px",
+     "bg": "#eae6de"
+    },
+    {
+     "tag": "section.sec-ink",
+     "h": 461,
+     "padY": "20px 120px",
+     "bg": "#111110"
+    },
+    {
+     "tag": "section.stack-h-940",
+     "h": 900,
+     "padY": "20px 96px",
+     "bg": null
+    },
+    {
+     "tag": "footer.site-foot",
+     "h": 673,
+     "padY": "20px 20px",
+     "bg": "#0b0b0a"
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.4s",
+     11
+    ],
+    [
+     "0.6s",
+     2
+    ],
+    [
+     "0.3s",
+     2
+    ],
+    [
+     "0.7s",
+     1
+    ]
+   ],
+   "easings": [
+    [
+     "ease",
+     11
+    ],
+    [
+     "cubic-bezier(0.2, 0.7, 0.2, 1)",
+     2
+    ],
+    [
+     "cubic-bezier(0.16, 0.84, 0.24, 1)",
+     2
+    ],
+    [
+     "cubic-bezier(0.4, 0, 0.2, 1)",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "color",
+     5
+    ],
+    [
+     "border-color",
+     5
+    ],
+    [
+     "transform",
+     3
+    ],
+    [
+     "opacity",
+     1
+    ],
+    [
+     "background-color",
+     1
+    ],
+    [
+     "gap",
+     1
+    ]
+   ],
+   "runningAnimations": [],
+   "keyframes": [
+    {
+     "name": "t-vt-out",
+     "steps": "100%{opacity: 0; transform: translateY(-12px);}"
+    },
+    {
+     "name": "t-vt-in",
+     "steps": "0%{opacity: 0; transform: translateY(12px);}"
+    },
+    {
+     "name": "t-vt-fade",
+     "steps": "100%{opacity: 0;}"
+    },
+    {
+     "name": "m-breathe",
+     "steps": "100%{transform: scale(1.035);}"
+    },
+    {
+     "name": "m-step",
+     "steps": "0%{opacity: 0; transform: translate3d(calc(var(--dir,1) * 24px),0,0);}"
+    },
+    {
+     "name": "t-vt-x-out",
+     "steps": "100%{opacity: 0;}"
+    },
+    {
+     "name": "t-vt-x-in",
+     "steps": "0%{opacity: 0;}"
+    },
+    {
+     "name": "t-vt-head",
+     "steps": "0%{opacity: 0; transform: translateY(-10px);}"
+    },
+    {
+     "name": "t-vt-rise",
+     "steps": "0%{opacity: 0; transform: translateY(16px);}"
+    }
+   ],
+   "hoverRules": [
+    "a:hover { color: rgb(194, 174, 142); }",
+    "[data-send]:hover, [data-form][aria-busy=\"true\"] [data-send] { background: rgb(234, 230, 222); color: rgb(17, 17, 16); }",
+    ".t-pill:hover { background: rgb(234, 230, 222); color: rgb(17, 17, 16); }",
+    ".card:hover, .card:focus-visible { color: inherit; }",
+    ".card:hover .card-media img, .card:focus-visible .card-media img { transform: scale(1.04); }",
+    ".card:hover .card-cta, .card:focus-visible .card-cta { opacity: 1; transform: none; }",
+    ".ol > li:hover { background-color: rgba(46, 45, 43, 0.043); }",
+    ".ol > li:hover > .h-m { transform: translate(8px); }",
+    ".card img, .card:hover .card-media img, .card-cta, .card:hover .card-cta, .ol >  { transform: none; }",
+    ".t-sound[aria-pressed=\"true\"], .t-sound:hover { background: rgb(234, 230, 222); color: rgb(17, 17, 16); }",
+    ".case-cta:hover { color: rgb(194, 174, 142); }",
+    "[data-hero] .row-6 > a:last-child:hover { background: rgb(194, 174, 142); }",
+    ".m-input:hover { border-bottom-color: rgba(234, 230, 222, 0.75); }",
+    ".m-opt:hover span { color: rgb(234, 230, 222); border-bottom-color: rgba(234, 230, 222, 0.35); }",
+    ".m-q-track:hover .m-q-thumb, .m-q-track.drag .m-q-thumb { transform: scale(1.25); }",
+    ".m-send:hover { background: rgb(194, 174, 142); }",
+    ".case-next:hover img, .case-next:focus-visible img { transform: scale(1.03); }",
+    ".case-next:hover { color: rgb(234, 230, 222); }",
+    ".contact-btn:hover { background: rgb(194, 174, 142); gap: 22px; }",
+    ".m-back:hover { color: rgb(234, 230, 222); }",
+    ".m-hback:hover { color: rgb(17, 17, 16); background: rgb(234, 230, 222); }",
+    "html.fx-curtain-on .card:hover .card-media img, html.fx-curtain-on .card:focus-v { transform: none; }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://tyshahello.win/",
+  "page": {
+   "screens": 18.4,
+   "sections": 12,
+   "avgSectionScreens": 1.47
+  },
+  "hero": {
+   "kind": "split text + media",
+   "screens": 1,
+   "headingPx": 56,
+   "heading": "Architecture of silence.",
+   "imageShare": 1.34,
+   "align": "start"
+  },
+  "nav": {
+   "position": "absolute",
+   "links": 5,
+   "burgerOnDesktop": true,
+   "height": 77
+  },
+  "fixedOrSticky": [
+   "a.skip-link 151x38 @top",
+   "div.db-badge 6x22 @top-right",
+   "div.stack-5 1425x900 @bottom",
+   "div.stack-h-920 1425x900 @bottom",
+   "div#pre 1425x900 @top",
+   "div#awwwards 53x175 @top-right"
+  ],
+  "outline": [
+   "0. split text + media · 1 screens · \"Architecture of silence.\"",
+   "1. split text + media · 3.2 screens",
+   "2. heading + grid of 5 equal items · 0.96 screens · \"Silence has a number.\"",
+   "3. stacked list of 3 · 1.44 screens · \"Silence is built in four layers.\"",
+   "4. split text + media · 1.64 screens · \"Quiet, not far.\"",
+   "5. stacked list of 3 · 2.52 screens · \"Selected silence.\"",
+   "6. marquee · 0.27 screens",
+   "7. split text + media · 4 screens · \"A day at Lull House, measured.\"",
+   "8. stacked list of 4 · 0.66 screens · \"Five steps, one number.\"",
+   "9. text block · 0.5 screens",
+   "10. heading + grid of 4 equal items · 0.51 screens",
+   "11. text block · 1 screens · \"Start with a quiet conversation.\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "section.stack-h-900",
+    "kind": "split text + media",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 2,
+    "items": 4,
+    "mediaCount": 2,
+    "imageShare": 1.34,
+    "textChars": 267,
+    "align": "start",
+    "headingPx": 56,
+    "heading": "Architecture of silence."
+   },
+   {
+    "i": 1,
+    "el": "section#statement",
+    "kind": "split text + media",
+    "repeat": 0,
+    "screens": 3.2,
+    "fullBleed": false,
+    "bg": "rgb(234, 230, 222)",
+    "cols": 2,
+    "items": 4,
+    "mediaCount": 4,
+    "imageShare": 0.75,
+    "textChars": 435,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 2,
+    "el": "section.sec-paper-rule",
+    "kind": "heading + grid of 5 equal items",
+    "repeat": 5,
+    "screens": 0.96,
+    "fullBleed": false,
+    "bg": "rgb(234, 230, 222)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 0.24,
+    "textChars": 334,
+    "align": "start",
+    "headingPx": 72,
+    "heading": "Silence has a number."
+   },
+   {
+    "i": 3,
+    "el": "section.sec-ink",
+    "kind": "stacked list of 3",
+    "repeat": 4,
+    "screens": 1.44,
+    "fullBleed": false,
+    "bg": "rgb(17, 17, 16)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 4,
+    "imageShare": 0.46,
+    "textChars": 488,
+    "align": "start",
+    "headingPx": 72,
+    "heading": "Silence is built in four layers."
+   },
+   {
+    "i": 4,
+    "el": "section.sec-paper-open",
+    "kind": "split text + media",
+    "repeat": 5,
+    "screens": 1.64,
+    "fullBleed": false,
+    "bg": "rgb(234, 230, 222)",
+    "cols": 2,
+    "items": 3,
+    "mediaCount": 1,
+    "imageShare": 0.78,
+    "textChars": 324,
+    "align": "start",
+    "headingPx": 72,
+    "heading": "Quiet, not far."
+   },
+   {
+    "i": 5,
+    "el": "section#projects",
+    "kind": "stacked list of 3",
+    "repeat": 3,
+    "screens": 2.52,
+    "fullBleed": false,
+    "bg": "rgb(220, 213, 201)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 4,
+    "imageShare": 0.49,
+    "textChars": 401,
+    "align": "start",
+    "headingPx": 72,
+    "heading": "Selected silence."
+   },
+   {
+    "i": 6,
+    "el": "div.marquee-band",
+    "kind": "marquee",
+    "repeat": 6,
+    "screens": 0.27,
+    "fullBleed": false,
+    "bg": "rgb(17, 17, 16)",
+    "cols": 6,
+    "items": 6,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 84,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 7,
+    "el": "section.bg-c-2",
+    "kind": "split text + media",
+    "repeat": 5,
+    "screens": 4,
+    "fullBleed": false,
+    "bg": "rgb(17, 17, 16)",
+    "cols": 2,
+    "items": 4,
+    "mediaCount": 5,
+    "imageShare": 1,
+    "textChars": 190,
+    "align": "start",
+    "headingPx": 56,
+    "heading": "A day at Lull House, measured."
+   },
+   {
+    "i": 8,
+    "el": "section.sec-paper",
+    "kind": "stacked list of 4",
+    "repeat": 5,
+    "screens": 0.66,
+    "fullBleed": false,
+    "bg": "rgb(234, 230, 222)",
+    "cols": 1,
+    "items": 4,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 268,
+    "align": "start",
+    "headingPx": 72,
+    "heading": "Five steps, one number."
+   },
+   {
+    "i": 9,
+    "el": "section.sec-paper-rule",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.5,
+    "fullBleed": false,
+    "bg": "rgb(234, 230, 222)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 245,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 10,
+    "el": "section#studio",
+    "kind": "heading + grid of 4 equal items",
+    "repeat": 4,
+    "screens": 0.51,
+    "fullBleed": false,
+    "bg": "rgb(17, 17, 16)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 120,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 11,
+    "el": "section#contact",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": false,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 1,
+    "textChars": 288,
+    "align": "start",
+    "headingPx": 72,
+    "heading": "Start with a quiet conversation."
+   }
+  ]
+ }
+}

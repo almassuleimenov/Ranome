@@ -1,0 +1,587 @@
+{
+ "tokens": {
+  "url": "https://www.vensaone.com/",
+  "title": "Homepage - Vensa One",
+  "viewport": "1440x900",
+  "pageHeight": 4374,
+  "generator": null,
+  "previewImage": null,
+  "libs": [
+   "Lenis smooth scroll",
+   "canvas x1"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#000000",
+     5184000
+    ],
+    [
+     "#e1011a66",
+     2592000
+    ],
+    [
+     "#0b0b0e",
+     1477595
+    ],
+    [
+     "#1c0d0e",
+     1296000
+    ],
+    [
+     "#e1011a",
+     756877
+    ],
+    [
+     "#ffffff",
+     343325
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#1a1a1a",
+     13284
+    ],
+    [
+     "#333333",
+     5017
+    ],
+    [
+     "#d9d9d9",
+     4368
+    ],
+    [
+     "#ffffff",
+     128
+    ]
+   ],
+   "borders": [
+    [
+     "#36191b",
+     1
+    ],
+    [
+     "#d9d9d9",
+     1
+    ]
+   ]
+  },
+  "customProperties": {
+   "--gutter": "3rem",
+   "--offset": "8rem",
+   "--margin": "10rem",
+   "--max-width": "153.6rem",
+   "--header-height": "12.8rem",
+   "--footer-height": "4rem",
+   "--hero-offset": "0",
+   "--font-family-inter": "'Inter', 'Inter Fallback'",
+   "--font-family-roboto": "'Roboto Condensed', 'Roboto Condensed Fallback'",
+   "--font-size": "clamp(10px, 0.5208333333333333vw, 11.5px)",
+   "--aspect-ratio": "1.6941176470588235",
+   "--aspect-ratio-reversed": "0.6941176470588235",
+   "--cols": "12",
+   "--grid-width": "calc(\n          var(--max-width) - var(--margin) * 2 - var(--gutter) * (var(--co",
+   "--col-span-1": "calc(1 / var(--cols) * var(--grid-width) + var(--gutter) * 0)",
+   "--col-span-2": "calc(2 / var(--cols) * var(--grid-width) + var(--gutter) * 1)",
+   "--col-span-3": "calc(3 / var(--cols) * var(--grid-width) + var(--gutter) * 2)",
+   "--col-span-4": "calc(4 / var(--cols) * var(--grid-width) + var(--gutter) * 3)",
+   "--col-span-5": "calc(5 / var(--cols) * var(--grid-width) + var(--gutter) * 4)",
+   "--col-span-6": "calc(6 / var(--cols) * var(--grid-width) + var(--gutter) * 5)",
+   "--col-span-7": "calc(7 / var(--cols) * var(--grid-width) + var(--gutter) * 6)",
+   "--col-span-8": "calc(8 / var(--cols) * var(--grid-width) + var(--gutter) * 7)",
+   "--col-span-9": "calc(9 / var(--cols) * var(--grid-width) + var(--gutter) * 8)",
+   "--col-span-10": "calc(10 / var(--cols) * var(--grid-width) + var(--gutter) * 9)",
+   "--col-span-11": "calc(11 / var(--cols) * var(--grid-width) + var(--gutter) * 10)",
+   "--col-span-12": "calc(12 / var(--cols) * var(--grid-width) + var(--gutter) * 11)",
+   "--col-start-1": "calc(0 / var(--cols) * var(--grid-width) + var(--gutter) * 0)",
+   "--col-start-2": "calc(1 / var(--cols) * var(--grid-width) + var(--gutter) * 1)",
+   "--col-start-3": "calc(2 / var(--cols) * var(--grid-width) + var(--gutter) * 2)",
+   "--col-start-4": "calc(3 / var(--cols) * var(--grid-width) + var(--gutter) * 3)",
+   "--col-start-5": "calc(4 / var(--cols) * var(--grid-width) + var(--gutter) * 4)",
+   "--col-start-6": "calc(5 / var(--cols) * var(--grid-width) + var(--gutter) * 5)",
+   "--col-start-7": "calc(6 / var(--cols) * var(--grid-width) + var(--gutter) * 6)",
+   "--col-start-8": "calc(7 / var(--cols) * var(--grid-width) + var(--gutter) * 7)",
+   "--col-start-9": "calc(8 / var(--cols) * var(--grid-width) + var(--gutter) * 8)",
+   "--col-start-10": "calc(9 / var(--cols) * var(--grid-width) + var(--gutter) * 9)",
+   "--col-start-11": "calc(10 / var(--cols) * var(--grid-width) + var(--gutter) * 10)",
+   "--col-start-12": "calc(11 / var(--cols) * var(--grid-width) + var(--gutter) * 11)"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Vensa One",
+     "family": "Inter, \"Inter Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "weight": "600",
+     "size": "122.064px",
+     "lineHeight": "109.858px",
+     "letterSpacing": "-4.883px",
+     "transform": "none",
+     "color": "#ffffff",
+     "maxWidth": "600px"
+    },
+    "h2": null,
+    "h3": null,
+    "body": {
+     "sample": "Change isn’t just about big moments—it’s in the details. It’",
+     "family": "\"Roboto Condensed\", \"Roboto Condensed Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "0.32px",
+     "transform": "none",
+     "color": "#d9d9d9",
+     "maxWidth": "499px"
+    },
+    "link": {
+     "sample": "Vensa One",
+     "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#d9d9d9",
+     "maxWidth": "115px"
+    },
+    "button": {
+     "sample": "Nav",
+     "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#d9d9d9",
+     "maxWidth": "50px"
+    },
+    "small": {
+     "sample": "Nav",
+     "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#d9d9d9",
+     "maxWidth": "17px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "Roboto Condensed 400",
+     966
+    ],
+    [
+     "Roboto Condensed 600",
+     330
+    ],
+    [
+     "ui-sans-serif 400",
+     29
+    ],
+    [
+     "Inter 500",
+     18
+    ],
+    [
+     "Inter 600",
+     11
+    ],
+    [
+     "Roboto Condensed 500",
+     10
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "16px",
+     944
+    ],
+    [
+     "13px",
+     210
+    ],
+    [
+     "20px",
+     171
+    ],
+    [
+     "76px",
+     11
+    ],
+    [
+     "8px",
+     10
+    ],
+    [
+     "25px",
+     9
+    ],
+    [
+     "49px",
+     9
+    ]
+   ],
+   "loadedFaces": [
+    "Inter 500 normal",
+    "Inter 600 normal",
+    "Inter Fallback normal normal",
+    "Roboto Condensed 400 normal",
+    "Roboto Condensed 600 normal",
+    "Roboto Condensed Fallback normal normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "Inter",
+     "weight": "400",
+     "src": "/_next/static/media/ab9845246b4c52db-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "400",
+     "src": "/_next/static/media/cf0b9ca3797ca3ed-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "400",
+     "src": "/_next/static/media/247f518b374dfebf-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "400",
+     "src": "/_next/static/media/df744196b66eb53f-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "400",
+     "src": "/_next/static/media/67d05234e2c78330-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "400",
+     "src": "/_next/static/media/5d8150c9c1980af3-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "400",
+     "src": "/_next/static/media/586e57b3d60ee73a-s.p.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "500",
+     "src": "/_next/static/media/ab9845246b4c52db-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "500",
+     "src": "/_next/static/media/cf0b9ca3797ca3ed-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "500",
+     "src": "/_next/static/media/247f518b374dfebf-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "500",
+     "src": "/_next/static/media/df744196b66eb53f-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "500",
+     "src": "/_next/static/media/67d05234e2c78330-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "500",
+     "src": "/_next/static/media/5d8150c9c1980af3-s.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    },
+    {
+     "family": "Inter",
+     "weight": "500",
+     "src": "/_next/static/media/586e57b3d60ee73a-s.p.woff2",
+     "sheet": "https://www.vensaone.com/_next/static/css/dd73fbc2eea4b858.css?dpl=dpl_6J2VPZpxt3583cwdAjAZbScWP7qu"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [],
+   "shadows": [],
+   "spacing_scale": [
+    [
+     "30px",
+     16
+    ],
+    [
+     "16px",
+     13
+    ],
+    [
+     "8px",
+     11
+    ],
+    [
+     "4px",
+     10
+    ],
+    [
+     "32px",
+     9
+    ],
+    [
+     "24px",
+     3
+    ],
+    [
+     "100px",
+     3
+    ],
+    [
+     "80px",
+     3
+    ],
+    [
+     "112px",
+     2
+    ],
+    [
+     "40px",
+     2
+    ],
+    [
+     "56px",
+     1
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1240px",
+     14
+    ],
+    [
+     "711px",
+     12
+    ],
+    [
+     "817px",
+     4
+    ]
+   ],
+   "grids": [
+    "12 cols, gap 30px",
+    "1 cols, gap normal"
+   ],
+   "sections": [
+    {
+     "tag": "div.[--hero-offset:50vh]",
+     "h": 4374,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.z-scrollbar",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.grid",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "div.pointer-events-none",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": "#0b0b0e"
+    },
+    {
+     "tag": "footer.fixed",
+     "h": 0,
+     "padY": "0px 0px",
+     "bg": null
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.3s",
+     9
+    ]
+   ],
+   "easings": [
+    [
+     "cubic-bezier(0.215, 0.61, 0.355, 1)",
+     9
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "transform",
+     3
+    ],
+    [
+     "opacity",
+     3
+    ],
+    [
+     "color",
+     3
+    ],
+    [
+     "background-color",
+     3
+    ],
+    [
+     "border-color",
+     3
+    ],
+    [
+     "text-decoration-color",
+     3
+    ],
+    [
+     "fill",
+     3
+    ],
+    [
+     "stroke",
+     3
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "rotate 1s linear",
+     1
+    ],
+    [
+     "spin 2s linear",
+     1
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "rotate",
+     "steps": "100%{transform: rotate(1turn);}"
+    },
+    {
+     "name": "spin",
+     "steps": "0%{stroke-dasharray: 1, 200; stroke-dashoffset: 0;} 50%{stroke-dasharray: 89, 200; stroke-dashoffset: -35;} 100%{stroke-dasharray: 89, 200; stroke-dashoffset: -124;}"
+    },
+    {
+     "name": "plyr-progress",
+     "steps": "100%{background-position: var(--plyr-progress-loading-size,25px) 0;}"
+    },
+    {
+     "name": "plyr-popup",
+     "steps": "0%{opacity: 0.5; transform: translateY(10px);} 100%{opacity: 1; transform: translateY(0px);}"
+    },
+    {
+     "name": "plyr-fade-in",
+     "steps": "0%{opacity: 0;} 100%{opacity: 1;}"
+    }
+   ],
+   "hoverRules": [
+    ".hover\\:text-surface-accent-dark:hover { color: rgb(225, 1, 26); }",
+    ".hover\\:text-text-primary-dark:hover { color: rgb(217, 217, 217); }",
+    ".hover\\:after\\:opacity-100:hover::after { content: var(--tw-content); opacity: 1; }",
+    ".group:hover .group-hover\\:-translate-x-1\\/2 { --tw-translate-x: -50%; }",
+    ".group:hover .group-hover\\:-translate-x-1\\/2, .group:hover .group-hover\\:-transl { transform: translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale }",
+    ".group:hover .group-hover\\:-translate-y-full { --tw-translate-y: -100%; }",
+    ".group:hover .group-hover\\:translate-x-0 { --tw-translate-x: 0px; }",
+    ".group:hover .group-hover\\:-rotate-90, .group:hover .group-hover\\:translate-x-0 { transform: translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale }",
+    ".group:hover .group-hover\\:-rotate-90 { --tw-rotate: -90deg; }",
+    ".group:hover .group-hover\\:before\\:-translate-y-\\[2rem\\]::before { --tw-translate-y: -2rem; }",
+    ".group:hover .group-hover\\:before\\:-translate-y-\\[2rem\\]::before, .group:hover . { content: var(--tw-content); transform: translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-sk }",
+    ".group:hover .group-hover\\:before\\:scale-y-0::before { --tw-scale-y: 0; }",
+    ".group:hover .group-hover\\:after\\:visible::after { content: var(--tw-content); visibility: visible; }",
+    ".group:hover .group-hover\\:after\\:translate-y-0::after { --tw-translate-y: 0px; }",
+    ".group:hover .group-hover\\:after\\:scale-y-100::after, .group:hover .group-hover\\ { content: var(--tw-content); transform: translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-sk }",
+    ".group:hover .group-hover\\:after\\:scale-y-100::after { --tw-scale-y: 1; }",
+    ".\\[\\&\\>a\\:hover\\]\\:text-text-primary-dark > a:hover { color: rgb(217, 217, 217); }",
+    ".plyr__menu__container .plyr__control--forward:focus-visible::after, .plyr__menu { border-left-color: initial; }",
+    ".plyr__menu__container .plyr__control--back:focus-visible::after, .plyr__menu__c { border-right-color: initial; }",
+    ".plyr__menu__container .plyr__control[role=\"menuitemradio\"]:focus-visible::befor { background: rgba(35, 40, 47, 0.1); }",
+    ".plyr .plyr__control:focus-visible .plyr__tooltip, .plyr .plyr__control:hover .p { opacity: 1; transform: translate(-50%) scale(1); }",
+    ".plyr .plyr__control:hover .plyr__tooltip { z-index: 3; }",
+    ".plyr__controls > .plyr__control:first-child .plyr__tooltip--visible, .plyr__con { transform: translate(0px) scale(1); }",
+    ".plyr--audio .plyr__control:focus-visible, .plyr--audio .plyr__control:hover, .p { background: var(--plyr-audio-control-background-hover,var(--plyr-color-main,var(--plyr-color-main,#00b2ff))); color: var(--plyr-audio-control-color-hover,#fff); }",
+    ".plyr--video .plyr__control:focus-visible, .plyr--video .plyr__control:hover, .p { background: var(--plyr-video-control-background-hover,var(--plyr-color-main,var(--plyr-color-main,#00b2ff))); color: var(--plyr-video-control-color-hover,#fff); }",
+    ".plyr__control--overlaid:focus, .plyr__control--overlaid:hover { opacity: 1; }"
+   ],
+   "reducedMotionSupport": false
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://www.vensaone.com/",
+  "page": {
+   "screens": 4.9,
+   "sections": 1,
+   "avgSectionScreens": 4.86
+  },
+  "hero": {
+   "kind": "full-bleed media",
+   "screens": 4.86,
+   "headingPx": 76,
+   "heading": "The Project",
+   "imageShare": 1.68,
+   "align": "start"
+  },
+  "nav": {
+   "position": "static",
+   "links": 1,
+   "burgerOnDesktop": false,
+   "height": 0
+  },
+  "fixedOrSticky": [
+   "div#stage 1440x900 @top",
+   "a.fixed 115x128 @top",
+   "button.group 50x78 @top-right",
+   "div.z-scrollbar 12x900 @top-right",
+   "div.grid 1440x900 @top",
+   "div.pointer-events-none 1440x900 @top"
+  ],
+  "outline": [
+   "0. full-bleed media · 4.86 screens · full-bleed · \"The Project\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "div.[--hero-offset:50vh]",
+    "kind": "full-bleed media",
+    "repeat": 8,
+    "screens": 4.86,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 17,
+    "imageShare": 1.68,
+    "textChars": 1457,
+    "align": "start",
+    "headingPx": 76,
+    "heading": "The Project"
+   }
+  ]
+ },
+ "err": "Page.screenshot: Timeout 8000ms exceeded.\nCall log:\n  - taking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n"
+}

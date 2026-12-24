@@ -1,0 +1,989 @@
+{
+ "tokens": {
+  "url": "https://www.bleuetassocies.com/",
+  "title": "Bespoke Playground Manufacturer | Bleu & Associés",
+  "viewport": "1440x900",
+  "pageHeight": 12424,
+  "generator": null,
+  "previewImage": null,
+  "libs": [
+   "gsap 3.15.0",
+   "gsap ScrollTrigger",
+   "Lenis smooth scroll",
+   "Webflow site"
+  ],
+  "colors": {
+   "background_by_area": [
+    [
+     "#f3efe9",
+     13803028
+    ],
+    [
+     "#ffffff",
+     6082169
+    ],
+    [
+     "#002fa7",
+     3140572
+    ],
+    [
+     "#0030ae",
+     2600112
+    ],
+    [
+     "#0034bb",
+     2147385
+    ],
+    [
+     "#83a5f2",
+     75291
+    ],
+    [
+     "#e09b1b",
+     17317
+    ],
+    [
+     "#ffe0d9",
+     17317
+    ]
+   ],
+   "text_by_amount": [
+    [
+     "#0030aede",
+     224148
+    ],
+    [
+     "#002fa7",
+     51338
+    ],
+    [
+     "#ffffff",
+     26192
+    ],
+    [
+     "#0030ae",
+     16248
+    ],
+    [
+     "#7aa6f8",
+     15784
+    ],
+    [
+     "#f3efe9",
+     14426
+    ],
+    [
+     "#f3efe9b8",
+     6188
+    ],
+    [
+     "#83a5f2",
+     2864
+    ]
+   ],
+   "borders": [
+    [
+     "#f3efe9",
+     30
+    ],
+    [
+     "#002fa7",
+     10
+    ],
+    [
+     "#f6f3ec14",
+     7
+    ],
+    [
+     "#83a5f2",
+     5
+    ],
+    [
+     "#002fa724",
+     4
+    ]
+   ]
+  },
+  "customProperties": {
+   "--color-scheme-1--background": "var(--color-scheme-1--brand--ivoir-doux)",
+   "--_typography---font-styles--body": "Helvetica, Arial, sans-serif",
+   "--color-scheme-1--text": "var(--color-scheme-1--brand--bleu-87)",
+   "--_typography---font-styles--heading": "Campton, Arial, sans-serif",
+   "--color-scheme-1--title": "var(--color-scheme-1--brand--bleu-profond)",
+   "--_ui-styles---radius--medium": "5px",
+   "--color-scheme-1--brand--bleu-ciel": "#83a5f2",
+   "--color-scheme-1--brand--ivoir-doux": "#f3efe9",
+   "--color-scheme-1--brand--jaune": "#e09b1b",
+   "--color-scheme-1--brand--ivoir-70": "#f3efe9b3",
+   "--color-scheme-1--brand--bleu-profond": "#002fa7",
+   "--_primitives---colors--white": "#fff",
+   "--color-scheme-1--brand--rose": "#ff9f93",
+   "--color-scheme-1--brand--rose-clair": "#ffe0d9",
+   "--_primitives---colors--neutral-darkest": "black",
+   "--text-color--text-alternate<deleted|relume-variable-text-color-3>": "var(--base-color-neutral--white\\<deleted\\|relume-variable-color-neutral-2\\>)",
+   "--_primitives---opacity--transparent": "transparent",
+   "--_primitives---opacity--neutral-darkest-60": "#0009",
+   "--_primitives---opacity--white-60": "#fff9",
+   "--_ui-styles---stroke--border-width": "1px",
+   "--color-scheme-1--border": "var(--_primitives---colors--neutral-darkest)",
+   "--color-scheme-1--foreground": "var(--_primitives---colors--neutral-lightest)",
+   "--background-color--background-secondary<deleted|relume-variable-background-color-2>": "var(--base-color-neutral--neutral-lightest\\<deleted\\|relume-variable-color-neutr",
+   "--border-color--border-primary<deleted|relume-variable-border-color-1>": "var(--base-color-neutral--black\\<deleted\\|relume-variable-color-neutral-1\\>)",
+   "--_ui-styles---radius--small": "5px",
+   "--_primitives---colors--neutral-lightest": "#eee",
+   "--_ui-styles---radius--large": "5px",
+   "--color-scheme-1--accent": "var(--_primitives---colors--neutral-darkest)",
+   "--_typography---font-styles--buttons": "Campton, Arial, sans-serif",
+   "--_ui-styles---stroke--divider-width": "1px",
+   "--color-scheme-1--brand--bleu-38": "#0030ae61",
+   "--_primitives---opacity--neutral-darkest-10": "#0000001a",
+   "--_primitives---opacity--neutral-darkest-15": "#00000026",
+   "--color-scheme-1--brand--bleu-87": "#0030aede",
+   "--_primitives---colors--neutral-lighter": "#ccc",
+   "--_primitives---colors--neutral-light": "#aaa",
+   "--_primitives---colors--neutral": "#666",
+   "--_primitives---colors--neutral-dark": "#444",
+   "--color-scheme-1--brand--beige": "#e3d7c3",
+   "--_primitives---colors--neutral-darker": "#222"
+  },
+  "type": {
+   "roles": {
+    "h1": {
+     "sample": "Playable places for better destinations",
+     "family": "Campton, Arial, sans-serif",
+     "weight": "700",
+     "size": "56px",
+     "lineHeight": "67.2px",
+     "letterSpacing": "-2px",
+     "transform": "none",
+     "color": "#f3efe9",
+     "maxWidth": "495px"
+    },
+    "h2": {
+     "sample": "Since 2000, Bleu & Associés has designed playful places and ",
+     "family": "Campton, Arial, sans-serif",
+     "weight": "700",
+     "size": "52px",
+     "lineHeight": "62.4px",
+     "letterSpacing": "-2.5px",
+     "transform": "none",
+     "color": "#0030ae",
+     "maxWidth": "1024px"
+    },
+    "h3": {
+     "sample": "Bespoke",
+     "family": "Campton, Arial, sans-serif",
+     "weight": "500",
+     "size": "20px",
+     "lineHeight": "26px",
+     "letterSpacing": "-0.75px",
+     "transform": "none",
+     "color": "#002fa7",
+     "maxWidth": "76px"
+    },
+    "body": {
+     "sample": "Custom play environments across retail, hospitality, and pub",
+     "family": "Helvetica, Arial, sans-serif",
+     "weight": "300",
+     "size": "18px",
+     "lineHeight": "27px",
+     "letterSpacing": "normal",
+     "transform": "none",
+     "color": "#0030aede",
+     "maxWidth": "768px"
+    },
+    "link": {
+     "sample": "Plan your next project",
+     "family": "Campton, Arial, sans-serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "-0.5px",
+     "transform": "none",
+     "color": "#002fa7",
+     "maxWidth": "227px"
+    },
+    "button": {
+     "sample": "See our projects",
+     "family": "Campton, Arial, sans-serif",
+     "weight": "400",
+     "size": "16px",
+     "lineHeight": "24px",
+     "letterSpacing": "-0.5px",
+     "transform": "none",
+     "color": "#f3efe9",
+     "maxWidth": "185px"
+    },
+    "small": {
+     "sample": "First and last name",
+     "family": "Helvetica, Arial, sans-serif",
+     "weight": "300",
+     "size": "12px",
+     "lineHeight": "16px",
+     "letterSpacing": "0.75px",
+     "transform": "uppercase",
+     "color": "#002fa7",
+     "maxWidth": "302px"
+    }
+   },
+   "weights_in_use": [
+    [
+     "Helvetica 400",
+     16321
+    ],
+    [
+     "Helvetica 300",
+     1275
+    ],
+    [
+     "Campton 700",
+     1248
+    ],
+    [
+     "Campton 400",
+     695
+    ],
+    [
+     "Helvetica 700",
+     683
+    ],
+    [
+     "Campton 300",
+     7
+    ]
+   ],
+   "sizes_in_use": [
+    [
+     "18px",
+     11804
+    ],
+    [
+     "16px",
+     4387
+    ],
+    [
+     "14px",
+     1831
+    ],
+    [
+     "20px",
+     908
+    ],
+    [
+     "24px",
+     309
+    ],
+    [
+     "52px",
+     289
+    ],
+    [
+     "12px",
+     273
+    ],
+    [
+     "48px",
+     264
+    ],
+    [
+     "28px",
+     103
+    ],
+    [
+     "56px",
+     39
+    ],
+    [
+     "72px",
+     22
+    ]
+   ],
+   "loadedFaces": [
+    "Campton 700 normal",
+    "Helvetica 300 normal",
+    "Helvetica 400 normal"
+   ],
+   "fontFaces": [
+    {
+     "family": "webflow-icons",
+     "weight": "400",
+     "src": "data:application/x-font-ttf;charset=utf-8;base64,AAEAAAALAIAAAwAwT1MvMg8SBiUAAAC8AAAAYGNtYXDpP+a4AAABHAAAAFxnYXNwAAAAEAAAAXgAAAAIZ2x5ZmhS2XEAAAGAAAADHGhlYWQTFw3",
+     "sheet": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/css/b-a-115cb0.shared.e374a199c.min.css"
+    },
+    {
+     "family": "Campton",
+     "weight": "700",
+     "src": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/6a8eac71721159eed6bd42bc_CamptonBoldItalic.woff2",
+     "sheet": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/css/b-a-115cb0.shared.e374a199c.min.css"
+    },
+    {
+     "family": "Campton",
+     "weight": "700",
+     "src": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/6a8eac713a679b996d833f0f_CamptonBold.woff2",
+     "sheet": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/css/b-a-115cb0.shared.e374a199c.min.css"
+    },
+    {
+     "family": "Helvetica",
+     "weight": "300",
+     "src": "https://webflow-files-prod.global.ssl.fastly.net/6a5809c31bb42a1223375c73/fonts/6ac8a4ba7019f6d35474d194-Helvetica.woff2",
+     "sheet": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/css/b-a-115cb0.shared.e374a199c.min.css"
+    },
+    {
+     "family": "Helvetica",
+     "weight": "400",
+     "src": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/6a8eaca5bb571cd8a1e611d9_Helvetica.woff2",
+     "sheet": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/css/b-a-115cb0.shared.e374a199c.min.css"
+    },
+    {
+     "family": "Helvetica",
+     "weight": "400",
+     "src": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/6a8eaca5721159eed6bd4935_Helvetica-Oblique.woff2",
+     "sheet": "https://cdn.prod.website-files.com/6a5809c31bb42a1223375c73/css/b-a-115cb0.shared.e374a199c.min.css"
+    }
+   ],
+   "fontHosts": []
+  },
+  "shape": {
+   "radii": [
+    [
+     "5px",
+     99
+    ],
+    [
+     "4px",
+     35
+    ],
+    [
+     "99px",
+     32
+    ],
+    [
+     "6px",
+     31
+    ],
+    [
+     "8px",
+     15
+    ],
+    [
+     "50%",
+     10
+    ]
+   ],
+   "shadows": [
+    [
+     "rgba(0, 47, 167, 0.12) 0px 18px 48px 0px",
+     1
+    ]
+   ],
+   "spacing_scale": [
+    [
+     "32px",
+     154
+    ],
+    [
+     "10px",
+     127
+    ],
+    [
+     "16px",
+     79
+    ],
+    [
+     "8px",
+     67
+    ],
+    [
+     "24px",
+     61
+    ],
+    [
+     "3px",
+     48
+    ],
+    [
+     "6px",
+     39
+    ],
+    [
+     "18px",
+     38
+    ],
+    [
+     "12px",
+     31
+    ],
+    [
+     "1px",
+     24
+    ],
+    [
+     "2px",
+     23
+    ],
+    [
+     "4px",
+     12
+    ],
+    [
+     "28px",
+     12
+    ],
+    [
+     "14px",
+     8
+    ]
+   ]
+  },
+  "layout": {
+   "contentWidths": [
+    [
+     "1352px",
+     54
+    ],
+    [
+     "1077px",
+     54
+    ],
+    [
+     "640px",
+     36
+    ],
+    [
+     "1296px",
+     29
+    ],
+    [
+     "768px",
+     14
+    ]
+   ],
+   "grids": [
+    "2 cols, gap normal",
+    "2 cols, gap 16px",
+    "8 cols, gap 0px",
+    "2 cols, gap 0px"
+   ],
+   "sections": [
+    {
+     "tag": "header.section_hero-header",
+     "h": 900,
+     "padY": "0px 0px",
+     "bg": null
+    },
+    {
+     "tag": "section.section_logo-clients",
+     "h": 176,
+     "padY": "0px 0px",
+     "bg": "#f3efe9"
+    },
+    {
+     "tag": "section.section_sentence",
+     "h": 651,
+     "padY": "120px 120px",
+     "bg": "#f3efe9"
+    },
+    {
+     "tag": "section.section_portfolio",
+     "h": 1763,
+     "padY": "0px 0px",
+     "bg": "#f3efe9"
+    },
+    {
+     "tag": "section.section_retail-clients",
+     "h": 1077,
+     "padY": "80px 80px",
+     "bg": "#f3efe9"
+    },
+    {
+     "tag": "section.section_banner",
+     "h": 90,
+     "padY": "0px 0px",
+     "bg": "#f3efe9"
+    },
+    {
+     "tag": "section.section_retail-steps",
+     "h": 2501,
+     "padY": "112px 112px",
+     "bg": "#0030ae"
+    },
+    {
+     "tag": "section.section_expertises",
+     "h": 1190,
+     "padY": "0px 0px",
+     "bg": "#f3efe9"
+    },
+    {
+     "tag": "header.section_big-playable-cta",
+     "h": 784,
+     "padY": "0px 0px",
+     "bg": "#f3efe9"
+    },
+    {
+     "tag": "section.section_sectors",
+     "h": 1163,
+     "padY": "0px 0px",
+     "bg": "#f3efe9"
+    },
+    {
+     "tag": "section.section",
+     "h": 1103,
+     "padY": "80px 80px",
+     "bg": "#002fa7"
+    },
+    {
+     "tag": "footer.footer_component",
+     "h": 1025,
+     "padY": "0px 0px",
+     "bg": "#002fa7"
+    }
+   ]
+  },
+  "motion": {
+   "durations": [
+    [
+     "0.4s",
+     105
+    ],
+    [
+     "0.45s",
+     65
+    ],
+    [
+     "0.22s",
+     45
+    ],
+    [
+     "0.15s",
+     39
+    ],
+    [
+     "0.8s",
+     19
+    ],
+    [
+     "0.35s",
+     11
+    ],
+    [
+     "0.2s",
+     11
+    ],
+    [
+     "0.6s",
+     4
+    ],
+    [
+     "0.7s",
+     4
+    ],
+    [
+     "0.5s",
+     4
+    ]
+   ],
+   "easings": [
+    [
+     "cubic-bezier(0.22, 1, 0.36, 1)",
+     208
+    ],
+    [
+     "ease",
+     100
+    ],
+    [
+     "cubic-bezier(0.34, 1.56, 0.64, 1)",
+     3
+    ],
+    [
+     "cubic-bezier(0.65, 0, 0.35, 1)",
+     1
+    ]
+   ],
+   "transitionedProperties": [
+    [
+     "transform",
+     171
+    ],
+    [
+     "padding",
+     35
+    ],
+    [
+     "color",
+     31
+    ],
+    [
+     "background-color",
+     22
+    ],
+    [
+     "width",
+     12
+    ],
+    [
+     "border-radius",
+     12
+    ],
+    [
+     "opacity",
+     9
+    ],
+    [
+     "min-width",
+     9
+    ],
+    [
+     "flex-basis",
+     9
+    ],
+    [
+     "visibility",
+     2
+    ]
+   ],
+   "runningAnimations": [
+    [
+     "navItemIn 0.9s cubic-bezier(0.22, 1, 0.36, 1)",
+     7
+    ],
+    [
+     "ba-logo-marquee 70s linear",
+     2
+    ],
+    [
+     "navReveal 1.1s cubic-bezier(0.22, 1, 0.36, 1)",
+     1
+    ],
+    [
+     "heroTextIn 1.3s cubic-bezier(0.22, 1, 0.36, 1)",
+     1
+    ],
+    [
+     "heroTextIn 1.2s cubic-bezier(0.22, 1, 0.36, 1)",
+     1
+    ],
+    [
+     "heroWrapIn 1.8s cubic-bezier(0.22, 1, 0.36, 1)",
+     1
+    ],
+    [
+     "heroFadeIn 1.6s ease",
+     1
+    ],
+    [
+     "heroImgIn 2.2s cubic-bezier(0.22, 1, 0.36, 1)",
+     1
+    ]
+   ],
+   "keyframes": [
+    {
+     "name": "spin",
+     "steps": "0%{transform: rotate(0deg);} 100%{transform: rotate(360deg);}"
+    },
+    {
+     "name": "ba-banner-marquee",
+     "steps": "0%{transform: translateX(0px);} 100%{transform: translateX(-100%);}"
+    },
+    {
+     "name": "ba-logo-marquee",
+     "steps": "0%{transform: translateX(0px);} 100%{transform: translateX(-100%);}"
+    },
+    {
+     "name": "ba-arrow-bounce",
+     "steps": "0%{transform: scale(1);} 40%{transform: scale(0.94);} 70%{transform: scale(1.04);} 100%{transform: scale(1);}"
+    },
+    {
+     "name": "navReveal",
+     "steps": "0%{opacity: 0; transform: translateY(-28px) scale(0.98);} 100%{opacity: 1; transform: none;}"
+    },
+    {
+     "name": "navItemIn",
+     "steps": "0%{opacity: 0; transform: translateY(-10px);} 100%{opacity: 1; transform: none;}"
+    },
+    {
+     "name": "heroWrapIn",
+     "steps": "0%{opacity: 0; clip-path: inset(5% round 12px);} 100%{opacity: 1; clip-path: inset(0px);}"
+    },
+    {
+     "name": "heroImgIn",
+     "steps": "0%{filter: blur(8px); scale: 1.12;} 100%{filter: blur(0px); scale: 1;}"
+    },
+    {
+     "name": "heroFadeIn",
+     "steps": "0%{opacity: 0;} 100%{opacity: 1;}"
+    },
+    {
+     "name": "heroTextIn",
+     "steps": "0%{opacity: 0; transform: translateY(36px); filter: blur(6px);} 100%{opacity: 1; transform: none; filter: blur(0px);}"
+    },
+    {
+     "name": "ba-check-pop",
+     "steps": "0%{transform: scale(0.86);} 55%{transform: scale(1.08);} 100%{transform: scale(1);}"
+    },
+    {
+     "name": "ba-check-draw",
+     "steps": "100%{opacity: 1; transform: translate(-50%, -60%) rotate(45deg) scale(1);}"
+    }
+   ],
+   "hoverRules": [
+    "a:active, a:hover { outline: 0px; }",
+    ".w-lightbox-control:hover { opacity: 1; }",
+    ".w-lightbox-inactive, .w-lightbox-inactive:hover { opacity: 0; pointer-events: none; }",
+    ".cta-main:hover { color: rgb(10, 10, 11); }",
+    ".button-bg:hover { background-color: rgba(246, 243, 236, 0.88); border-color: rgba(10, 10, 11, 0.08); }",
+    ".footer_link:hover { color: rgb(243, 239, 233); transform: translate(5px); }",
+    ".footer_social-link:hover { color: rgb(0, 47, 167); background-color: rgb(243, 239, 233); transform: translateY(-4px); }",
+    ".footer_credit:hover { color: rgb(243, 239, 233); }",
+    ".footer_social-link:hover { color: inherit; background-color: rgb(0, 48, 174); transform: none; }",
+    ".main_button:hover { padding-left: 22px; padding-right: 22px; }",
+    ".main_button:hover .main_button-icon { transform: translateX(100%); }",
+    ".main_button:hover .main_button-icon2 { transform: translateX(0%); }",
+    "html::-webkit-scrollbar-thumb:hover { background-color: rgba(0, 32, 96, 0.48); }",
+    ".navbar_card:hover .navbar_card-image { transform: scale(1.14); }",
+    ".navbar_mega .navbar_card:hover { background: rgb(243, 239, 233); }",
+    ".navbar_mega .navbar_card:hover .heading-style-h6 { transform: translateX(0.4rem); }",
+    ".navbar_mega .navbar_card:hover .navbar_card-media, .navbar_mega .navbar_mega-gr { opacity: 1; visibility: visible; z-index: 2; transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), visibility; }",
+    ".navbar_mega .navbar_card:hover .navbar_card-image { transform: scale(1.06); }",
+    ".section_portfolio .portfolio_item-link:hover .portfolio_image-zoom { transform: scale(1.08); }",
+    ".expertises_card:hover .expertises_background-image { transform: scale(1.08); }",
+    ".expertises_card:hover .expertises_background-image { transform: none; }",
+    ".sectors_card:hover .sectors_background-image { transform: scale(1.08); }",
+    ".sectors_card:hover .sectors_background-image { transform: none; }",
+    ".ba-ck_btn:hover { transform: translateY(-1px); }",
+    ".ba-ck_btn:hover { transform: none; }"
+   ],
+   "reducedMotionSupport": true
+  },
+  "unreadableStylesheets": []
+ },
+ "composition": {
+  "url": "https://www.bleuetassocies.com/",
+  "page": {
+   "screens": 13.8,
+   "sections": 11,
+   "avgSectionScreens": 1.15
+  },
+  "hero": {
+   "kind": "marquee",
+   "screens": 0.2,
+   "headingPx": 0,
+   "heading": "",
+   "imageShare": 0.89,
+   "align": "n/a"
+  },
+  "nav": {
+   "position": "relative",
+   "links": 2,
+   "burgerOnDesktop": false,
+   "height": 900
+  },
+  "fixedOrSticky": [
+   "div.navbar 1440x105 @top",
+   "div#ba-ck 1440x360 @bottom",
+   "div.ba-sb 6x900 @top-right"
+  ],
+  "outline": [
+   "0. header · 1 screens · full-bleed · \"Playable places for better destinations\"",
+   "1. marquee · 0.2 screens · full-bleed",
+   "2. text block · 0.72 screens · full-bleed · \"Since 2000, Bleu & Associés has designed\"",
+   "3. heading + grid of 4 equal items · 1.96 screens · full-bleed · \"Built for the brief, designed for the ch\"",
+   "4. full-bleed media · 1.2 screens · full-bleed · \"Hear from our clients\"",
+   "5. heading + grid of 4 equal items · 0.1 screens · full-bleed · \"When children’s dreams take shape\"",
+   "6. full-bleed media · 2.78 screens · full-bleed · \"4 Steps. Zero Friction.\"",
+   "7. full-bleed media · 1.32 screens · full-bleed · \"Six ways we bring play to life.\"",
+   "8. header · 0.87 screens · full-bleed",
+   "9. full-bleed media · 1.29 screens · full-bleed · \"A portfolio shaped by every space where \"",
+   "10. form · 1.23 screens · full-bleed · \"Let's Design a Place Families Return To\""
+  ],
+  "sections": [
+   {
+    "i": 0,
+    "el": "header.section_hero-header",
+    "kind": "header",
+    "repeat": 0,
+    "screens": 1,
+    "fullBleed": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 1,
+    "imageShare": 1,
+    "textChars": 1782,
+    "align": "start",
+    "headingPx": 56,
+    "heading": "Playable places for better destinations"
+   },
+   {
+    "i": 1,
+    "el": "section.section_logo-clients",
+    "kind": "marquee",
+    "repeat": 9,
+    "screens": 0.2,
+    "fullBleed": true,
+    "bg": "rgb(243, 239, 233)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 18,
+    "imageShare": 0.89,
+    "textChars": 0,
+    "align": "n/a",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 2,
+    "el": "section.section_sentence",
+    "kind": "text block",
+    "repeat": 0,
+    "screens": 0.72,
+    "fullBleed": true,
+    "bg": "image/gradient",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 969,
+    "align": "start",
+    "headingPx": 52,
+    "heading": "Since 2000, Bleu & Associés has designed"
+   },
+   {
+    "i": 3,
+    "el": "section.section_portfolio",
+    "kind": "heading + grid of 4 equal items",
+    "repeat": 4,
+    "screens": 1.96,
+    "fullBleed": true,
+    "bg": "rgb(243, 239, 233)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 4,
+    "imageShare": 0.56,
+    "textChars": 4759,
+    "align": "start",
+    "headingPx": 52,
+    "heading": "Built for the brief, designed for the ch"
+   },
+   {
+    "i": 4,
+    "el": "section.section_retail-clients",
+    "kind": "full-bleed media",
+    "repeat": 27,
+    "screens": 1.2,
+    "fullBleed": true,
+    "bg": "rgb(243, 239, 233)",
+    "cols": 1,
+    "items": 3,
+    "mediaCount": 81,
+    "imageShare": 28.27,
+    "textChars": 21319,
+    "align": "start",
+    "headingPx": 52,
+    "heading": "Hear from our clients"
+   },
+   {
+    "i": 5,
+    "el": "section.section_banner",
+    "kind": "heading + grid of 4 equal items",
+    "repeat": 4,
+    "screens": 0.1,
+    "fullBleed": true,
+    "bg": "rgb(243, 239, 233)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 264,
+    "align": "n/a",
+    "headingPx": 48,
+    "heading": "When children’s dreams take shape"
+   },
+   {
+    "i": 6,
+    "el": "section.section_retail-steps",
+    "kind": "full-bleed media",
+    "repeat": 3,
+    "screens": 2.78,
+    "fullBleed": true,
+    "bg": "rgb(0, 48, 174)",
+    "cols": 1,
+    "items": 2,
+    "mediaCount": 9,
+    "imageShare": 1.22,
+    "textChars": 6003,
+    "align": "center",
+    "headingPx": 72,
+    "heading": "4 Steps. Zero Friction."
+   },
+   {
+    "i": 7,
+    "el": "section.section_expertises",
+    "kind": "full-bleed media",
+    "repeat": 6,
+    "screens": 1.32,
+    "fullBleed": true,
+    "bg": "rgb(243, 239, 233)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 18,
+    "imageShare": 0.79,
+    "textChars": 10301,
+    "align": "start",
+    "headingPx": 52,
+    "heading": "Six ways we bring play to life."
+   },
+   {
+    "i": 8,
+    "el": "header.section_big-playable-cta",
+    "kind": "header",
+    "repeat": 0,
+    "screens": 0.87,
+    "fullBleed": true,
+    "bg": "rgb(243, 239, 233)",
+    "cols": 1,
+    "items": 1,
+    "mediaCount": 1,
+    "imageShare": 1,
+    "textChars": 2593,
+    "align": "start",
+    "headingPx": 0,
+    "heading": ""
+   },
+   {
+    "i": 9,
+    "el": "section.section_sectors",
+    "kind": "full-bleed media",
+    "repeat": 9,
+    "screens": 1.29,
+    "fullBleed": true,
+    "bg": "rgb(243, 239, 233)",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 10,
+    "imageShare": 2.44,
+    "textChars": 12599,
+    "align": "start",
+    "headingPx": 52,
+    "heading": "A portfolio shaped by every space where "
+   },
+   {
+    "i": 10,
+    "el": "section#contact",
+    "kind": "form",
+    "repeat": 3,
+    "screens": 1.23,
+    "fullBleed": true,
+    "bg": "image/gradient",
+    "cols": 2,
+    "items": 2,
+    "mediaCount": 0,
+    "imageShare": 0,
+    "textChars": 6525,
+    "align": "center",
+    "headingPx": 52,
+    "heading": "Let's Design a Place Families Return To"
+   }
+  ]
+ }
+}

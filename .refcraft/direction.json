@@ -1,0 +1,492 @@
+{
+ "project": {
+  "name": "ЖК «Реномэ»",
+  "brief": "Одностраничный сайт жилого комплекса в Тольятти, ул. Голосова. Заказчик ООО СЗ «Единение».",
+  "audience": "Покупатели квартир в Тольятти",
+  "tone": [
+   "вечерний",
+   "статный"
+  ]
+ },
+ "references": [
+  {
+   "name": "Latente",
+   "url": "https://latentelight.com/",
+   "found_on": "awwwards.com",
+   "screenshot": "",
+   "why_fits": "Тёплый свет в темноте: то же, что подсветка фасада Реномэ",
+   "take": [
+    "палитра",
+    "движение",
+    "идея"
+   ],
+   "genre": "свет, предметный дизайн",
+   "outside_industry": true,
+   "observed_motion": "Скролл ведёт время от 18:00 к 22:00, лампа поворачивается и загорается; интерфейс почти неподвижен",
+   "idea": "Время суток как ось прокрутки",
+   "tokens_file": ".refcraft/refs/latente.json"
+  },
+  {
+   "name": "Tysha",
+   "url": "https://tyshahello.win/",
+   "found_on": "awwwards.com",
+   "screenshot": "",
+   "why_fits": "Архитектура в сумерках, крупная сжатая антиква",
+   "take": [
+    "типографика",
+    "ритм"
+   ],
+   "genre": "архитектурное бюро",
+   "outside_industry": false,
+   "observed_motion": "Полноэкранные кадры сменяются со скроллом, заголовки стоят спокойно",
+   "idea": "День дома по часам",
+   "tokens_file": ".refcraft/refs/tysha.json"
+  },
+  {
+   "name": "Casa Tori",
+   "url": "https://casa-tori.com/",
+   "found_on": "awwwards.com",
+   "screenshot": "",
+   "why_fits": "Светлые паузы между тёмными сценами",
+   "take": [
+    "светлая пара",
+    "сетка"
+   ],
+   "genre": "отель",
+   "outside_industry": true,
+   "observed_motion": "Кадры разной величины плывут с разной скоростью вокруг фразы",
+   "idea": "Фраза в центре, вокруг неё плывут кадры",
+   "tokens_file": ".refcraft/refs/casatori.json"
+  },
+  {
+   "name": "Vensa One",
+   "url": "https://www.vensaone.com/",
+   "found_on": "awwwards.com",
+   "screenshot": "",
+   "why_fits": "Одна башня, нарисованная линиями света",
+   "take": [
+    "3D-сцена"
+   ],
+   "genre": "девелопмент",
+   "outside_industry": false,
+   "observed_motion": "Модель башни собирается из световых линий и вращается от скролла",
+   "idea": "Здание сначала линия, потом объём",
+   "tokens_file": ".refcraft/refs/vensa.json"
+  },
+  {
+   "name": "Dwell",
+   "url": "https://dwell.au/",
+   "found_on": "awwwards.com",
+   "screenshot": "",
+   "why_fits": "Сайт дня: одна фраза на экран",
+   "take": [
+    "темп",
+    "кривые"
+   ],
+   "genre": "жильё",
+   "outside_industry": false,
+   "observed_motion": "Слова выезжают по буквам, 0.8s expo-out",
+   "idea": "Одна мысль на экран",
+   "tokens_file": ".refcraft/refs/dwell.json"
+  },
+  {
+   "name": "Классика",
+   "url": "https://classica-beta.vercel.app/",
+   "found_on": "awwwards.com",
+   "screenshot": "",
+   "why_fits": "Прошлый проект для того же застройщика, заказчик и автор его любят",
+   "take": [
+    "кнопки",
+    "контакты",
+    "подвал"
+   ],
+   "genre": "девелопмент",
+   "outside_industry": false,
+   "observed_motion": "Кнопка: заливка поднимается шторкой, знак справа поворачивается; заставка с логотипом открывается занавесом",
+   "idea": "Один знак проекта живёт в кнопках, списках и заставке",
+   "tokens_file": ".refcraft/refs/classica.json"
+  },
+  {
+   "name": "Ankra",
+   "url": "https://ankrahebergement.ca/",
+   "found_on": "awwwards.com",
+   "screenshot": "",
+   "why_fits": "Загрузка становится первой сценой",
+   "take": [
+    "заставка"
+   ],
+   "genre": "отдых на природе",
+   "outside_industry": true,
+   "observed_motion": "Фото видно внутри буквы, форма растёт и раскрывается на весь экран",
+   "idea": "Смотрим на дом через форму из логотипа",
+   "tokens_file": ".refcraft/refs/ankra.json"
+  },
+  {
+   "name": "Casa Momo",
+   "url": "https://www.casamomo.at/",
+   "found_on": "awwwards.com",
+   "screenshot": "",
+   "why_fits": "Крупное имя поверх кадра, фото поднимается за буквами",
+   "take": [
+    "обложка"
+   ],
+   "genre": "апартаменты",
+   "outside_industry": true,
+   "observed_motion": "Имя огромными буквами, шапка с одной кнопкой",
+   "idea": "Имя и снимок в одной плоскости",
+   "tokens_file": ".refcraft/refs/casamomo.json"
+  }
+ ],
+ "direction": {
+  "palette": [
+   {
+    "name": "night",
+    "value": "#1b1510",
+    "role": "background dark",
+    "source": "https://latentelight.com/"
+   },
+   {
+    "name": "glow",
+    "value": "#feeac6",
+    "role": "text on dark",
+    "source": "https://latentelight.com/"
+   },
+   {
+    "name": "gold",
+    "value": "#e1be9d",
+    "role": "accent",
+    "source": "https://classica-beta.vercel.app/"
+   },
+   {
+    "name": "stone",
+    "value": "#b99d8a",
+    "role": "muted",
+    "source": "https://latentelight.com/"
+   },
+   {
+    "name": "paper",
+    "value": "#f8f4ef",
+    "role": "background light",
+    "source": "https://casa-tori.com/"
+   },
+   {
+    "name": "ink",
+    "value": "#2e2d2b",
+    "role": "text on light",
+    "source": "https://tyshahello.win/"
+   },
+   {
+    "name": "umber",
+    "value": "#61594e",
+    "role": "muted on light",
+    "source": "https://tyshahello.win/"
+   }
+  ],
+  "type": [
+   {
+    "role": "display",
+    "family": "Oranienbaum",
+    "weights": [
+     400
+    ],
+    "size": "72px",
+    "tracking": "-0.02em",
+    "leading": "0.96",
+    "fallback": "serif",
+    "css_url": "https://fonts.googleapis.com/css2?family=Oranienbaum&display=swap",
+    "license": "Google Fonts (OFL, free); substitute for Instrument Serif, which has no Cyrillic",
+    "source": "https://tyshahello.win/"
+   },
+   {
+    "role": "title",
+    "family": "Oranienbaum",
+    "weights": [
+     400
+    ],
+    "size": "116px",
+    "tracking": "-0.025em",
+    "leading": "0.9",
+    "fallback": "serif",
+    "css_url": "https://fonts.googleapis.com/css2?family=Oranienbaum&display=swap",
+    "license": "Google Fonts (OFL, free)",
+    "source": "https://classica-beta.vercel.app/"
+   },
+   {
+    "role": "body",
+    "family": "Golos Text",
+    "weights": [
+     400,
+     500
+    ],
+    "size": "17px",
+    "tracking": "0em",
+    "leading": "1.45",
+    "fallback": "sans-serif",
+    "css_url": "https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&display=swap",
+    "license": "Google Fonts (OFL, free); substitute for Aeonik (commercial)",
+    "source": "https://latentelight.com/"
+   }
+  ],
+  "motion": [
+   {
+    "name": "reveal",
+    "value": "cubic-bezier(0.19, 1, 0.22, 1)",
+    "duration": "800ms",
+    "use": "заголовки",
+    "source": "https://dwell.au/"
+   },
+   {
+    "name": "move",
+    "value": "cubic-bezier(0.625, 0.05, 0, 1)",
+    "duration": "600ms",
+    "use": "смена кадра, планировки",
+    "source": "https://latentelight.com/"
+   },
+   {
+    "name": "press",
+    "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "duration": "300ms",
+    "use": "кнопки, ссылки",
+    "source": "https://casa-tori.com/"
+   },
+   {
+    "name": "curtain",
+    "value": "cubic-bezier(0.7, 0, 0.4, 1)",
+    "duration": "800ms",
+    "use": "заливка кнопок, раскрытие окна",
+    "source": "https://classica-beta.vercel.app/"
+   }
+  ],
+  "layout": {
+   "content-width": "1360px",
+   "section-padding": "160px",
+   "radius": "2px",
+   "grid": "12 cols, 24px gap",
+   "source": "https://tyshahello.win/"
+  },
+  "idea": {
+   "title": "Вечер на Голосова",
+   "description": "Скролл это время. В 17:00 дом стоит в сумерках, к 22:00 по фасаду пробегает световой контур, зажигаются карниз и окна, камера обходит дом.",
+   "why_it_fits": "Световой контур и подсветка карниза есть на каждом рендере: это главная черта дома.",
+   "source": "https://latentelight.com/"
+  }
+ },
+ "compositions": [
+  {
+   "name": "A. Вечер на Голосова",
+   "pacing_source": "https://latentelight.com/",
+   "why": "Сайт построен вокруг 3D-дома, который загорается от прокрутки",
+   "sections": [
+    {
+     "name": "Заставка: окно со световым контуром раскрывается",
+     "kind": "full-bleed media",
+     "screens": 1,
+     "align": "center",
+     "note": "только при первом входе",
+     "source": "https://ankrahebergement.ca/"
+    },
+    {
+     "name": "Дом в 3D, время 17:00-22:00",
+     "kind": "interactive",
+     "screens": 5,
+     "align": "left",
+     "note": "имя за домом, шкала часов, скролл зажигает свет",
+     "source": "https://latentelight.com/"
+    },
+    {
+     "name": "Фраза во весь экран, свет идёт по словам",
+     "kind": "giant type",
+     "screens": 1.6,
+     "align": "left",
+     "source": "https://dwell.au/"
+    },
+    {
+     "name": "Детали фасада, четыре кадра",
+     "kind": "gallery",
+     "screens": 2,
+     "source": "https://casa-tori.com/"
+    },
+    {
+     "name": "Фасад: окно раскрывается на весь экран",
+     "kind": "full-bleed media",
+     "screens": 2.4,
+     "source": "https://ankrahebergement.ca/"
+    },
+    {
+     "name": "Двор",
+     "kind": "split",
+     "screens": 1.4,
+     "source": "https://tyshahello.win/"
+    },
+    {
+     "name": "Лобби: проход по кадрам",
+     "kind": "full-bleed media",
+     "screens": 4,
+     "note": "крупное имя места сменяется вместе с кадром",
+     "source": "https://tyshahello.win/"
+    },
+    {
+     "name": "Планировки",
+     "kind": "interactive",
+     "screens": 1.3,
+     "note": "список, лист с планом, описание",
+     "source": "https://classica-beta.vercel.app/"
+    },
+    {
+     "name": "Карта 3D: ночной город",
+     "kind": "map",
+     "screens": 1.2,
+     "note": "улицы светятся, облёт к местам",
+     "source": "https://classica-beta.vercel.app/"
+    },
+    {
+     "name": "Контакты и заявка",
+     "kind": "form",
+     "screens": 1,
+     "note": "ночь, форма в световом контуре",
+     "source": "https://classica-beta.vercel.app/"
+    },
+    {
+     "name": "Подвал: ряд окон, загораются под курсором",
+     "kind": "footer",
+     "screens": 0.7,
+     "source": "https://classica-beta.vercel.app/"
+    }
+   ]
+  },
+  {
+   "name": "B. Журнал о доме",
+   "pacing_source": "https://casa-tori.com/",
+   "why": "Главное в крупных рендерах, 3D только на карте",
+   "sections": [
+    {
+     "name": "Рендер на весь экран, логотип",
+     "kind": "full-bleed media",
+     "screens": 1,
+     "align": "center",
+     "source": "https://tyshahello.win/"
+    },
+    {
+     "name": "О доме",
+     "kind": "statement",
+     "screens": 0.8,
+     "align": "center",
+     "source": "https://dwell.au/"
+    },
+    {
+     "name": "Альбом рендеров",
+     "kind": "gallery",
+     "screens": 2.5,
+     "source": "https://casa-tori.com/"
+    },
+    {
+     "name": "Лобби и двор",
+     "kind": "split",
+     "screens": 1.2,
+     "source": "https://casa-tori.com/"
+    },
+    {
+     "name": "Планировки",
+     "kind": "table",
+     "screens": 1.2,
+     "items": 7,
+     "source": "content"
+    },
+    {
+     "name": "Карта 3D",
+     "kind": "map",
+     "screens": 1,
+     "source": "https://classica-beta.vercel.app/"
+    },
+    {
+     "name": "Заявка и подвал",
+     "kind": "form",
+     "screens": 1.1,
+     "source": "content"
+    }
+   ]
+  }
+ ],
+ "composition": {
+  "name": "A. Вечер на Голосова",
+  "pacing_source": "https://latentelight.com/",
+  "why": "Сайт построен вокруг 3D-дома, который загорается от прокрутки",
+  "sections": [
+   {
+    "name": "Заставка: окно со световым контуром раскрывается",
+    "kind": "full-bleed media",
+    "screens": 1,
+    "align": "center",
+    "note": "только при первом входе",
+    "source": "https://ankrahebergement.ca/"
+   },
+   {
+    "name": "Дом в 3D, время 17:00-22:00",
+    "kind": "interactive",
+    "screens": 5,
+    "align": "left",
+    "note": "имя за домом, шкала часов, скролл зажигает свет",
+    "source": "https://latentelight.com/"
+   },
+   {
+    "name": "Фраза во весь экран, свет идёт по словам",
+    "kind": "giant type",
+    "screens": 1.6,
+    "align": "left",
+    "source": "https://dwell.au/"
+   },
+   {
+    "name": "Детали фасада, четыре кадра",
+    "kind": "gallery",
+    "screens": 2,
+    "source": "https://casa-tori.com/"
+   },
+   {
+    "name": "Фасад: окно раскрывается на весь экран",
+    "kind": "full-bleed media",
+    "screens": 2.4,
+    "source": "https://ankrahebergement.ca/"
+   },
+   {
+    "name": "Двор",
+    "kind": "split",
+    "screens": 1.4,
+    "source": "https://tyshahello.win/"
+   },
+   {
+    "name": "Лобби: проход по кадрам",
+    "kind": "full-bleed media",
+    "screens": 4,
+    "note": "крупное имя места сменяется вместе с кадром",
+    "source": "https://tyshahello.win/"
+   },
+   {
+    "name": "Планировки",
+    "kind": "interactive",
+    "screens": 1.3,
+    "note": "список, лист с планом, описание",
+    "source": "https://classica-beta.vercel.app/"
+   },
+   {
+    "name": "Карта 3D: ночной город",
+    "kind": "map",
+    "screens": 1.2,
+    "note": "улицы светятся, облёт к местам",
+    "source": "https://classica-beta.vercel.app/"
+   },
+   {
+    "name": "Контакты и заявка",
+    "kind": "form",
+    "screens": 1,
+    "note": "ночь, форма в световом контуре",
+    "source": "https://classica-beta.vercel.app/"
+   },
+   {
+    "name": "Подвал: ряд окон, загораются под курсором",
+    "kind": "footer",
+    "screens": 0.7,
+    "source": "https://classica-beta.vercel.app/"
+   }
+  ]
+ }
+}
