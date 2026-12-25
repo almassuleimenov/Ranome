@@ -3,6 +3,8 @@
   --color-glow: #feeac6; /* text on dark · https://latentelight.com/ */
   --color-gold: #e1be9d; /* accent · https://classica-beta.vercel.app/ */
   --color-stone: #b99d8a; /* muted · https://latentelight.com/ */
+  --color-sky: #c9d3dd; /* небо слева · рендер street.jpg, snp.arch */
+  --color-haze: #e0e1e7; /* небо справа · рендер street.jpg, snp.arch */
   --color-paper: #f8f4ef; /* background light · https://casa-tori.com/ */
   --color-ink: #2e2d2b; /* text on light · https://tyshahello.win/ */
   --color-umber: #61594e; /* muted on light · https://tyshahello.win/ */

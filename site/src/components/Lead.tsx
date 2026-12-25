@@ -1,6 +1,7 @@
 "use client";
 import { useRef, useState, type FormEvent } from "react";
 import { site } from "@/content/site";
+import { choice, useChoice } from "@/lib/choice";
 import { useSeen } from "@/lib/useSeen";
 import { Button } from "./Button";
 
@@ -21,6 +22,11 @@ export function Lead() {
   const [error, setError] = useState("");
   const [phone, setPhone] = useState("");
   const box = useRef<HTMLDivElement>(null);
+  const { floor, plan } = useChoice();
+  const picked = [
+    plan && { key: "plan" as const, label: `Квартира ${plan}` },
+    floor && { key: "floor" as const, label: `${floor} этаж` },
+  ].filter((p) => !!p);
   const seen = useSeen(box, "0px 0px -25% 0px");
   async function send(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -32,7 +38,7 @@ export function Lead() {
     }
     setError(""); setState("sending");
     try {
-      const r = await fetch("/api/lead", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ name: data.get("name"), phone, consent: data.get("consent") === "on" }) });
+      const r = await fetch("/api/lead", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ name: data.get("name"), phone, consent: data.get("consent") === "on", interest: picked.map((p) => p.label).join(", ") }) });
       setState(r.ok ? "sent" : "failed");
     } catch { setState("failed"); }
   }
@@ -49,13 +55,18 @@ export function Lead() {
           <div><dt>Мы в сети</dt><dd>{site.office.social.map((s) => <a key={s.href} href={s.href} target="_blank" rel="noreferrer">{s.label}</a>)}</dd></div>
         </dl>
       </div>
-      <div ref={box} className="lead-box" data-on={seen}>
+      <div ref={box} id="forma" className="lead-box" data-on={seen}>
         <svg className="lead-line" width="100%" height="100%" aria-hidden="true"><rect width="100%" height="100%" rx="26" pathLength={1} /></svg>
         {state === "sent" ? (
           <p className="lead-done" role="status">Заявка отправлена. Менеджер позвонит по указанному номеру.</p>
         ) : (
           <form onSubmit={send}>
             <h3>Оставьте номер, и менеджер перезвонит</h3>
+            {picked.length > 0 && (
+              <div className="lead-pick" role="group" aria-label="Что вы выбрали">
+                {picked.map((p) => <button key={p.key} type="button" aria-label={`Убрать: ${p.label}`} onClick={() => choice.set({ [p.key]: null })}>{p.label}</button>)}
+              </div>
+            )}
             <label>Ваше имя<input name="name" autoComplete="name" required maxLength={80} /></label>
             <label>Телефон<input name="phone" type="tel" inputMode="tel" autoComplete="tel" required maxLength={24} placeholder="+7 (___) ___-__-__" value={phone} onChange={(e) => { setPhone(mask(e.target.value, phone)); if (error) setError(""); }} aria-invalid={!!error} aria-describedby={error ? "phone-error" : undefined} /></label>
             {error && <p id="phone-error" className="lead-error" role="alert">{error}</p>}

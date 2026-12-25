@@ -1,0 +1,24 @@
+[
+ {
+  "total": 6.3,
+  "scores": {
+   "design": 7,
+   "usability": 6,
+   "creativity": 6,
+   "content": 5
+  },
+  "place": 3,
+  "one_change": "Rebuild the yard section around the playground and the entrance: new heading, lower crop of the wide picture, fence picture deleted. It is the only stretch where the page drops to an ordinary developer site, and it sits between its two best scenes."
+ },
+ {
+  "total": 6.4,
+  "scores": {
+   "design": 7,
+   "usability": 6,
+   "creativity": 6,
+   "content": 6
+  },
+  "place": 2,
+  "one_change": "Cut the middle of the page: one facade section whose close-ups are obvious, and one yard picture cropped to the playground and entrance, so each scroll from the gate shows something new and the visitor reaches the lobby and plans sooner."
+ }
+]

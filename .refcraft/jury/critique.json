@@ -1,0 +1,98 @@
+{
+  "lineup": {
+    "ranking": ["B", "A", "D", "C"],
+    "notes": {
+      "A": "Strong: the thin name sits in open sky and its last letter goes behind the lit cornice, repeated by the gold sign at the gate, so place and name land in one look. Weak: the dark car and gate sign crowd the bottom left, and the same small glyph sits in all three buttons.",
+      "B": "Strongest: the tile-patterned pineapple is an image nobody else has, cropped with confidence against a quiet, well-ordered text column. Weak: the left column stacks too many small lines under the button.",
+      "C": "Weakest: a real building drowned in navy tint, with a headline running over the balconies and into a translucent card, while coordinates and a clock compete at the edges.",
+      "D": "Atmospheric photograph and an immediately useful search field. Weak: the headline sits on busy foliage, the house is half hidden, and nothing but the photograph belongs to this agency."
+    },
+    "looks_machine_made": [
+      { "entry": "C", "because": "Translucent rounded card, tiny spaced capitals, map coordinates, live clock and an italic last line in the headline: a stock kit of decorative parts that tell a buyer nothing." },
+      { "entry": "B", "because": "Only the text column: small capital line, one italic word in the headline, then a pair of big statistics. The illustration rescues it." }
+    ]
+  },
+  "remembered": "The thin word РЕНОМЭ disappearing behind the lit roof edge at dusk. After that, the copper-brown lobby. The facade and yard sections between them blur into one beige tower seen again and again.",
+  "scores": {
+    "design": {
+      "score": 7,
+      "evidence": "The first screen is composed: name, roof line and gate sign relate to each other. The serif is used consistently, and the dark entrance and lobby (desktop frames 5-6) give a real change of mood. It loses points in the middle: the facade and yard repeat one arrangement (headline of about 100 px, picture 886 px wide, thin right column), the yard text hangs beside an empty column, corners are square on pictures and buttons but about 28 px on the map panel and form, and the phone hero picture is visibly soft."
+    },
+    "usability": {
+      "score": 6,
+      "evidence": "What it is, where it is, the phone number and the main button are clear in seconds, and the contact section is complete. But the phone plan chooser puts picture, list and result on different screens (phone frames 6-8), nothing shows that the facade items can be pressed, and the map frames show a missing area on both sizes."
+    },
+    "creativity": {
+      "score": 6,
+      "evidence": "The route from gate to flat door is a sound idea, and «От двери подъезда до двери квартиры» with its four panels delivers it. The facade and yard sections do not: they read as a normal feature list and gallery. The light line is announced in a headline and then becomes item 2 of 4."
+    },
+    "content": {
+      "score": 6,
+      "evidence": "Real renders, real address, opening hours, neighbours with distances and an honest line about the price. The body copy mostly narrates the pictures (slatted fence, baskets in the colour of the frames) and never says why it matters to someone living there. The number of floors, which is visible in the render, is never stated."
+    }
+  },
+  "issues": [
+    {
+      "severity": "major",
+      "where": "Plans section, phone frames 6-8",
+      "what": "The order is picture, then six rows, then the selected plan and «Узнать цену». Reaching the rows pushes most of the picture off the top, and the chosen name and button sit below the last row.",
+      "why": "Someone who taps «2А» sees only a small icon and indent change. The main action of the site appears to do nothing.",
+      "fix": "On phone put the choice first and the result directly under it: replace the six tall rows with one line of six compact codes (1А 1Б 2А 2Б 3А 3Б), then the picture, the name and «Узнать цену», all within one 844 px screen. The room filter is then unnecessary."
+    },
+    {
+      "severity": "major",
+      "where": "Facade and yard, desktop frames 1-4, phone frames 1-4",
+      "what": "Three more pictures of the same cream tower at dusk follow the hero, then a fourth at the entrance. The two yard pictures show the same playground, and in the second it is dark and behind a black mesh fence. Facade and yard share the same headline size and the same wide-left, narrow-right layout.",
+      "why": "The visitor scrolls about four screens without learning much new, so the middle feels like a gallery and the route home stops moving.",
+      "fix": "Show the yard once. Keep the full-width picture, crop it lower and further left so the playground and entrance fill the frame and the upper storeys go, and set two short sentences directly below it. Delete the fenced picture and its half-empty text column."
+    },
+    {
+      "severity": "major",
+      "where": "Map, desktop frame 9 and phone frame 9",
+      "what": "On desktop the drawn map stops in a hard horizontal cut about 160 px above its credit line, leaving a black band beside the panel. On phone the lower part of the map is entirely black, with a clipped «…ние 445021» label floating in it. The «№54 «Алёнка»» label is also half hidden under the address panel.",
+      "why": "It looks as if the map failed to load at the exact moment a buyer checks the location. If this is only a moment of drawing during scroll, a visitor who scrolls quickly may still see it.",
+      "fix": "Keep the map drawn to its full height at every scroll position. Centre the house in the free area to the right of the panel on desktop, and in the upper map area on phone. Hide any place label that would fall under the panel or cross the screen edge."
+    },
+    {
+      "severity": "major",
+      "where": "Facade with numbered items, desktop frames 1-2, phone frames 1-2",
+      "what": "The four items look like plain text between hairlines: none appears selected and nothing invites a press. The markers run 1, 4, 3, 2 from top to bottom. On phone items 3 and 4 are read when the picture has mostly or fully left the screen.",
+      "why": "Most people will never find the close-ups, which are the only new thing this section offers, and phone users who press a lower item will not see the result.",
+      "fix": "Number the markers from top to bottom in the same order as the list. Show item 1 selected on arrival with a dark marker and dark text, and the others lighter with the same plus sign the lobby panels use. On phone replace the list with four swipeable close-up crops, each with its caption directly below."
+    },
+    {
+      "severity": "minor",
+      "where": "Lobby cards, phone frame 5",
+      "what": "The visible part of the second card is captioned «Лиф…» but shows a staircase and handrail; the lift is not in view.",
+      "why": "Caption and picture contradict each other at the point where the card should invite a swipe.",
+      "fix": "Use the desktop «Лифт» crop on the phone card, with the bronze lift door centred, and keep the staircase for the «Лестница» card only."
+    },
+    {
+      "severity": "minor",
+      "where": "Facade headline and descriptions, yard text",
+      "what": "«Линия света с темнотой обводит фасад» needs a second reading, and the texts inventory the render: «его верх поднимается волнами», «корзинах в цвет рам».",
+      "why": "A person choosing a flat learns what the picture already shows, not what living there is like.",
+      "fix": "Use a plain headline such as «Вечером фасад светится по контуру». Give each detail its use in one sentence, for example «Кондиционер не портит фасад: для блока есть корзина». Delete the sentence about the wavy fence."
+    },
+    {
+      "severity": "minor",
+      "where": "Phone first screen, frame 0",
+      "what": "The tower is soft and slightly smeared next to the razor-thin name, and the address breaks as «на улице / Голосова в Тольятти» across the darkened lower floors.",
+      "why": "The building is the product, and most visitors will meet it first on a phone; softness reads as a cheap picture.",
+      "fix": "Use a sharper phone-specific crop at two to three times the display width. Set the address in two lines, «Жилой комплекс / на улице Голосова», at a smaller size and entirely on the solid dark area below the building."
+    }
+  ],
+  "remove": [
+    "The second playground picture, taken through the fence",
+    "The small door glyph in the header button, secondary buttons, plan rows and map rows; keep it only on the primary button of a section",
+    "The room filter, while there are only six plans to choose from",
+    "The «План / Интерьер» switch until there are real pictures behind it",
+    "The rounded corners on the full-width yard picture, where they show as nicks at the screen edges"
+  ],
+  "keep": [
+    "The first screen: the name going behind the lit cornice, and the same name on the gate sign",
+    "The dark entrance flowing into the four lobby panels that end at the flat door",
+    "The contact section with its large phone number, plain facts and «Жду звонка» button"
+  ],
+  "one_change": "Cut the middle of the page: one facade section whose close-ups are obvious, and one yard picture cropped to the playground and entrance, so each scroll from the gate shows something new and the visitor reaches the lobby and plans sooner."
+}

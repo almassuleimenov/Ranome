@@ -2,6 +2,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { plans, type Plan } from "@/content/media";
+import { choice } from "@/lib/choice";
 import { LinkButton } from "./Button";
 
 const filters = [[0, "Все"], [1, "1 комната"], [2, "2 комнаты"], [3, "3 комнаты"]] as const;
@@ -33,7 +34,7 @@ export function Plans() {
         <ul className="plans-list">
           {list.map((p) => (
             <li key={p.id}>
-              <button aria-pressed={p.id === plan.id} onClick={() => setPlan(p)}>
+              <button aria-label={`${p.code}, ${p.title.toLowerCase()}`} aria-pressed={p.id === plan.id} onClick={() => setPlan(p)}>
                 <b>{p.code}</b><span>{p.title}</span>{p.area ? <span>{p.area.toLocaleString("ru-RU")} м²</span> : <i className="lamp" aria-hidden="true" />}
               </button>
             </li>
@@ -47,7 +48,7 @@ export function Plans() {
           <b key={plan.id}><span>{plan.code}</span></b>
           <h3>{plan.title} квартира</h3>
           <p>{plan.area ? `Площадь ${plan.area.toLocaleString("ru-RU")} м².` : "Площадь, этажи и цену назовёт менеджер отдела продаж."}</p>
-          <LinkButton look="ink" wide href="#zayavka">Узнать цену</LinkButton>
+          <LinkButton look="ink" wide href="#forma" onClick={() => choice.set({ plan: plan.code })}>Узнать цену</LinkButton>
         </div>
       </div>
     </section>

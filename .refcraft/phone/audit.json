@@ -1,0 +1,42 @@
+{
+ "problems": [
+  [
+   "small-tap",
+   "Toggle attribution; OpenFreeMap; © OpenMapTiles; OpenStreetMap; +7 (8482) 78-92-92 (+6)",
+   "at least 40px high with space around"
+  ],
+  [
+   "field-zoom",
+   "Согласен на обработку персональных данных",
+   "font-size 16px or more, otherwise iPhone zooms the page"
+  ],
+  [
+   "heavy",
+   "4.4 MB",
+   "smaller images, fewer scripts"
+  ]
+ ],
+ "contact": [
+  {
+   "to": "tel:+78482789292",
+   "text": "+7 (8482) 78-92-92",
+   "screen": 9.7
+  },
+  {
+   "to": "mailto:sales@edinenie-tlt.ru",
+   "text": "sales@edinenie-tlt.ru",
+   "screen": 10.1
+  },
+  {
+   "to": "https://t.me/edinenie_tlt",
+   "text": "Telegram",
+   "screen": 10.2
+  }
+ ],
+ "prices": [],
+ "screens": 11.8,
+ "forms": 1,
+ "first_screen_text": "Меню | Реномэ. | Жилой комплекс на улице Голосова в | Тольятти | Выбрать планировку | Дом на карте",
+ "weight_mb": 4.43,
+ "layout_shift": 0
+}

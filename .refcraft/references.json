@@ -125,5 +125,68 @@
   "observed_motion": "Имя огромными буквами, шапка с одной кнопкой",
   "idea": "Имя и снимок в одной плоскости",
   "tokens_file": ".refcraft/refs/casamomo.json"
+ },
+ {
+  "name": "Koesia",
+  "url": "https://koesia.it/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Предмет в настоящем пространстве важнее эффекта",
+  "take": [
+   "обложка",
+   "панели помещений"
+  ],
+  "genre": "мебель",
+  "outside_industry": true,
+  "observed_motion": "Рендер во весь экран, крупное имя поверх, дальше кадры в полный экран",
+  "idea": "Предмет в настоящем пространстве важнее эффекта",
+  "tokens_file": ".refcraft/refs/koesia.json"
+ },
+ {
+  "name": "La Vida",
+  "url": "https://lavidagroup.com.au/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Один дом, к которому подходишь ближе",
+  "take": [
+   "фасад вблизи",
+   "путь к дому"
+  ],
+  "genre": "девелопмент",
+  "outside_industry": false,
+  "observed_motion": "К зданию подходишь по рендерам: общий вид, угол, вход",
+  "idea": "Один дом, к которому подходишь ближе",
+  "tokens_file": ".refcraft/refs/lavida.json"
+ },
+ {
+  "name": "PDA",
+  "url": "https://pda.archi/en",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Кадры разной величины вместо карточек",
+  "take": [
+   "сетка двора"
+  ],
+  "genre": "архитектурное бюро",
+  "outside_industry": false,
+  "observed_motion": "Крупные кадры стоят со сдвигом, интерфейс неподвижен",
+  "idea": "Кадры разной величины вместо карточек",
+  "tokens_file": ".refcraft/refs/pda.json"
+ },
+ {
+  "name": "BBF",
+  "url": "https://bbf.com/",
+  "found_on": "awwwards.com",
+  "screenshot": "",
+  "why_fits": "Подпись вместо карточки",
+  "take": [
+   "пары кадров",
+   "подписи"
+  ],
+  "genre": "девелопмент",
+  "outside_industry": false,
+  "observed_motion": "Кадры парами, короткая подпись снизу",
+  "idea": "Подпись вместо карточки",
+  "tokens_file": ".refcraft/refs/bbf.json"
  }
 ]

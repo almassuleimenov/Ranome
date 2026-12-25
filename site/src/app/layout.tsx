@@ -11,12 +11,10 @@ export const metadata: Metadata = {
   description: "Жилой комплекс «Реномэ» на улице Голосова в Центральном районе Тольятти. Фасады, двор, лобби, планировки и 3D-карта района.",
   openGraph: { title: "ЖК «Реномэ» в Тольятти", locale: "ru_RU", type: "website" },
 };
-export const viewport: Viewport = { themeColor: "#1b1510" };
+export const viewport: Viewport = { themeColor: "#c9d3dd" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return <html lang="ru" suppressHydrationWarning className={`${display.variable} ${body.variable}`}><body>
-    <script dangerouslySetInnerHTML={{ __html: "if(location.hash.length>1)document.documentElement.dataset.intro='off'" }} />
-    <noscript><style>{".intro{display:none}.shot-frame{clip-path:none!important}"}</style></noscript>
     {children}
   </body></html>;
 }

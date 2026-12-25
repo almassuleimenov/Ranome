@@ -8,18 +8,15 @@ import { Logo } from "./Logo";
 const nav = [["#dom", "Дом"], ["#dvor", "Двор"], ["#lobbi", "Лобби"], ["#planirovki", "Планировки"], ["#karta", "На карте"]] as const;
 
 export function Header() {
-  const [state, setState] = useState<"top" | "shown" | "hidden">("top");
+  const [state, setState] = useState<"top" | "shown">("top");
   const [theme, setTheme] = useState("night");
   const [open, setOpen] = useState(false);
-  const last = useRef(0);
   const toggle = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     const zones = [...document.querySelectorAll<HTMLElement>("[data-theme]")];
     const on = () => {
       const y = scrollY;
-      if (y < 40) setState("top");
-      else if (Math.abs(y - last.current) > 6) setState(y < last.current ? "shown" : "hidden");
-      last.current = y;
+      setState(y < 40 ? "top" : "shown");
       const under = zones.find((z) => { const r = z.getBoundingClientRect(); return r.top <= 40 && r.bottom > 40; });
       if (under) setTheme(under.dataset.theme!);
     };
@@ -45,6 +42,7 @@ export function Header() {
       </nav>
       <a className="header-phone" href={site.phone.href}>{site.phone.label}</a>
       <span className="header-cta"><LinkButton small look={theme === "paper" ? "ink" : "gold"} href="#zayavka">Оставить заявку</LinkButton></span>
+      <a className="header-call" href={site.phone.href}>Позвонить</a>
       <button ref={toggle} className="header-toggle" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>{open ? "Закрыть" : "Меню"}</button>
     </header>
   );
